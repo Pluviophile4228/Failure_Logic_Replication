@@ -1,0 +1,14 @@
+source,receiver,quantity,rewired_source,restored_source,change_basis
+E1.Out,P1.In,operative,E1.Out,E1.Out,unchanged
+E2.Out,P2.In,operative,E2.Out,E2.Out,unchanged
+E2.Out,P3.In,operative,E1.Out,E2.Out,controlled edit
+E3.Out,P4.In,operative,E3.Out,E3.Out,unchanged
+P1.Out,C1.Pwr_In,electric,P1.Out,P1.Out,unchanged
+P2.Out,C2.Pwr_In,electric,P2.Out,P2.Out,unchanged
+P3.Out,C3.Pwr_In,electric,P3.Out,P3.Out,unchanged
+P4.Out,C4.Pwr_In,electric,P4.Out,P4.Out,unchanged
+C1.Out,V.In1,computer_data,C1.Out,C1.Out,unchanged
+C2.Out,V.In2,computer_data,C2.Out,C2.Out,unchanged
+C3.Out,V.In3,computer_data,C3.Out,C3.Out,unchanged
+V.Out,S.In1,vote,V.Out,V.Out,unchanged
+C4.Out,S.In2,computer_data,C4.Out,C4.Out,unchanged

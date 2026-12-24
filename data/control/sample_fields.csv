@@ -1,0 +1,48 @@
+mode,row_ids,events,field,reference,computed,result
+open,N-2.1 N-3.1,E1,V.In1,data_ko,no_data,different
+open,N-2.1 N-3.1,E1,S.Loss,0,0,same
+open,N-2.1 N-3.1,E1,S.Mislead,0,0,same
+open,N-2.2 N-3.2,E2,S.Loss,0,0,same
+open,N-2.2 N-3.2,E2,S.Mislead,0,0,same
+open,N-2.3 N-3.3,E3,S.In2,data_ko,no_data,different
+open,N-2.3 N-3.3,E3,S.Loss,0,0,same
+open,N-2.3 N-3.3,E3,S.Mislead,0,0,same
+open,N-2.4 N-3.4,E2 F4,C4.Out,data_ko,no_data,different
+open,N-2.4 N-3.4,E2 F4,V.In2,data_ko,no_data,different
+open,N-2.4 N-3.4,E2 F4,V.In3,data_ko,no_data,different
+open,N-2.4 N-3.4,E2 F4,S.In2,data_ko,no_data,different
+open,N-2.4 N-3.4,E2 F4,S.Loss,1,?,unresolved
+open,N-2.4 N-3.4,E2 F4,S.Mislead,0,?,unresolved
+open,N-2.5 N-3.5,E2 W4,V.In2,data_ko,no_data,different
+open,N-2.5 N-3.5,E2 W4,V.In3,data_ko,no_data,different
+open,N-2.5 N-3.5,E2 W4,S.Loss,0,0,same
+open,N-2.5 N-3.5,E2 W4,S.Mislead,1,1,same
+open,N-2.6 N-3.6,E2 E3,C2.Out,data_ko,no_data,different
+open,N-2.6 N-3.6,E2 E3,C4.Out,data_ko,no_data,different
+open,N-2.6 N-3.6,E2 E3,V.In2,data_ko,no_data,different
+open,N-2.6 N-3.6,E2 E3,V.In3,data_ko,no_data,different
+open,N-2.6 N-3.6,E2 E3,S.Loss,1,?,unresolved
+open,N-2.6 N-3.6,E2 E3,S.Mislead,0,?,unresolved
+alias,N-2.1 N-3.1,E1,V.In1,data_ko,no_data,different
+alias,N-2.1 N-3.1,E1,S.Loss,0,0,same
+alias,N-2.1 N-3.1,E1,S.Mislead,0,0,same
+alias,N-2.2 N-3.2,E2,S.Loss,0,0,same
+alias,N-2.2 N-3.2,E2,S.Mislead,0,0,same
+alias,N-2.3 N-3.3,E3,S.Loss,0,0,same
+alias,N-2.3 N-3.3,E3,S.Mislead,0,0,same
+alias,N-2.4 N-3.4,E2 F4,C4.Out,data_ko,no_data,different
+alias,N-2.4 N-3.4,E2 F4,V.In2,data_ko,no_data,different
+alias,N-2.4 N-3.4,E2 F4,V.In3,data_ko,no_data,different
+alias,N-2.4 N-3.4,E2 F4,S.Loss,1,1,same
+alias,N-2.4 N-3.4,E2 F4,S.Mislead,0,0,same
+alias,N-2.5 N-3.5,E2 W4,V.In2,data_ko,no_data,different
+alias,N-2.5 N-3.5,E2 W4,V.In3,data_ko,no_data,different
+alias,N-2.5 N-3.5,E2 W4,S.Loss,0,0,same
+alias,N-2.5 N-3.5,E2 W4,S.Mislead,1,1,same
+alias,N-2.6 N-3.6,E2 E3,C2.Out,data_ko,no_data,different
+alias,N-2.6 N-3.6,E2 E3,C4.Out,data_ko,no_data,different
+alias,N-2.6 N-3.6,E2 E3,V.In2,data_ko,no_data,different
+alias,N-2.6 N-3.6,E2 E3,V.In3,data_ko,no_data,different
+alias,N-2.6 N-3.6,E2 E3,S.In2,no_data,data_ko,different
+alias,N-2.6 N-3.6,E2 E3,S.Loss,1,1,same
+alias,N-2.6 N-3.6,E2 E3,S.Mislead,0,0,same

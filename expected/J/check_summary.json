@@ -1,0 +1,71 @@
+{
+ "by_reason": {},
+ "counters": {
+  "H": 16320,
+  "T": 7968,
+  "expressions": 733,
+  "output_values": 5052,
+  "partial_determinate_first": 5,
+  "port_values": 9216,
+  "primary_initial": 744,
+  "primary_pairs": 928,
+  "primary_vectors": 2784,
+  "receipt": 671,
+  "recomputed": 6736,
+  "refusal": 84,
+  "restored_states": 216,
+  "sessions_batch": 93,
+  "sessions_expand": 89,
+  "sessions_full": 12,
+  "sessions_pilot": 25,
+  "sessions_single": 2784,
+  "snapshot_rows": 8592
+ },
+ "errors": 0,
+ "first": [],
+ "models": {
+  "16e922fdc450": {
+   "H": 5184,
+   "T": 2592,
+   "output_values": 1296,
+   "port_values": 3456,
+   "primary_initial": 324,
+   "primary_pairs": 432,
+   "primary_vectors": 1296,
+   "recomputed": 3240,
+   "snapshot_rows": 3672
+  },
+  "1d93a13e66f2": {
+   "output_values": 324,
+   "port_values": 864,
+   "snapshot_rows": 432
+  },
+  "2cba48ce6e29": {
+   "H": 768,
+   "T": 192,
+   "output_values": 192,
+   "port_values": 576,
+   "primary_initial": 96,
+   "primary_pairs": 64,
+   "primary_vectors": 192,
+   "recomputed": 256,
+   "snapshot_rows": 384
+  },
+  "71448de55dce": {
+   "H": 10368,
+   "T": 5184,
+   "output_values": 2592,
+   "port_values": 3456,
+   "primary_initial": 324,
+   "primary_pairs": 432,
+   "primary_vectors": 1296,
+   "recomputed": 3240,
+   "snapshot_rows": 3672
+  },
+  "a6de72a363ff": {
+   "output_values": 648,
+   "port_values": 864,
+   "snapshot_rows": 432
+  }
+ }
+}

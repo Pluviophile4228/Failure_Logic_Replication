@@ -1,0 +1,3 @@
+goal,outcome_01,outcome_10,process_only_01,process_only_10,outcome,process_only,joint
+FC1,6,6,30,30,12,60,72
+FC2,60,60,300,300,120,600,720

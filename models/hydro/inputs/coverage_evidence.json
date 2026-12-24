@@ -1,0 +1,43 @@
+{
+ "services": {
+  "apply_braking": {
+   "modes": [
+    "NORMAL",
+    "ALTERNATE",
+    "EMERGENCY"
+   ],
+   "mode_basis": "Q398",
+   "terminal_banks": [
+    "primary",
+    "secondary"
+   ],
+   "bank_basis": "Q395",
+   "braked_wheels": 8,
+   "population_basis": "Q393",
+   "scope": "Piston supply downstream of isolation during manual landing braking",
+   "basis": [
+    "Q393",
+    "Q395",
+    "Q398",
+    "Q402"
+   ],
+   "inventory_explanation": "Same workbook. Mode inventory on p. 398. Inlet sources on p. 402. Independent counts on p. 395."
+  },
+  "command_auto": {
+   "modes": [
+    "NORMAL"
+   ],
+   "mode_basis": "Q396",
+   "terminal_banks": null,
+   "bank_basis": null,
+   "braked_wheels": null,
+   "population_basis": null,
+   "scope": "Locatable automatic command interfaces. Unresolved activation and acceptance boundary.",
+   "basis": [
+    "Q396",
+    "E129",
+    "E141"
+   ]
+  }
+ }
+}

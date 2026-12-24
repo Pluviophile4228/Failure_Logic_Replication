@@ -1,0 +1,223 @@
+{
+ "links": {
+  "h1.out>sov.in": {
+   "template": "normal",
+   "endpoints": [
+    "h1",
+    "out",
+    "sov",
+    "in"
+   ],
+   "basis": [
+    "Q397"
+   ],
+   "nature": "Engineering interpretation of local interface use"
+  },
+  "sov.out>selN.in": {
+   "template": "normal",
+   "endpoints": [
+    "sov",
+    "out",
+    "selN",
+    "in"
+   ],
+   "basis": [
+    "Q397"
+   ],
+   "nature": "Engineering interpretation of local interface use"
+  },
+  "selN.out>nmv.in": {
+   "template": "normal",
+   "endpoints": [
+    "selN",
+    "out",
+    "nmv",
+    "in"
+   ],
+   "basis": [
+    "Q397"
+   ],
+   "nature": "Engineering interpretation of local interface use"
+  },
+  "nmv.out>brakeN.in": {
+   "template": "normal",
+   "endpoints": [
+    "nmv",
+    "out",
+    "brakeN",
+    "in"
+   ],
+   "basis": [
+    "Q397"
+   ],
+   "nature": "Engineering interpretation of local interface use"
+  },
+  "h2.out>selA.in": {
+   "template": "hyd2",
+   "endpoints": [
+    "h2",
+    "out",
+    "selA",
+    "in"
+   ],
+   "basis": [
+    "Q397"
+   ],
+   "nature": "Engineering interpretation of local interface use"
+  },
+  "selA.out>amv.in": {
+   "template": "hyd2",
+   "endpoints": [
+    "selA",
+    "out",
+    "amv",
+    "in"
+   ],
+   "basis": [
+    "Q397"
+   ],
+   "nature": "Engineering interpretation of local interface use"
+  },
+  "amv.out>asv.in": {
+   "template": "reserve_line",
+   "endpoints": [
+    "amv",
+    "out",
+    "asv",
+    "in"
+   ],
+   "basis": [
+    "Q397"
+   ],
+   "nature": "Engineering interpretation of local interface use"
+  },
+  "asv.out>brakeA.in": {
+   "template": "reserve_line",
+   "endpoints": [
+    "asv",
+    "out",
+    "brakeA",
+    "in"
+   ],
+   "basis": [
+    "Q397"
+   ],
+   "nature": "Engineering interpretation of local interface use"
+  },
+  "acc.out>amv.in": {
+   "template": "release",
+   "endpoints": [
+    "acc",
+    "out",
+    "amv",
+    "in"
+   ],
+   "basis": [
+    "Q397"
+   ],
+   "nature": "Engineering interpretation of local interface use"
+  },
+  "acc.reserve>parking.supply": {
+   "template": "parking",
+   "endpoints": [
+    "acc",
+    "reserve",
+    "parking",
+    "supply"
+   ],
+   "basis": [
+    "E131"
+   ],
+   "nature": "Engineering interpretation of local interface use"
+  }
+ },
+ "internal": [
+  {
+   "node": "sov",
+   "inlet": "in",
+   "outlet": "out",
+   "basis": [
+    "Q397",
+    "Q398",
+    "Q402"
+   ],
+   "nature": "Named ports in the same device"
+  },
+  {
+   "node": "selN",
+   "inlet": "in",
+   "outlet": "out",
+   "basis": [
+    "Q397",
+    "Q398",
+    "Q402"
+   ],
+   "nature": "Named ports in the same device"
+  },
+  {
+   "node": "nmv",
+   "inlet": "in",
+   "outlet": "out",
+   "basis": [
+    "Q397",
+    "Q398",
+    "Q402"
+   ],
+   "nature": "Named ports in the same device"
+  },
+  {
+   "node": "selA",
+   "inlet": "in",
+   "outlet": "out",
+   "basis": [
+    "Q397",
+    "Q398",
+    "Q402"
+   ],
+   "nature": "Named ports in the same device"
+  },
+  {
+   "node": "amv",
+   "inlet": "in",
+   "outlet": "out",
+   "basis": [
+    "Q397",
+    "Q398",
+    "Q402"
+   ],
+   "nature": "Named ports in the same device"
+  },
+  {
+   "node": "asv",
+   "inlet": "in",
+   "outlet": "out",
+   "basis": [
+    "Q397",
+    "Q398",
+    "Q402"
+   ],
+   "nature": "Named ports in the same device"
+  }
+ ],
+ "physical_projection": {
+  "selA.out>amv.in": [
+   "s",
+   "m"
+  ],
+  "acc.out>amv.in": [
+   "a",
+   "m"
+  ]
+ },
+ "storage_node": "acc",
+ "basis": [
+  "Q397"
+ ],
+ "note": "Physical projection is separate. A compressed record can span multiple segments.",
+ "physical_aliases": {
+  "selA.out": "selector.reserve_out",
+  "acc.out": "accumulator.fluid",
+  "amv.in": "reserve_meter.in"
+ },
+ "physical_asset_aliases": {}
+}

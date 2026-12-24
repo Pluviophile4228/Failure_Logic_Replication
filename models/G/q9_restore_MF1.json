@@ -1,0 +1,392 @@
+{
+ "goal": "1.1.MF1",
+ "context": "takeoff_roll; pilot=0; stable, persistent, exclusive same block",
+ "source": "ARP4761A pp476-480 Q.9-1 to Q.9-3",
+ "target": [
+  "Observer.hit",
+  "1"
+ ],
+ "allocation": "Specified observer. Pilot reference and wheel response via separate ports, p477",
+ "axes": {
+  "Pedals": {
+   "values": [
+    "ok",
+    "Loss_Braking",
+    "Untimely_Braking"
+   ],
+   "kind": "fault",
+   "source": "ARP4761A p478 Fig Q.9-2"
+  },
+  "EPWR": {
+   "values": [
+    "ok",
+    "Loss"
+   ],
+   "kind": "fault",
+   "source": "ARP4761A p478 Fig Q.9-2"
+  },
+  "HPS": {
+   "values": [
+    "ok",
+    "Loss"
+   ],
+   "kind": "fault",
+   "source": "ARP4761A p478 Fig Q.9-2"
+  },
+  "CTRL": {
+   "values": [
+    "ok",
+    "Loss_Braking",
+    "Untimely_Braking"
+   ],
+   "kind": "fault",
+   "source": "ARP4761A p478 Fig Q.9-2; p479-480 Fig Q.9-3"
+  },
+  "Actuation": {
+   "values": [
+    "ok",
+    "Loss_Braking",
+    "Untimely_Braking"
+   ],
+   "kind": "fault",
+   "source": "ARP4761A p478 Fig Q.9-2"
+  }
+ },
+ "nodes": {
+  "Pilot.CMD_Output": {
+   "type": "Pilot",
+   "axis": null,
+   "in": {}
+  },
+  "Pedals.CMD_Output": {
+   "type": "Pedals",
+   "axis": "Pedals",
+   "in": {
+    "CMD_Input": [
+     "q1",
+     "Pilot.CMD_Output"
+    ]
+   }
+  },
+  "EPWR.Power_Output": {
+   "type": "EPWR",
+   "axis": "EPWR",
+   "in": {}
+  },
+  "HPS.Hydraulic_Output": {
+   "type": "HPS",
+   "axis": "HPS",
+   "in": {}
+  },
+  "CTRL.CMD_Output": {
+   "type": "CTRL",
+   "axis": "CTRL",
+   "in": {
+    "CMD_Input": [
+     "q3",
+     "Pedals.CMD_Output"
+    ],
+    "Power_Input": [
+     "q4",
+     "EPWR.Power_Output"
+    ]
+   }
+  },
+  "Actuation.CMD_Output": {
+   "type": "Actuation",
+   "axis": "Actuation",
+   "in": {
+    "CMD_Input": [
+     "q5",
+     "CTRL.CMD_Output"
+    ],
+    "Hydraulic_Input": [
+     "q6",
+     "HPS.Hydraulic_Output"
+    ]
+   }
+  },
+  "Wheels.Wheel_Status": {
+   "type": "Wheels",
+   "axis": null,
+   "in": {
+    "CMD_Input": [
+     "q7",
+     "Actuation.CMD_Output"
+    ]
+   }
+  },
+  "Observer.hit": {
+   "type": "Observe",
+   "axis": null,
+   "in": {
+    "CMD_Input": [
+     "q2",
+     "Pilot.CMD_Output"
+    ],
+    "Wheel_Status": [
+     "q8",
+     "Wheels.Wheel_Status"
+    ]
+   }
+  }
+ },
+ "types": {
+  "Pilot": {
+   "inputs": [],
+   "rows": [
+    [
+     "*",
+     [],
+     "0"
+    ]
+   ],
+   "source": "ARP4761A p478 Fig Q.9-2 Note 1, p477"
+  },
+  "Pedals": {
+   "inputs": [
+    "CMD_Input"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "Loss_Braking",
+     [
+      "*"
+     ],
+     "0"
+    ],
+    [
+     "Untimely_Braking",
+     [
+      "*"
+     ],
+     "1"
+    ]
+   ],
+   "source": "ARP4761A p478 Fig Q.9-2"
+  },
+  "EPWR": {
+   "inputs": [],
+   "rows": [
+    [
+     "ok",
+     [],
+     "1"
+    ],
+    [
+     "Loss",
+     [],
+     "0"
+    ]
+   ],
+   "source": "ARP4761A p478 Fig Q.9-2"
+  },
+  "HPS": {
+   "inputs": [],
+   "rows": [
+    [
+     "ok",
+     [],
+     "1"
+    ],
+    [
+     "Loss",
+     [],
+     "0"
+    ]
+   ],
+   "source": "ARP4761A p478 Fig Q.9-2"
+  },
+  "CTRL": {
+   "inputs": [
+    "CMD_Input",
+    "Power_Input"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "ok",
+     [
+      "*",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "Loss_Braking",
+     [
+      "*",
+      "*"
+     ],
+     "0"
+    ],
+    [
+     "Untimely_Braking",
+     [
+      "*",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "Untimely_Braking",
+     [
+      "*",
+      "0"
+     ],
+     "0"
+    ]
+   ],
+   "source": "ARP4761A p478 Fig Q.9-2; p479-480 Fig Q.9-3"
+  },
+  "Actuation": {
+   "inputs": [
+    "CMD_Input",
+    "Hydraulic_Input"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "ok",
+     [
+      "*",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "Loss_Braking",
+     [
+      "*",
+      "*"
+     ],
+     "0"
+    ],
+    [
+     "Untimely_Braking",
+     [
+      "*",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "Untimely_Braking",
+     [
+      "*",
+      "0"
+     ],
+     "0"
+    ]
+   ],
+   "source": "ARP4761A p478 Fig Q.9-2"
+  },
+  "Wheels": {
+   "inputs": [
+    "CMD_Input"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1"
+     ],
+     "1"
+    ]
+   ],
+   "source": "ARP4761A p478 Fig Q.9-2"
+  },
+  "Observe": {
+   "inputs": [
+    "CMD_Input",
+    "Wheel_Status"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1"
+     ],
+     "0"
+    ]
+   ],
+   "source": "p477; Fig Q.9-2"
+  }
+ }
+}

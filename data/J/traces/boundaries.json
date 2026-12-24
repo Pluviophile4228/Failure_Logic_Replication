@@ -1,0 +1,401 @@
+[
+ {
+  "test": "same_multivalued",
+  "allowed": [
+   {
+    "design": {
+     "a": 0,
+     "b": 0
+    },
+    "Y": [
+     "0",
+     "1"
+    ],
+    "marginal": [
+     [
+      "0",
+      "1"
+     ]
+    ]
+   },
+   {
+    "design": {
+     "a": 1,
+     "b": 1
+    },
+    "Y": [
+     "0",
+     "1"
+    ],
+    "marginal": [
+     [
+      "0",
+      "1"
+     ]
+    ]
+   }
+  ],
+  "lookup": false,
+  "outcome_union": [
+   "0",
+   "1"
+  ],
+  "any_response": true,
+  "feasibility_change": false,
+  "guarantees_one": false,
+  "pair": null,
+  "local": 1
+ },
+ {
+  "test": "same_marginals",
+  "allowed": [
+   {
+    "design": {
+     "a": 0,
+     "b": 0
+    },
+    "Y": [
+     "00",
+     "11"
+    ],
+    "marginal": [
+     [
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1"
+     ]
+    ]
+   },
+   {
+    "design": {
+     "a": 1,
+     "b": 1
+    },
+    "Y": [
+     "01",
+     "10"
+    ],
+    "marginal": [
+     [
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1"
+     ]
+    ]
+   }
+  ],
+  "lookup": true,
+  "outcome_union": [
+   "00",
+   "01",
+   "10",
+   "11"
+  ],
+  "any_response": true,
+  "feasibility_change": false,
+  "guarantees_one": false,
+  "pair": [
+   {
+    "design": {
+     "a": 0,
+     "b": 0
+    },
+    "Y": [
+     "00",
+     "11"
+    ],
+    "marginal": [
+     [
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1"
+     ]
+    ]
+   },
+   {
+    "design": {
+     "a": 1,
+     "b": 1
+    },
+    "Y": [
+     "01",
+     "10"
+    ],
+    "marginal": [
+     [
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1"
+     ]
+    ]
+   }
+  ],
+  "local": null
+ },
+ {
+  "test": "one_empty",
+  "allowed": [
+   {
+    "design": {
+     "a": 0,
+     "b": 0
+    },
+    "Y": [],
+    "marginal": []
+   },
+   {
+    "design": {
+     "a": 1,
+     "b": 1
+    },
+    "Y": [
+     "1"
+    ],
+    "marginal": [
+     [
+      "1"
+     ]
+    ]
+   }
+  ],
+  "lookup": true,
+  "outcome_union": [
+   "1"
+  ],
+  "any_response": true,
+  "feasibility_change": true,
+  "guarantees_one": false,
+  "pair": [
+   {
+    "design": {
+     "a": 0,
+     "b": 0
+    },
+    "Y": [],
+    "marginal": []
+   },
+   {
+    "design": {
+     "a": 1,
+     "b": 1
+    },
+    "Y": [
+     "1"
+    ],
+    "marginal": [
+     [
+      "1"
+     ]
+    ]
+   }
+  ],
+  "local": null
+ },
+ {
+  "test": "both_empty",
+  "allowed": [
+   {
+    "design": {
+     "a": 0,
+     "b": 0
+    },
+    "Y": [],
+    "marginal": []
+   },
+   {
+    "design": {
+     "a": 1,
+     "b": 1
+    },
+    "Y": [],
+    "marginal": []
+   }
+  ],
+  "lookup": false,
+  "outcome_union": [],
+  "any_response": false,
+  "feasibility_change": false,
+  "guarantees_one": false,
+  "pair": null,
+  "local": null
+ },
+ {
+  "test": "coupled_xor",
+  "allowed": [
+   {
+    "design": {
+     "a": 0,
+     "b": 0
+    },
+    "Y": [
+     "0"
+    ],
+    "marginal": [
+     [
+      "0"
+     ]
+    ]
+   },
+   {
+    "design": {
+     "a": 1,
+     "b": 1
+    },
+    "Y": [
+     "0"
+    ],
+    "marginal": [
+     [
+      "0"
+     ]
+    ]
+   }
+  ],
+  "lookup": false,
+  "outcome_union": [
+   "0"
+  ],
+  "any_response": true,
+  "feasibility_change": false,
+  "guarantees_one": false,
+  "pair": null,
+  "local": null
+ },
+ {
+  "test": "coupled_a",
+  "allowed": [
+   {
+    "design": {
+     "a": 0,
+     "b": 0
+    },
+    "Y": [
+     "0"
+    ],
+    "marginal": [
+     [
+      "0"
+     ]
+    ]
+   },
+   {
+    "design": {
+     "a": 1,
+     "b": 1
+    },
+    "Y": [
+     "1"
+    ],
+    "marginal": [
+     [
+      "1"
+     ]
+    ]
+   }
+  ],
+  "lookup": true,
+  "outcome_union": [
+   "0",
+   "1"
+  ],
+  "any_response": true,
+  "feasibility_change": false,
+  "guarantees_one": false,
+  "pair": [
+   {
+    "design": {
+     "a": 0,
+     "b": 0
+    },
+    "Y": [
+     "0"
+    ],
+    "marginal": [
+     [
+      "0"
+     ]
+    ]
+   },
+   {
+    "design": {
+     "a": 1,
+     "b": 1
+    },
+    "Y": [
+     "1"
+    ],
+    "marginal": [
+     [
+      "1"
+     ]
+    ]
+   }
+  ],
+  "local": null
+ },
+ {
+  "test": "masked_after_substitution",
+  "allowed": [
+   {
+    "design": {
+     "a": 0,
+     "b": 0
+    },
+    "Y": [
+     "0"
+    ],
+    "marginal": [
+     [
+      "0"
+     ]
+    ]
+   },
+   {
+    "design": {
+     "a": 1,
+     "b": 1
+    },
+    "Y": [
+     "0"
+    ],
+    "marginal": [
+     [
+      "0"
+     ]
+    ]
+   }
+  ],
+  "lookup": false,
+  "outcome_union": [
+   "0"
+  ],
+  "any_response": true,
+  "feasibility_change": false,
+  "guarantees_one": false,
+  "pair": null,
+  "local": 1
+ },
+ {
+  "test": "no_design",
+  "allowed": [],
+  "lookup": false,
+  "outcome_union": [],
+  "any_response": false,
+  "feasibility_change": false,
+  "guarantees_one": false,
+  "pair": null,
+  "local": null
+ }
+]

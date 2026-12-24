@@ -1,0 +1,8 @@
+symbol,event,gate_leaf,rule,route_count,direct_routes,scope
+H1,h1.NO_SUPPLY,H1,K1,8,R001|R002|R003|R004|R005|R006|R007|R008,Conditional common or side-specific binding on listed routes
+H2,h2.NO_SUPPLY,H2,K1,8,R009|R010|R011|R012|R013|R014|R015|R016,Conditional common or side-specific binding on listed routes
+Ac,acc.NO_SUPPLY,ACC,K1,8,R017|R018|R019|R020|R021|R022|R023|R024,Conditional common or side-specific binding on listed routes
+S,sov.NO_FLOW,OFF,K2,8,R001|R002|R003|R004|R005|R006|R007|R008,Conditional common or side-specific binding on listed routes
+ML,amv_L.NO_FLOW,ML,K2,8,R009|R010|R011|R012|R017|R018|R019|R020,Conditional common or side-specific binding on listed routes
+MR,amv_R.NO_FLOW,MR,K2,8,R013|R014|R015|R016|R021|R022|R023|R024,Conditional common or side-specific binding on listed routes
+Js,selector.STUCK_NORMAL,FS,selector,8,R009|R010|R011|R012|R013|R014|R015|R016,Synthetic only. The direct cut is the alternate passage. D also requires timely opening for release.

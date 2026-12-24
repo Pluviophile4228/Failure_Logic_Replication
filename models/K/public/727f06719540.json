@@ -1,0 +1,646 @@
+{
+ "goal": {
+  "function": "Provide XX Command",
+  "quantity": "usable command",
+  "receiver_type": "criterion"
+ },
+ "source": "IV Fig.4；设备层 H1–4 与任务 §5 的试设",
+ "context": "有需求且稳定。设备丧失保持至观察时刻。",
+ "services": [
+  {
+   "id": "root",
+   "function": "Provide XX Command",
+   "bearer": null,
+   "implements": [
+    "service"
+   ]
+  },
+  {
+   "id": "service",
+   "function": null,
+   "bearer": [
+    "C1",
+    "C2"
+   ],
+   "implements": []
+  }
+ ],
+ "ports": {
+  "S1": {
+   "owner": "S1",
+   "quantity": "local",
+   "direction": "out"
+  },
+  "C1": {
+   "owner": "C1",
+   "quantity": "usable command",
+   "direction": "out"
+  },
+  "C1@home": {
+   "owner": "C1",
+   "direction": "in",
+   "quantity": "local"
+  },
+  "C1@other": {
+   "owner": "C1",
+   "direction": "in",
+   "quantity": "cross"
+  },
+  "C2": {
+   "owner": "C2",
+   "quantity": "usable command",
+   "direction": "out"
+  },
+  "C2@other": {
+   "owner": "C2",
+   "direction": "in",
+   "quantity": "cross"
+  },
+  "C2@home": {
+   "owner": "C2",
+   "direction": "in",
+   "quantity": "local"
+  },
+  "S2": {
+   "owner": "S2",
+   "quantity": "local",
+   "direction": "out"
+  },
+  "OUT": {
+   "owner": "OUT",
+   "quantity": "local",
+   "direction": "out"
+  },
+  "OUT@ch1": {
+   "owner": "OUT",
+   "direction": "in",
+   "quantity": "usable command"
+  },
+  "OUT@ch2": {
+   "owner": "OUT",
+   "direction": "in",
+   "quantity": "usable command"
+  }
+ },
+ "objects": {
+  "S1": "sensor",
+  "C1": "computer",
+  "C2": "computer",
+  "S2": "sensor",
+  "OUT": "criterion"
+ },
+ "relations": [
+  {
+   "id": "C1@home",
+   "type": "transfer",
+   "src": [
+    "S1"
+   ],
+   "dst": [
+    "C1@home"
+   ]
+  },
+  {
+   "id": "C1@other",
+   "type": "possible",
+   "src": [
+    "S2"
+   ],
+   "dst": [
+    "C1@other"
+   ]
+  },
+  {
+   "id": "fn_C1",
+   "type": "dependency",
+   "src": [
+    "C1@home",
+    "C1@other"
+   ],
+   "dst": [
+    "C1"
+   ]
+  },
+  {
+   "id": "C2@other",
+   "type": "possible",
+   "src": [
+    "S1"
+   ],
+   "dst": [
+    "C2@other"
+   ]
+  },
+  {
+   "id": "C2@home",
+   "type": "transfer",
+   "src": [
+    "S2"
+   ],
+   "dst": [
+    "C2@home"
+   ]
+  },
+  {
+   "id": "fn_C2",
+   "type": "dependency",
+   "src": [
+    "C2@other",
+    "C2@home"
+   ],
+   "dst": [
+    "C2"
+   ]
+  },
+  {
+   "id": "OUT@ch1",
+   "type": "transfer",
+   "src": [
+    "C1"
+   ],
+   "dst": [
+    "OUT@ch1"
+   ]
+  },
+  {
+   "id": "OUT@ch2",
+   "type": "transfer",
+   "src": [
+    "C2"
+   ],
+   "dst": [
+    "OUT@ch2"
+   ]
+  },
+  {
+   "id": "fn_OUT",
+   "type": "dependency",
+   "src": [
+    "OUT@ch1",
+    "OUT@ch2"
+   ],
+   "dst": [
+    "OUT"
+   ]
+  }
+ ],
+ "contracts": [
+  "fn_C1",
+  "fn_C2",
+  "fn_OUT"
+ ],
+ "fields": {
+  "L1": {
+   "domain": [
+    0,
+    1
+   ],
+   "users": [
+    "C1"
+   ],
+   "port": "other",
+   "source": "S2",
+   "prompt": "C1 的 other 端是否装有来自 S2 的连接？"
+  },
+  "U1": {
+   "domain": [
+    0,
+    1
+   ],
+   "users": [
+    "C1"
+   ],
+   "port": "other",
+   "source": "S2",
+   "prompt": "C1 的 other 端按规约能否将 S2 的反馈用于计算指令？"
+  },
+  "L2": {
+   "domain": [
+    0,
+    1
+   ],
+   "users": [
+    "C2"
+   ],
+   "port": "other",
+   "source": "S1",
+   "prompt": "C2 的 other 端是否装有来自 S1 的连接？"
+  },
+  "U2": {
+   "domain": [
+    0,
+    1
+   ],
+   "users": [
+    "C2"
+   ],
+   "port": "other",
+   "source": "S1",
+   "prompt": "C2 的 other 端按规约能否将 S1 的反馈用于计算指令？"
+  }
+ },
+ "nodes": {
+  "S1": {
+   "type": "sensor",
+   "axis": "S1",
+   "links": {},
+   "features": {
+    "channel": "1",
+    "policy": "one-valid"
+   }
+  },
+  "C1": {
+   "type": "computer",
+   "axis": "C1",
+   "links": {
+    "home": {
+     "src": "S1",
+     "role": "local",
+     "enabled": null
+    },
+    "other": {
+     "src": "S2",
+     "role": "cross",
+     "enabled": "L1"
+    }
+   },
+   "features": {
+    "channel": "1",
+    "policy": "one-valid"
+   },
+   "bindings": {
+    "permission": "U1"
+   }
+  },
+  "C2": {
+   "type": "computer",
+   "axis": "C2",
+   "links": {
+    "other": {
+     "src": "S1",
+     "role": "cross",
+     "enabled": "L2"
+    },
+    "home": {
+     "src": "S2",
+     "role": "local",
+     "enabled": null
+    }
+   },
+   "features": {
+    "channel": "2",
+    "policy": "one-valid"
+   },
+   "bindings": {
+    "permission": "U2"
+   }
+  },
+  "S2": {
+   "type": "sensor",
+   "axis": "S2",
+   "links": {},
+   "features": {
+    "channel": "2",
+    "policy": "one-valid"
+   }
+  },
+  "OUT": {
+   "type": "criterion",
+   "axis": null,
+   "links": {
+    "ch1": {
+     "src": "C1",
+     "role": "source1",
+     "enabled": null
+    },
+    "ch2": {
+     "src": "C2",
+     "role": "source2",
+     "enabled": null
+    }
+   },
+   "features": {}
+  }
+ },
+ "rules": [
+  {
+   "id": "sense",
+   "types": [
+    "sensor"
+   ],
+   "pins": [],
+   "rows": [
+    [
+     "ok",
+     [],
+     "1"
+    ],
+    [
+     "loss",
+     [],
+     "0"
+    ]
+   ],
+   "when": {},
+   "basis": "H1"
+  },
+  {
+   "id": "loss",
+   "types": [
+    "criterion"
+   ],
+   "pins": [
+    "source1",
+    "source2"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "*"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "*",
+      "1"
+     ],
+     "0"
+    ]
+   ],
+   "when": {},
+   "basis": "H3 需求观察"
+  },
+  {
+   "id": "fixed",
+   "types": [
+    "computer"
+   ],
+   "pins": [
+    "local"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "loss",
+     [
+      "*"
+     ],
+     "0"
+    ]
+   ],
+   "when": {
+    "policy": [
+     "one-valid"
+    ]
+   },
+   "basis": "H2，§5.2 用途假设"
+  },
+  {
+   "id": "monitor",
+   "types": [
+    "computer"
+   ],
+   "pins": [
+    "local",
+    "cross"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "0",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "loss",
+     [
+      "*",
+      "*"
+     ],
+     "0"
+    ]
+   ],
+   "when": {
+    "policy": [
+     "one-valid"
+    ],
+    "permission": [
+     0
+    ]
+   },
+   "basis": "H2，§5.2 用途假设"
+  },
+  {
+   "id": "alternate",
+   "types": [
+    "computer"
+   ],
+   "pins": [
+    "local",
+    "cross"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "0",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "loss",
+     [
+      "*",
+      "*"
+     ],
+     "0"
+    ]
+   ],
+   "when": {
+    "policy": [
+     "one-valid"
+    ],
+    "permission": [
+     1
+    ]
+   },
+   "basis": "H2，§5.2 用途假设"
+  },
+  {
+   "id": "dual-required",
+   "types": [
+    "computer"
+   ],
+   "pins": [
+    "local",
+    "cross"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "0",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "loss",
+     [
+      "*",
+      "*"
+     ],
+     "0"
+    ]
+   ],
+   "when": {
+    "policy": [
+     "both"
+    ],
+    "permission": [
+     1
+    ]
+   },
+   "basis": "试验排除项"
+  }
+ ],
+ "axes": {
+  "S1": {
+   "values": [
+    "ok",
+    "loss"
+   ],
+   "source": "H1–4",
+   "kind": "fault"
+  },
+  "C1": {
+   "values": [
+    "ok",
+    "loss"
+   ],
+   "source": "H1–4",
+   "kind": "fault"
+  },
+  "C2": {
+   "values": [
+    "ok",
+    "loss"
+   ],
+   "source": "H1–4",
+   "kind": "fault"
+  },
+  "S2": {
+   "values": [
+    "ok",
+    "loss"
+   ],
+   "source": "H1–4",
+   "kind": "fault"
+  }
+ },
+ "target": [
+  "OUT",
+  "1"
+ ],
+ "known": {}
+}

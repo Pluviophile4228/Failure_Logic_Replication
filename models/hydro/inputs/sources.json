@@ -1,0 +1,22 @@
+{
+ "documents": {
+  "ARP4761A": "FEC5A91F9A8B7E724238EE10D47840CA5B2D3FAE09F5F13B0B068F257C2F8D70",
+  "ARP4754B": "97650C160952F36B50B1CAA698EF9B5912343FCBAAF50CF0104E5779B0C6B2F3"
+ },
+ "locations": {
+  "Q384": "ARP4761A Appendix Q, working p. 384 Tables Q.5-1 and Q.5-2",
+  "Q385": "ARP4761A Appendix Q, working p. 385 Sec. Q.5.4.3",
+  "Q393": "ARP4761A Appendix Q, working p. 393 Sec. Q.6.2.1.2.2",
+  "Q395": "ARP4761A Appendix Q, working p. 395 Fig. Q.6-2",
+  "Q396": "ARP4761A Appendix Q, working p. 396",
+  "Q397": "ARP4761A Appendix Q, working p. 397 Fig. Q.6-3",
+  "Q398": "ARP4761A Appendix Q, working p. 398 mode descriptions",
+  "Q399": "ARP4761A Appendix Q, working p. 399",
+  "Q402": "ARP4761A Appendix Q, working p. 402 Table Q.6-3 and piston sets",
+  "Q403": "ARP4761A Appendix Q, working p. 403",
+  "E129": "ARP4754B Appendix E, working p. 129 Table E11",
+  "E131": "ARP4754B Appendix E, working p. 131",
+  "E140": "ARP4754B Appendix E, working p. 140",
+  "E141": "ARP4754B Appendix E, working p. 141 Table E18"
+ }
+}

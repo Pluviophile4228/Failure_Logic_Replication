@@ -1,0 +1,10 @@
+gate,operation,inputs,output,direction,guard,source,assumptions
+G02,TRANSFER,Z,TL,implies,Capacity bridge only when no other clamping energy remains. Not reversible.,Q384 Q385 Q395 Q393 Q395 Q402,K A1 A2
+G03,AND,N0|X0,Z,iff,Both inlet groups cover all eight logical wheels.,Q393 Q395 Q395 Q402,K A5
+G06,OR,H1|OFF|SN,N0,implies,All normal routes cut upstream. No residual below the cut.,Q397 Q395 Q402,K A2 A3
+G11,OR,J0|LX|MX,X0,implies,No other energy downstream. LX requires evidence of an actual common segment.,Q397 Q402 Q398 Q402,K A2 A3 A5
+G12,AND,J2|JE,J0,iff,Both sources disabled. No stochastic independence assumption.,Q397 Q402,K
+G13,OR,H2|SA|L2,J2,implies,Second supply only. Exclude stored energy from this branch.,Q397 Q395 Q398,K A2 A3
+G14,OR,ACC|LE,JE,implies,Accumulator branch only.,Q397 Q402,K A2 A3
+G15,AND,ML|MR,MX,iff,Both side channels blocked.,Q397 Q402,K A5
+G25,TRANSFER,FS,SA,implies,Stuck throughout demand. Alternate passage closed.,Q395 Q397,K A3

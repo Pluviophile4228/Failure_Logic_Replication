@@ -1,0 +1,10 @@
+{
+ "1.1": [
+  "Manual demand only. Wheel-to-valve identity is not established. No continuous pressure or deceleration model.",
+  "Shared resources by themselves do not establish a common failure."
+ ],
+ "1.2": [
+  "ICD-1001 is an aggregate command. Activation and acceptance timing unresolved.",
+  "A local ICD-1002 response time cannot supply the missing deadline."
+ ]
+}

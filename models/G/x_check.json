@@ -1,0 +1,1094 @@
+{
+ "goal": "FC03 Left CHECK only",
+ "source": "Aircraft X FAA TC-15/62 Table44 p165",
+ "context": "Left OL PFD, shared sensor #1, same instant before crew or internal response. Monitor statuses concern IL, not validity of original OL data. Graph fault acts on received p. No OL outage except DC1ESS. Independent truth is a hypothetical test condition.",
+ "allocation": "Analyst selects observation role. Endpoint determined by chapter 7 configuration. Bus assignments in Fig43. No tree input.",
+ "target": [
+  "IL.feedback",
+  "CHECK"
+ ],
+ "axes": {
+  "DC1ESS": {
+   "values": [
+    "ok",
+    "loss"
+   ],
+   "source": "p161 Fig43 supply; ideal power and persistent unit loss assumed",
+   "kind": "fault"
+  },
+  "IL": {
+   "values": [
+    "ok",
+    "loss"
+   ],
+   "source": "Fig49 degraded",
+   "kind": "fault"
+  },
+  "sensor1": {
+   "values": [
+    "nominal",
+    "biased"
+   ],
+   "source": "selected #1 parameter; conditional source error, received valid",
+   "kind": "fault"
+  },
+  "OL_graphics": {
+   "values": [
+    "faithful",
+    "small",
+    "significant"
+   ],
+   "source": "qualitative deviation injected up to feedback tap. No threshold added",
+   "kind": "fault"
+  },
+  "panel": {
+   "values": [
+    "copies",
+    "displaced"
+   ],
+   "source": "conditional visible error after feedback tap, prior to any internal reaction",
+   "kind": "fault"
+  },
+  "independent": {
+   "values": [
+    "absent",
+    "present"
+   ],
+   "source": "independent current truth only in a controlled hypothetical test",
+   "kind": "external"
+  },
+  "P_valid": {
+   "values": [
+    "0",
+    "1"
+   ],
+   "source": "Table46 monitoring copy only",
+   "kind": "external"
+  },
+  "F_valid": {
+   "values": [
+    "0",
+    "1"
+   ],
+   "source": "Table46 feedback data only",
+   "kind": "external"
+  }
+ },
+ "types": {
+  "bus_input": {
+   "source": "p161 Fig43 supply; ideal power and persistent unit loss assumed",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "ok",
+     [],
+     "1"
+    ],
+    [
+     "loss",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "screen_input": {
+   "source": "pp171-175 Figs49-50 same selected source",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "ok",
+     [],
+     "0"
+    ],
+    [
+     "loss",
+     [],
+     "1"
+    ]
+   ]
+  },
+  "fixedOL": {
+   "source": "OL in PFD, no independent OL outage",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "energized": {
+   "source": "p161 Fig43 supply; ideal power and persistent unit loss assumed",
+   "inputs": [
+    "bus",
+    "down"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1"
+     ],
+     "0"
+    ]
+   ]
+  },
+  "source1": {
+   "source": "pp171-175 Figs49-50 same selected source",
+   "inputs": [],
+   "domain": [
+    "nominal",
+    "biased"
+   ],
+   "rows": [
+    [
+     "nominal",
+     [],
+     "nominal"
+    ],
+    [
+     "biased",
+     [],
+     "biased"
+    ]
+   ]
+  },
+  "graphic": {
+   "source": "pp171-175 Figs49-50 same selected source",
+   "inputs": [
+    "p",
+    "on"
+   ],
+   "domain": [
+    "off",
+    "nominal",
+    "biased",
+    "nominal_small",
+    "nominal_significant",
+    "biased_small",
+    "biased_significant"
+   ],
+   "rows": [
+    [
+     "faithful",
+     [
+      "nominal",
+      "0"
+     ],
+     "off"
+    ],
+    [
+     "faithful",
+     [
+      "nominal",
+      "1"
+     ],
+     "nominal"
+    ],
+    [
+     "faithful",
+     [
+      "biased",
+      "0"
+     ],
+     "off"
+    ],
+    [
+     "faithful",
+     [
+      "biased",
+      "1"
+     ],
+     "biased"
+    ],
+    [
+     "small",
+     [
+      "nominal",
+      "0"
+     ],
+     "off"
+    ],
+    [
+     "small",
+     [
+      "nominal",
+      "1"
+     ],
+     "nominal_small"
+    ],
+    [
+     "small",
+     [
+      "biased",
+      "0"
+     ],
+     "off"
+    ],
+    [
+     "small",
+     [
+      "biased",
+      "1"
+     ],
+     "biased_small"
+    ],
+    [
+     "significant",
+     [
+      "nominal",
+      "0"
+     ],
+     "off"
+    ],
+    [
+     "significant",
+     [
+      "nominal",
+      "1"
+     ],
+     "nominal_significant"
+    ],
+    [
+     "significant",
+     [
+      "biased",
+      "0"
+     ],
+     "off"
+    ],
+    [
+     "significant",
+     [
+      "biased",
+      "1"
+     ],
+     "biased_significant"
+    ]
+   ]
+  },
+  "value": {
+   "source": "p178 Fig53 graphics tap does not cover final screen; no superposition rule. Output masked if off",
+   "inputs": [
+    "tap"
+   ],
+   "domain": [
+    "correct",
+    "wrong"
+   ],
+   "rows": [
+    [
+     "copies",
+     [
+      "off"
+     ],
+     "correct"
+    ],
+    [
+     "copies",
+     [
+      "nominal"
+     ],
+     "correct"
+    ],
+    [
+     "copies",
+     [
+      "biased"
+     ],
+     "wrong"
+    ],
+    [
+     "copies",
+     [
+      "nominal_small"
+     ],
+     "wrong"
+    ],
+    [
+     "copies",
+     [
+      "nominal_significant"
+     ],
+     "wrong"
+    ],
+    [
+     "displaced",
+     [
+      "off"
+     ],
+     "correct"
+    ],
+    [
+     "displaced",
+     [
+      "nominal"
+     ],
+     "wrong"
+    ]
+   ]
+  },
+  "panel_output": {
+   "source": "p178 Fig53 graphics tap does not cover final screen",
+   "inputs": [
+    "v",
+    "on"
+   ],
+   "domain": [
+    "correct",
+    "wrong",
+    "off"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "correct",
+      "0"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "correct",
+      "1"
+     ],
+     "correct"
+    ],
+    [
+     "*",
+     [
+      "wrong",
+      "0"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "wrong",
+      "1"
+     ],
+     "wrong"
+    ]
+   ]
+  },
+  "compare_to_truth": {
+   "source": "Aircraft X FAA TC-15/62 Table44 p165 test fixture compares OL image with an independent truth only. Off excluded from erroneous display",
+   "inputs": [
+    "visible"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "absent",
+     [
+      "off"
+     ],
+     "0"
+    ],
+    [
+     "present",
+     [
+      "correct"
+     ],
+     "0"
+    ],
+    [
+     "present",
+     [
+      "wrong"
+     ],
+     "1"
+    ],
+    [
+     "present",
+     [
+      "off"
+     ],
+     "0"
+    ]
+   ]
+  },
+  "receive_P": {
+   "source": "pp171-175 Figs49-50 same selected source",
+   "inputs": [
+    "p"
+   ],
+   "domain": [
+    "nominal",
+    "biased",
+    "NV"
+   ],
+   "rows": [
+    [
+     "0",
+     [
+      "nominal"
+     ],
+     "NV"
+    ],
+    [
+     "0",
+     [
+      "biased"
+     ],
+     "NV"
+    ],
+    [
+     "1",
+     [
+      "nominal"
+     ],
+     "nominal"
+    ],
+    [
+     "1",
+     [
+      "biased"
+     ],
+     "biased"
+    ]
+   ]
+  },
+  "receive_graphic": {
+   "source": "pp171-175 Figs49-50 same selected source",
+   "inputs": [
+    "f"
+   ],
+   "domain": [
+    "NV",
+    "nominal",
+    "biased",
+    "nominal_small",
+    "nominal_significant",
+    "biased_small",
+    "biased_significant"
+   ],
+   "rows": [
+    [
+     "0",
+     [
+      "off"
+     ],
+     "NV"
+    ],
+    [
+     "0",
+     [
+      "nominal"
+     ],
+     "NV"
+    ],
+    [
+     "0",
+     [
+      "biased"
+     ],
+     "NV"
+    ],
+    [
+     "0",
+     [
+      "nominal_small"
+     ],
+     "NV"
+    ],
+    [
+     "0",
+     [
+      "nominal_significant"
+     ],
+     "NV"
+    ],
+    [
+     "0",
+     [
+      "biased_small"
+     ],
+     "NV"
+    ],
+    [
+     "0",
+     [
+      "biased_significant"
+     ],
+     "NV"
+    ],
+    [
+     "1",
+     [
+      "off"
+     ],
+     "NV"
+    ],
+    [
+     "1",
+     [
+      "nominal"
+     ],
+     "nominal"
+    ],
+    [
+     "1",
+     [
+      "biased"
+     ],
+     "biased"
+    ],
+    [
+     "1",
+     [
+      "nominal_small"
+     ],
+     "nominal_small"
+    ],
+    [
+     "1",
+     [
+      "nominal_significant"
+     ],
+     "nominal_significant"
+    ],
+    [
+     "1",
+     [
+      "biased_small"
+     ],
+     "biased_small"
+    ],
+    [
+     "1",
+     [
+      "biased_significant"
+     ],
+     "biased_significant"
+    ]
+   ]
+  },
+  "table46": {
+   "source": "pp171-175 Figs49-50 same selected source; Table46",
+   "inputs": [
+    "p",
+    "reverse",
+    "on"
+   ],
+   "domain": [
+    "unavailable",
+    "inhibited",
+    "NOT_MON",
+    "none",
+    "CHECK"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "nominal",
+      "NV",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "nominal",
+      "NV",
+      "1"
+     ],
+     "NOT_MON"
+    ],
+    [
+     "*",
+     [
+      "nominal",
+      "nominal",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "nominal",
+      "nominal",
+      "1"
+     ],
+     "none"
+    ],
+    [
+     "*",
+     [
+      "nominal",
+      "biased",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "nominal",
+      "nominal_small",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "nominal",
+      "nominal_small",
+      "1"
+     ],
+     "none"
+    ],
+    [
+     "*",
+     [
+      "nominal",
+      "nominal_significant",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "nominal",
+      "nominal_significant",
+      "1"
+     ],
+     "CHECK"
+    ],
+    [
+     "*",
+     [
+      "nominal",
+      "biased_small",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "nominal",
+      "biased_significant",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "NV",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "NV",
+      "1"
+     ],
+     "NOT_MON"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "nominal",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "biased",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "biased",
+      "1"
+     ],
+     "none"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "nominal_small",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "nominal_significant",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "biased_small",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "biased_small",
+      "1"
+     ],
+     "none"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "biased_significant",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "biased",
+      "biased_significant",
+      "1"
+     ],
+     "CHECK"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "NV",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "NV",
+      "1"
+     ],
+     "inhibited"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "nominal",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "nominal",
+      "1"
+     ],
+     "NOT_MON"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "biased",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "biased",
+      "1"
+     ],
+     "NOT_MON"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "nominal_small",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "nominal_small",
+      "1"
+     ],
+     "NOT_MON"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "nominal_significant",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "nominal_significant",
+      "1"
+     ],
+     "NOT_MON"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "biased_small",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "biased_small",
+      "1"
+     ],
+     "NOT_MON"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "biased_significant",
+      "0"
+     ],
+     "unavailable"
+    ],
+    [
+     "*",
+     [
+      "NV",
+      "biased_significant",
+      "1"
+     ],
+     "NOT_MON"
+    ]
+   ]
+  }
+ },
+ "nodes": {
+  "DC1ESS.live": {
+   "type": "bus_input",
+   "axis": "DC1ESS",
+   "in": {}
+  },
+  "IL.down": {
+   "type": "screen_input",
+   "axis": "IL",
+   "in": {}
+  },
+  "OL.down": {
+   "type": "fixedOL",
+   "axis": null,
+   "in": {}
+  },
+  "OL.live": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "OL.live_bus",
+     "DC1ESS.live"
+    ],
+    "down": [
+     "OL.live_down",
+     "OL.down"
+    ]
+   }
+  },
+  "IL.live": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "IL.live_bus",
+     "DC1ESS.live"
+    ],
+    "down": [
+     "IL.live_down",
+     "IL.down"
+    ]
+   }
+  },
+  "P1.airspeed": {
+   "type": "source1",
+   "axis": "sensor1",
+   "in": {}
+  },
+  "OL.F": {
+   "type": "graphic",
+   "axis": "OL_graphics",
+   "in": {
+    "p": [
+     "OL.F_p",
+     "P1.airspeed"
+    ],
+    "on": [
+     "OL.F_on",
+     "OL.live"
+    ]
+   }
+  },
+  "OL.value": {
+   "type": "value",
+   "axis": "panel",
+   "in": {
+    "tap": [
+     "OL.value_tap",
+     "OL.F"
+    ]
+   }
+  },
+  "OL.visible": {
+   "type": "panel_output",
+   "axis": null,
+   "in": {
+    "v": [
+     "OL.visible_v",
+     "OL.value"
+    ],
+    "on": [
+     "OL.visible_on",
+     "OL.live"
+    ]
+   }
+  },
+  "Truth.error": {
+   "type": "compare_to_truth",
+   "axis": "independent",
+   "in": {
+    "visible": [
+     "Truth.error_visible",
+     "OL.visible"
+    ]
+   }
+  },
+  "IL.direct": {
+   "type": "receive_P",
+   "axis": "P_valid",
+   "in": {
+    "p": [
+     "IL.direct_p",
+     "P1.airspeed"
+    ]
+   }
+  },
+  "IL.inverse": {
+   "type": "receive_graphic",
+   "axis": "F_valid",
+   "in": {
+    "f": [
+     "IL.inverse_f",
+     "OL.F"
+    ]
+   }
+  },
+  "IL.feedback": {
+   "type": "table46",
+   "axis": null,
+   "in": {
+    "p": [
+     "IL.feedback_p",
+     "IL.direct"
+    ],
+    "reverse": [
+     "IL.feedback_reverse",
+     "IL.inverse"
+    ],
+    "on": [
+     "IL.feedback_on",
+     "IL.live"
+    ]
+   }
+  }
+ },
+ "cutsets": false
+}

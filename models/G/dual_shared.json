@@ -1,0 +1,255 @@
+{
+ "goal": "Loss of Provide XX Command",
+ "context": "试算B，每台计算机可读取两个传感器。假设H4 四个独立标识可分别失效并持续至观察时刻。没有时序限制，不给切换机构添加故障。",
+ "allocation": "分析者指定观察指令供给端，固定有指令需求，在状态稳定后检查有无可用指令。原文未给延迟或降级判据。",
+ "source": "文献[5] 第3页图4及第IV节设计说明。只确认反馈采集送至指令计算。",
+ "target": [
+  "Obs.loss",
+  "1"
+ ],
+ "axes": {
+  "S1": {
+   "values": [
+    "ok",
+    "loss"
+   ],
+   "kind": "fault",
+   "source": "H1"
+  },
+  "S2": {
+   "values": [
+    "ok",
+    "loss"
+   ],
+   "kind": "fault",
+   "source": "H1"
+  },
+  "C1": {
+   "values": [
+    "ok",
+    "loss"
+   ],
+   "kind": "fault",
+   "source": "H2"
+  },
+  "C2": {
+   "values": [
+    "ok",
+    "loss"
+   ],
+   "kind": "fault",
+   "source": "H2"
+  }
+ },
+ "types": {
+  "Measure": {
+   "inputs": [],
+   "rows": [
+    [
+     "ok",
+     [],
+     "1"
+    ],
+    [
+     "loss",
+     [],
+     "0"
+    ]
+   ],
+   "source": "假设H1 单个传感器正常时可供数，丧失时无数。",
+   "domain": [
+    "0",
+    "1"
+   ]
+  },
+  "Processor": {
+   "inputs": [
+    "val"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "ok",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "loss",
+     [
+      "*"
+     ],
+     "0"
+    ]
+   ],
+   "source": "假设H2 计算机正常并获有效输入时才给出可用指令，丧失时不输出。",
+   "domain": [
+    "0",
+    "1"
+   ]
+  },
+  "Selector": {
+   "inputs": [
+    "left",
+    "right"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ]
+   ],
+   "source": "假设H3 局部二选一接口有任一输入可用即可传递，不另加故障。",
+   "domain": [
+    "0",
+    "1"
+   ]
+  },
+  "Observe": {
+   "inputs": [
+    "val"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1"
+     ],
+     "0"
+    ]
+   ],
+   "source": "分析者指定观察指令供给端，固定有指令需求，在状态稳定后检查有无可用指令。原文未给延迟或降级判据。",
+   "domain": [
+    "0",
+    "1"
+   ]
+  }
+ },
+ "nodes": {
+  "S1.out": {
+   "type": "Measure",
+   "axis": "S1",
+   "in": {}
+  },
+  "Port1.out": {
+   "type": "Selector",
+   "axis": null,
+   "in": {
+    "left": [
+     "A1",
+     "S1.out"
+    ],
+    "right": [
+     "B1",
+     "S2.out"
+    ]
+   }
+  },
+  "C1.out": {
+   "type": "Processor",
+   "axis": "C1",
+   "in": {
+    "val": [
+     "f1",
+     "Port1.out"
+    ]
+   }
+  },
+  "S2.out": {
+   "type": "Measure",
+   "axis": "S2",
+   "in": {}
+  },
+  "Port2.out": {
+   "type": "Selector",
+   "axis": null,
+   "in": {
+    "left": [
+     "A2",
+     "S1.out"
+    ],
+    "right": [
+     "B2",
+     "S2.out"
+    ]
+   }
+  },
+  "C2.out": {
+   "type": "Processor",
+   "axis": "C2",
+   "in": {
+    "val": [
+     "f2",
+     "Port2.out"
+    ]
+   }
+  },
+  "Deliver.out": {
+   "type": "Selector",
+   "axis": null,
+   "in": {
+    "left": [
+     "d1",
+     "C1.out"
+    ],
+    "right": [
+     "d2",
+     "C2.out"
+    ]
+   }
+  },
+  "Obs.loss": {
+   "type": "Observe",
+   "axis": null,
+   "in": {
+    "val": [
+     "obs",
+     "Deliver.out"
+    ]
+   }
+  }
+ },
+ "cutsets": true
+}

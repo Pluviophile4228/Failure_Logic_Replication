@@ -1,0 +1,19 @@
+{
+ "model": "a6de72a363ff",
+ "request": "u",
+ "calls": [
+  {
+   "mode": "full",
+   "views": [
+    "all"
+   ],
+   "reverse": false,
+   "sources": [
+    "s0"
+   ],
+   "private": {
+    "s0": {}
+   }
+  }
+ ]
+}

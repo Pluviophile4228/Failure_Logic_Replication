@@ -1,0 +1,651 @@
+{
+ "goal": "FC2",
+ "context": "settled observation, single component state; independent faults can persist after distinct triggers; backup=alias; wiring=restored",
+ "source": "ARP4761A pp300-302 N-15 through N-20",
+ "allocation": "Specified output from N-20",
+ "axes": {
+  "E1": {
+   "values": [
+    "ok",
+    "Failure"
+   ],
+   "kind": "fault",
+   "source": "N-16"
+  },
+  "E2": {
+   "values": [
+    "ok",
+    "Failure"
+   ],
+   "kind": "fault",
+   "source": "N-16"
+  },
+  "E3": {
+   "values": [
+    "ok",
+    "Failure"
+   ],
+   "kind": "fault",
+   "source": "N-16"
+  },
+  "P1": {
+   "values": [
+    "ok",
+    "Failure"
+   ],
+   "kind": "fault",
+   "source": "N-17"
+  },
+  "P2": {
+   "values": [
+    "ok",
+    "Failure"
+   ],
+   "kind": "fault",
+   "source": "N-17"
+  },
+  "P3": {
+   "values": [
+    "ok",
+    "Failure"
+   ],
+   "kind": "fault",
+   "source": "N-17"
+  },
+  "P4": {
+   "values": [
+    "ok",
+    "Failure"
+   ],
+   "kind": "fault",
+   "source": "N-17"
+  },
+  "C1": {
+   "values": [
+    "ok",
+    "Failure",
+    "Erroneous"
+   ],
+   "kind": "fault",
+   "source": "N-18"
+  },
+  "C2": {
+   "values": [
+    "ok",
+    "Failure",
+    "Erroneous"
+   ],
+   "kind": "fault",
+   "source": "N-18"
+  },
+  "C3": {
+   "values": [
+    "ok",
+    "Failure",
+    "Erroneous"
+   ],
+   "kind": "fault",
+   "source": "N-18"
+  },
+  "C4": {
+   "values": [
+    "ok",
+    "Failure",
+    "Erroneous"
+   ],
+   "kind": "fault",
+   "source": "N-18"
+  }
+ },
+ "types": {
+  "Engine_Out": {
+   "inputs": [],
+   "rows": [
+    [
+     "ok",
+     [],
+     "1"
+    ],
+    [
+     "Failure",
+     [],
+     "0"
+    ]
+   ],
+   "source": "N-16"
+  },
+  "PowerSupply_Out": {
+   "inputs": [
+    "In"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "Failure",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "Failure",
+     [
+      "1"
+     ],
+     "0"
+    ]
+   ],
+   "source": "N-17"
+  },
+  "Computer_Out": {
+   "inputs": [
+    "Pwr_In"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0"
+     ],
+     "no_data"
+    ],
+    [
+     "Failure",
+     [
+      "0"
+     ],
+     "no_data"
+    ],
+    [
+     "Erroneous",
+     [
+      "0"
+     ],
+     "no_data"
+    ],
+    [
+     "ok",
+     [
+      "1"
+     ],
+     "data_ok"
+    ],
+    [
+     "Failure",
+     [
+      "1"
+     ],
+     "no_data"
+    ],
+    [
+     "Erroneous",
+     [
+      "1"
+     ],
+     "err_data"
+    ]
+   ],
+   "source": "N-18"
+  },
+  "Voter_Out": {
+   "inputs": [
+    "In1",
+    "In2",
+    "In3"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "data_ok",
+      "data_ok",
+      "data_ok"
+     ],
+     "data_ok"
+    ],
+    [
+     "*",
+     [
+      "data_ok",
+      "data_ok",
+      "err_data"
+     ],
+     "data_ok"
+    ],
+    [
+     "*",
+     [
+      "data_ok",
+      "data_ok",
+      "no_data"
+     ],
+     "data_ok"
+    ],
+    [
+     "*",
+     [
+      "data_ok",
+      "err_data",
+      "data_ok"
+     ],
+     "data_ok"
+    ],
+    [
+     "*",
+     [
+      "data_ok",
+      "err_data",
+      "err_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "data_ok",
+      "err_data",
+      "no_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "data_ok",
+      "no_data",
+      "data_ok"
+     ],
+     "data_ok"
+    ],
+    [
+     "*",
+     [
+      "data_ok",
+      "no_data",
+      "err_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "data_ok",
+      "no_data",
+      "no_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "err_data",
+      "data_ok",
+      "data_ok"
+     ],
+     "data_ok"
+    ],
+    [
+     "*",
+     [
+      "err_data",
+      "data_ok",
+      "err_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "err_data",
+      "data_ok",
+      "no_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "err_data",
+      "err_data",
+      "data_ok"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "err_data",
+      "err_data",
+      "err_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "err_data",
+      "err_data",
+      "no_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "err_data",
+      "no_data",
+      "data_ok"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "err_data",
+      "no_data",
+      "err_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "err_data",
+      "no_data",
+      "no_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "no_data",
+      "data_ok",
+      "data_ok"
+     ],
+     "data_ok"
+    ],
+    [
+     "*",
+     [
+      "no_data",
+      "data_ok",
+      "err_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "no_data",
+      "data_ok",
+      "no_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "no_data",
+      "err_data",
+      "data_ok"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "no_data",
+      "err_data",
+      "err_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "no_data",
+      "err_data",
+      "no_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "no_data",
+      "no_data",
+      "data_ok"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "no_data",
+      "no_data",
+      "err_data"
+     ],
+     "data_ko"
+    ],
+    [
+     "*",
+     [
+      "no_data",
+      "no_data",
+      "no_data"
+     ],
+     "data_ko"
+    ]
+   ],
+   "source": "N-19"
+  },
+  "Switching_Loss": {
+   "inputs": [
+    "In1",
+    "In2"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "data_ok",
+      "data_ok"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "data_ok",
+      "err_data"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "data_ok",
+      "no_data"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "data_ko",
+      "data_ok"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "data_ko",
+      "err_data"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "data_ko",
+      "no_data"
+     ],
+     "1"
+    ]
+   ],
+   "source": "N-20 alias",
+   "domain": [
+    "0",
+    "1"
+   ]
+  }
+ },
+ "nodes": {
+  "E1.Out": {
+   "type": "Engine_Out",
+   "axis": "E1",
+   "in": {}
+  },
+  "E2.Out": {
+   "type": "Engine_Out",
+   "axis": "E2",
+   "in": {}
+  },
+  "E3.Out": {
+   "type": "Engine_Out",
+   "axis": "E3",
+   "in": {}
+  },
+  "P1.Out": {
+   "type": "PowerSupply_Out",
+   "axis": "P1",
+   "in": {
+    "In": [
+     "P1.In",
+     "E1.Out"
+    ]
+   }
+  },
+  "P2.Out": {
+   "type": "PowerSupply_Out",
+   "axis": "P2",
+   "in": {
+    "In": [
+     "P2.In",
+     "E2.Out"
+    ]
+   }
+  },
+  "P3.Out": {
+   "type": "PowerSupply_Out",
+   "axis": "P3",
+   "in": {
+    "In": [
+     "P3.In",
+     "E2.Out"
+    ]
+   }
+  },
+  "P4.Out": {
+   "type": "PowerSupply_Out",
+   "axis": "P4",
+   "in": {
+    "In": [
+     "P4.In",
+     "E3.Out"
+    ]
+   }
+  },
+  "C1.Out": {
+   "type": "Computer_Out",
+   "axis": "C1",
+   "in": {
+    "Pwr_In": [
+     "C1.Pwr_In",
+     "P1.Out"
+    ]
+   }
+  },
+  "C2.Out": {
+   "type": "Computer_Out",
+   "axis": "C2",
+   "in": {
+    "Pwr_In": [
+     "C2.Pwr_In",
+     "P2.Out"
+    ]
+   }
+  },
+  "C3.Out": {
+   "type": "Computer_Out",
+   "axis": "C3",
+   "in": {
+    "Pwr_In": [
+     "C3.Pwr_In",
+     "P3.Out"
+    ]
+   }
+  },
+  "C4.Out": {
+   "type": "Computer_Out",
+   "axis": "C4",
+   "in": {
+    "Pwr_In": [
+     "C4.Pwr_In",
+     "P4.Out"
+    ]
+   }
+  },
+  "V.Out": {
+   "type": "Voter_Out",
+   "axis": null,
+   "in": {
+    "In1": [
+     "V.In1",
+     "C1.Out"
+    ],
+    "In2": [
+     "V.In2",
+     "C2.Out"
+    ],
+    "In3": [
+     "V.In3",
+     "C3.Out"
+    ]
+   }
+  },
+  "S.Loss": {
+   "type": "Switching_Loss",
+   "axis": null,
+   "in": {
+    "In1": [
+     "S.In1",
+     "V.Out"
+    ],
+    "In2": [
+     "S.In2",
+     "C4.Out"
+    ]
+   }
+  }
+ },
+ "target": [
+  "S.Loss",
+  "1"
+ ]
+}

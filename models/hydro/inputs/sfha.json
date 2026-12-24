@@ -1,0 +1,27 @@
+{
+ "1.1.TL": {
+  "function": "1.1",
+  "description": "Loss of at least 80% of commanded wheel braking capability",
+  "quantity": "wheel_brake_capacity",
+  "threshold": 80,
+  "unit": "percent_loss",
+  "phase": "landing",
+  "deadline_ms": null,
+  "basis": [
+   "Q384",
+   "Q385",
+   "Q402"
+  ]
+ },
+ "1.2.TL": {
+  "function": "1.2",
+  "description": "Total loss of the automatic deceleration command on landing",
+  "quantity": "automatic_deceleration_command",
+  "phase": "landing",
+  "deadline_ms": null,
+  "basis": [
+   "Q384",
+   "Q399"
+  ]
+ }
+}

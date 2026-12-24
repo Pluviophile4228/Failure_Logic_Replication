@@ -1,0 +1,7 @@
+model,session,step,snapshot,answers,branches,certain_true,certain_false,unresolved
+16e922fdc450,654e16245d02.0,0,1837db882e9cce17,{},8,79,23,6
+16e922fdc450,654e16245d02.0,1,4a694080d6c0323b,"{""table.CTRL|Untimely_Braking|*0"":0}",7,82,23,3
+16e922fdc450,654e16245d02.0,2,807f7cbc6c57e877,"{""table.CTRL|Untimely_Braking|*0"":0,""table.CTRL|ok|*0"":0}",5,85,23,0
+71448de55dce,824f8e417d9a.0,0,92a2fcea381b892d,{},5,22,80,6
+71448de55dce,824f8e417d9a.0,1,4d9588819927dcff,"{""table.CTRL|Untimely_Braking|*0"":0}",4,22,83,3
+71448de55dce,824f8e417d9a.0,2,0798f6e4ddcc3598,"{""table.CTRL|Untimely_Braking|*0"":0,""table.CTRL|ok|*0"":0}",3,22,86,0

@@ -1,0 +1,16 @@
+{
+ "pressure_demand": "manual",
+ "phase": "landing",
+ "credit": "all_design_modes",
+ "faultsPersist": true,
+ "validNewDemand": true,
+ "noUsableResidual": true,
+ "componentBindingsAccepted": true,
+ "conditions": {
+  "faultsPersist": "Effective throughout the demand",
+  "validNewDemand": "New manual demand on landing",
+  "noUsableResidual": "No usable residual pressure at wheels",
+  "componentBindingsAccepted": "K1 and K2 applicability is conditional. Component evidence is incomplete."
+ },
+ "notes": "Each unblocked path is possible only. No presumption of transfer or reserve availability."
+}

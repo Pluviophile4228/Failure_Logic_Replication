@@ -1,0 +1,37 @@
+native_annotation,english_reading
+Q.9-2/3 步态观察。命令与轮端状态不同。,Q.9-2/3 binary observation. Command and wheel state refer to distinct quantities.
+ABZ Fig.4 S22，液压源为外部边界。,ABZ Fig. 4 S22. The source is on the external boundary.
+门已开、正执行正常放下；同一分析时段内，三个收放作动筒的放下侧入口均无可用供压。原模型以有压／零压抽象表示，未标定真实动作压力。 液压与驱动稳定。,Doors open and normal extension requested. No pressure at any extension inlet during the common interval. Binary pressure and drive are stable. No physical actuation threshold is calibrated.
+必要输入规则；工作本第398、402页。蓄压器已有的储压作为独立来源。,Required input. Working copy pp. 398 and 402. Stored pressure is a separate source.
+阶段二规则一；NSWC机械可靠性手册表6-3提供候选模式。绑定到S18具体阀口是分析假设。图Q.6-2、Q.6-3及第402页。按可供给的路径保守取并集，含正常、备用和应急；保留路径仅表示尚未排除。,"Stage 2 rule 1, candidate mode from Naval Surface Warfare Center handbook Table 6-3. Binding to S18 ports is assumed. Q.6-2 and Q.6-3, p. 402. Conservative union of normal and fallback supplies including emergency pressure. Retained paths are possible only."
+图Q.6-2、Q.6-3及第402页。按可供给的路径保守取并集，含正常、备用和应急；保留路径仅表示尚未排除。,"Q.6-2 and Q.6-3, p. 402. Conservative union of normal and fallback supplies including emergency pressure. A retained path remains possible."
+图Q.6-2、Q.6-3及第402页。按可供给的路径保守取并集，含正常、备用和应急；保留路径仅表示尚未排除。 本次未展开逐轮故障。,"Q.6-2 and Q.6-3, p. 402. As above with no expansion of wheel-specific faults."
+外部条件,External condition.
+阀实际电输入，外部给定,Electrical signal at the valve supplied as an external input.
+ABZ Fig.9 §3.2，稳态,Steady-state response based on ABZ Fig. 9 and section 3.2.
+放下入口全无供压。无下锁结论。,No pressure at any extension inlet. No downlock inference.
+飞机供压,Aircraft supply pressure.
+阀电输入,Valve electrical input.
+IV Fig.4；设备层 H1–4 与任务 §5 的试设,IV Fig. 4. The equipment interpretation uses scenario assumptions H1 to H4.
+有需求且稳定。设备丧失保持至观察时刻。,Stable demand. Equipment losses persist until observation.
+C1 的 other 端按规约能否将 S2 的反馈用于计算指令？,May C1 use feedback from S2 at its other port for command computation?
+C2 的 other 端按规约能否将 S1 的反馈用于计算指令？,May C2 use feedback from S1 at its other port for command computation?
+H3 需求观察,H3 demand observation.
+H2，§5.2 用途假设,H2 use permission in the experiment.
+试验排除项,Candidate retained to test exclusion.
+C1 的 other 端是否装有来自 S2 的连接？,Is S2 connected to the other port of C1?
+C2 的 other 端是否装有来自 S1 的连接？,Is S1 connected to the other port of C2?
+§5 试设，非文献接线,Scenario assumption. Wiring detail added by the analyst.
+Fig.9 §3.2 及两种持久态稳态解释,Figure 9 and section 3.2 with two persistent fault interpretations for steady operation.
+试验假设,Experimental assumption.
+拒答,Answer withheld.
+"['Pilot', 'Pedals', 'CTRL', 'Actuation'] 的 ok 状态，[('CMD_Input', '*'), ('Power_Input', '0')] 时输出取何值？",What is the output of the nominal controller without power for either command value?
+"['Pilot', 'Pedals', 'CTRL', 'Actuation'] 的 Untimely_Braking 状态，[('CMD_Input', '*'), ('Power_Input', '0')] 时输出取何值？",What is the output of a controller in Untimely_Braking without power for either command value?
+"['extend', 'general'] 的 ok 状态，[('p0', '1'), ('drive', '0')] 时输出取何值？",What is the output of a normal valve with pressure present and low drive? The same answer applies to both valves.
+无此答复,The source has no reply.
+请给出该设备在上述联合输入与状态下的输出关系。,Specify the equipment output relation for the joint inputs and state.
+核实实现分配及端口响应,Confirm function allocation and port response.
+条件,Design condition.
+端口关系,Local port relations.
+保证目标的关系,Conditions guaranteeing the target.
+没有得到可发布的充分关系。,No publishable sufficient condition was obtained.

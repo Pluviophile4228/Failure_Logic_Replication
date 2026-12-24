@@ -1,0 +1,5 @@
+id,interface,goal,states,hit,miss,unresolved,candidate_keys,infeasible,candidate_unresolved,sufficient,relations,minimal_sets
+n_original_open_FC1,open,FC1,10368,842,1106,8420,32768,22400,9262,0,17,0
+n_original_open_FC2,open,FC2,10368,0,1948,8420,32768,22400,8420,0,0,0
+n_original_alias_FC1,alias,FC1,10368,842,9526,0,32768,22400,0,0,17,0
+n_original_alias_FC2,alias,FC2,10368,8420,1948,0,32768,22400,0,8420,51,102

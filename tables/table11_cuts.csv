@@ -1,0 +1,7 @@
+trial,group,states,design,facts,fixed_external,minimal_sets
+bfa6691ea0,C3,32,0,{},"{""extendDrive"":""1"",""generalDrive"":""1"",""hyd"":""1""}","[""extend.zero"",""general.zero""]"
+31257e5f22,C4,32,0,"{""EV|ok|10"":0}","{""extendDrive"":""1"",""generalDrive"":""1"",""hyd"":""1""}","[""extend.zero"",""general.zero""]"
+31257e5f22,C4,32,1,"{""EV|ok|10"":1}","{""extendDrive"":""1"",""generalDrive"":""1"",""hyd"":""1""}","[""extend.zero"",""general.zero""]"
+9f1f3c81b0,C3,72,0,{},"{""extendDrive"":""1"",""generalDrive"":""1"",""hyd"":""1""}","[""extend.zero"",""general.zero""]"
+e8499e8a8e,C4,72,0,"{""EV|ok|10"":0}","{""extendDrive"":""1"",""generalDrive"":""1"",""hyd"":""1""}","[""extend.zero"",""general.zero""]"
+e8499e8a8e,C4,72,1,"{""EV|ok|10"":1}","{""extendDrive"":""1"",""generalDrive"":""1"",""hyd"":""1""}","[""extend.zero"",""general.zero""]"

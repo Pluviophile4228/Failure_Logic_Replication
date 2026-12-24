@@ -1,0 +1,141 @@
+{
+ "snapshots": {
+  "NORMAL": {
+   "phase": "demand",
+   "normal_in_use": true,
+   "hyd1_available": true
+  },
+  "ALTERNATE": {
+   "phase": "demand",
+   "normal_in_use": false,
+   "reserve_in_use": true,
+   "hyd2_available": true,
+   "normal_available": false
+  },
+  "EMERGENCY": {
+   "phase": "demand",
+   "normal_in_use": false,
+   "reserve_in_use": true,
+   "hyd2_available": false,
+   "storage_action": "release",
+   "normal_available": false
+  }
+ },
+ "excluded": [
+  {
+   "id": "X402",
+   "when": {
+    "normal_in_use": true,
+    "reserve_in_use": true
+   },
+   "basis": [
+    "Q402"
+   ],
+   "nature": "Explicit exclusion"
+  }
+ ],
+ "state_model": [
+  {
+   "id": "T1",
+   "action": "charge",
+   "direction": "line → inventory",
+   "phase": "prior",
+   "requires": [
+    "prior_full_charge_completed"
+   ],
+   "basis": [
+    "Q397",
+    "E131"
+   ],
+   "nature": "Initial full charge assumed. No charging dynamics."
+  },
+  {
+   "id": "T2",
+   "action": "hold",
+   "direction": "inventory(t0) → inventory(t1)",
+   "phase": "between",
+   "requires": [
+    "retention_to_demand"
+   ],
+   "basis": [
+    "E131"
+   ],
+   "nature": "Retention assumed. No leakage duration supplied."
+  },
+  {
+   "id": "T3",
+   "action": "release",
+   "direction": "inventory → line",
+   "phase": "demand",
+   "requires": [
+    "deliverable_at_demand"
+   ],
+   "basis": [
+    "Q398",
+    "Q402",
+    "E131"
+   ],
+   "nature": "Demand within stated rating assumed."
+  }
+ ],
+ "scenarios": {
+  "charged": {
+   "current_full": true,
+   "demand_within_design": true
+  },
+  "unknown": {
+   "demand_within_design": true
+  },
+  "unavailable": {
+   "deliverable_observation": false,
+   "demand_within_design": true
+  },
+  "prior_retained": {
+   "prior_full_charge_completed": true,
+   "retention_to_demand": true,
+   "demand_within_design": true
+  }
+ },
+ "nature": "Conditional design states per mode. Unknown stays unresolved.",
+ "entry": {
+  "NORMAL": {
+   "any_of": [
+    {
+     "normal_in_use": true
+    }
+   ],
+   "basis": [
+    "Q398"
+   ]
+  },
+  "ALTERNATE": {
+   "any_of": [
+    {
+     "normal_available": false
+    },
+    {
+     "normal_pressure_low": true
+    },
+    {
+     "manually_selected": true
+    }
+   ],
+   "basis": [
+    "Q398",
+    "Q402"
+   ]
+  },
+  "EMERGENCY": {
+   "any_of": [
+    {
+     "normal_available": false,
+     "hyd2_available": false
+    }
+   ],
+   "basis": [
+    "Q398",
+    "Q402"
+   ]
+  }
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "goal": "ABZ-LGS extension inlets only",
+ "context": "Open doors, commanded extension. Settled, binary hydraulic state, no residual or additional feeds. Electrical levels supplied at valves; low input is an off-demand control check. Valve fault set: both",
+ "source": "https://prob.hhu.de/w/images/d/df/Landing_system.pdf F4 S22 S32",
+ "target": [
+  "obs2.blocked",
+  "1"
+ ],
+ "allocation": "门已开、正执行正常放下；同一分析时段内，三个收放作动筒的放下侧入口均无可用供压。原模型以有压／零压抽象表示，未标定真实动作压力。 Observed terminals manually supplied by target.observes. Include no R11 conclusion.",
+ "axes": {
+  "hyd": {
+   "kind": "external",
+   "values": [
+    "ok",
+    "NO_SUPPLY"
+   ],
+   "source": "Fig.4 external binary boundary; no internal hydraulic source failure postulated"
+  },
+  "general": {
+   "kind": "fault",
+   "values": [
+    "ok",
+    "zero",
+    "through"
+   ],
+   "source": "ABZ §3.2 permanent outlet zero or permanent through"
+  },
+  "general_E": {
+   "kind": "external",
+   "values": [
+    "high",
+    "low"
+   ],
+   "source": "§3.2 actual electrical input, steady voltage"
+  },
+  "extend": {
+   "kind": "fault",
+   "values": [
+    "ok",
+    "zero",
+    "through"
+   ],
+   "source": "ABZ §3.2 permanent outlet zero or permanent through"
+  },
+  "extend_E": {
+   "kind": "external",
+   "values": [
+    "high",
+    "low"
+   ],
+   "source": "§3.2 actual electrical input, steady voltage"
+  }
+ },
+ "nodes": {
+  "hyd.blocked": {
+   "type": "K1_0",
+   "axis": "hyd",
+   "in": {}
+  },
+  "general_E.signal": {
+   "type": "E",
+   "axis": "general_E",
+   "in": {}
+  },
+  "general.blocked": {
+   "type": "ABZ_EV",
+   "axis": "general",
+   "in": {
+    "Hin_blocked": [
+     "F4-1",
+     "hyd.blocked"
+    ],
+    "E": [
+     "E-general",
+     "general_E.signal"
+    ]
+   }
+  },
+  "extend_E.signal": {
+   "type": "E",
+   "axis": "extend_E",
+   "in": {}
+  },
+  "extend.blocked": {
+   "type": "ABZ_EV",
+   "axis": "extend",
+   "in": {
+    "Hin_blocked": [
+     "F4-2",
+     "general.blocked"
+    ],
+    "E": [
+     "E-extend",
+     "extend_E.signal"
+    ]
+   }
+  },
+  "front.blocked": {
+   "type": "pass",
+   "axis": null,
+   "in": {
+    "in0": [
+     "F4-6",
+     "extend.blocked"
+    ]
+   }
+  },
+  "left.blocked": {
+   "type": "pass",
+   "axis": null,
+   "in": {
+    "in0": [
+     "F4-7",
+     "extend.blocked"
+    ]
+   }
+  },
+  "right.blocked": {
+   "type": "pass",
+   "axis": null,
+   "in": {
+    "in0": [
+     "F4-8",
+     "extend.blocked"
+    ]
+   }
+  },
+  "obs3.blocked": {
+   "type": "allBlocked",
+   "axis": null,
+   "in": {
+    "left": [
+     "obsL3",
+     "front.blocked"
+    ],
+    "right": [
+     "obsR3",
+     "left.blocked"
+    ]
+   }
+  },
+  "obs2.blocked": {
+   "type": "allBlocked",
+   "axis": null,
+   "in": {
+    "left": [
+     "obsL2",
+     "right.blocked"
+    ],
+    "right": [
+     "obsR2",
+     "obs3.blocked"
+    ]
+   }
+  }
+ },
+ "types": {
+  "K1_0": {
+   "inputs": [],
+   "rows": [
+    [
+     "NO_SUPPLY",
+     [],
+     "1"
+    ],
+    [
+     "ok",
+     [],
+     "0"
+    ]
+   ],
+   "source": "K1 template as external lack of supply. Fig.4 pressure source boundary"
+  },
+  "pass": {
+   "inputs": [
+    "in0"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1"
+     ],
+     "1"
+    ]
+   ],
+   "source": "Fig.4 hydraulic inlet"
+  },
+  "allBlocked": {
+   "inputs": [
+    "left",
+    "right"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "*"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ]
+   ],
+   "source": "Boolean all observed inlets, not gearbox position"
+  },
+  "E": {
+   "inputs": [],
+   "rows": [
+    [
+     "high",
+     [],
+     "1"
+    ],
+    [
+     "low",
+     [],
+     "0"
+    ]
+   ],
+   "source": "Fig.9 E held at device connector; general is after analogical switch"
+  },
+  "ABZ_EV": {
+   "inputs": [
+    "Hin_blocked",
+    "E"
+   ],
+   "source": "S32 Fig.9 pp10-11: 1 blocked, 0 pressurized. Mechanical latch held after settling.",
+   "rows": [
+    [
+     "zero",
+     [
+      "*",
+      "*"
+     ],
+     "1"
+    ],
+    [
+     "ok",
+     [
+      "*",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "ok",
+     [
+      "0",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "through",
+     [
+      "0",
+      "*"
+     ],
+     "0"
+    ],
+    [
+     "through",
+     [
+      "1",
+      "*"
+     ],
+     "1"
+    ]
+   ]
+  }
+ }
+}

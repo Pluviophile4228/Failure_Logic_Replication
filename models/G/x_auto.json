@@ -1,0 +1,4380 @@
+{
+ "goal": "FC06 EWD only automatic",
+ "source": "Aircraft X FAA TC-15/62 Table44 p165",
+ "context": "Fig44 startup; two successive settled incidents; reliable signaling. One successful auto allowed, no reset. OL_CD is an unordered tie. Pilot action after step 2. Unspecified choices are open. Before manual action; format independent of data.",
+ "allocation": "Analyst selects observation role. Endpoint determined by chapter 7 configuration. Bus assignments in Fig43. No tree input.",
+ "target": [
+  "EWD.auto2",
+  "0"
+ ],
+ "axes": {
+  "at1": {
+   "values": [
+    "none",
+    "OL",
+    "IL",
+    "CD",
+    "IR",
+    "OR",
+    "OL_CD",
+    "DC1ESS",
+    "DC2"
+   ],
+   "source": "fixed scenario pulse, including simultaneous left requests or a common bus loss",
+   "kind": "external"
+  },
+  "at2": {
+   "values": [
+    "none",
+    "OL",
+    "IL",
+    "CD",
+    "IR",
+    "OR",
+    "OL_CD",
+    "DC1ESS",
+    "DC2"
+   ],
+   "source": "fixed scenario pulse, including simultaneous left requests or a common bus loss",
+   "kind": "external"
+  },
+  "request": {
+   "values": [
+    "none",
+    "IL",
+    "IR"
+   ],
+   "source": "pp169-171 Figs46-47; manual action effective on live spare only",
+   "kind": "external"
+  },
+  "engine": {
+   "values": [
+    "available",
+    "absent"
+   ],
+   "source": "Table39 p162; all engine parameters at CDS boundary. No independent replacement assumed",
+   "kind": "external"
+  }
+ },
+ "types": {
+  "loss_DC1ESS": {
+   "source": "scenario: name of incident, tie on OL & CD kept open",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [],
+     "0"
+    ],
+    [
+     "OL",
+     [],
+     "0"
+    ],
+    [
+     "IL",
+     [],
+     "0"
+    ],
+    [
+     "CD",
+     [],
+     "0"
+    ],
+    [
+     "IR",
+     [],
+     "0"
+    ],
+    [
+     "OR",
+     [],
+     "0"
+    ],
+    [
+     "OL_CD",
+     [],
+     "0"
+    ],
+    [
+     "DC1ESS",
+     [],
+     "1"
+    ],
+    [
+     "DC2",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "persist1": {
+   "source": "no recovery between the two observations (assumption)",
+   "inputs": [
+    "pulse"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1"
+     ],
+     "1"
+    ]
+   ]
+  },
+  "bus": {
+   "source": "p161 Fig43 supply; ideal power and persistent unit loss assumed",
+   "inputs": [
+    "down"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1"
+     ],
+     "0"
+    ]
+   ]
+  },
+  "loss_DC2": {
+   "source": "scenario: name of incident, tie on OL & CD kept open",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [],
+     "0"
+    ],
+    [
+     "OL",
+     [],
+     "0"
+    ],
+    [
+     "IL",
+     [],
+     "0"
+    ],
+    [
+     "CD",
+     [],
+     "0"
+    ],
+    [
+     "IR",
+     [],
+     "0"
+    ],
+    [
+     "OR",
+     [],
+     "0"
+    ],
+    [
+     "OL_CD",
+     [],
+     "0"
+    ],
+    [
+     "DC1ESS",
+     [],
+     "0"
+    ],
+    [
+     "DC2",
+     [],
+     "1"
+    ]
+   ]
+  },
+  "loss_OL": {
+   "source": "scenario: name of incident, tie on OL & CD kept open",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [],
+     "0"
+    ],
+    [
+     "OL",
+     [],
+     "1"
+    ],
+    [
+     "IL",
+     [],
+     "0"
+    ],
+    [
+     "CD",
+     [],
+     "0"
+    ],
+    [
+     "IR",
+     [],
+     "0"
+    ],
+    [
+     "OR",
+     [],
+     "0"
+    ],
+    [
+     "OL_CD",
+     [],
+     "1"
+    ],
+    [
+     "DC1ESS",
+     [],
+     "0"
+    ],
+    [
+     "DC2",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "energized": {
+   "source": "p161 Fig43 supply; ideal power and persistent unit loss assumed",
+   "inputs": [
+    "bus",
+    "down"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1"
+     ],
+     "0"
+    ]
+   ]
+  },
+  "loss_IL": {
+   "source": "scenario: name of incident, tie on OL & CD kept open",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [],
+     "0"
+    ],
+    [
+     "OL",
+     [],
+     "0"
+    ],
+    [
+     "IL",
+     [],
+     "1"
+    ],
+    [
+     "CD",
+     [],
+     "0"
+    ],
+    [
+     "IR",
+     [],
+     "0"
+    ],
+    [
+     "OR",
+     [],
+     "0"
+    ],
+    [
+     "OL_CD",
+     [],
+     "0"
+    ],
+    [
+     "DC1ESS",
+     [],
+     "0"
+    ],
+    [
+     "DC2",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "loss_CD": {
+   "source": "scenario: name of incident, tie on OL & CD kept open",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [],
+     "0"
+    ],
+    [
+     "OL",
+     [],
+     "0"
+    ],
+    [
+     "IL",
+     [],
+     "0"
+    ],
+    [
+     "CD",
+     [],
+     "1"
+    ],
+    [
+     "IR",
+     [],
+     "0"
+    ],
+    [
+     "OR",
+     [],
+     "0"
+    ],
+    [
+     "OL_CD",
+     [],
+     "1"
+    ],
+    [
+     "DC1ESS",
+     [],
+     "0"
+    ],
+    [
+     "DC2",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "loss_IR": {
+   "source": "scenario: name of incident, tie on OL & CD kept open",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [],
+     "0"
+    ],
+    [
+     "OL",
+     [],
+     "0"
+    ],
+    [
+     "IL",
+     [],
+     "0"
+    ],
+    [
+     "CD",
+     [],
+     "0"
+    ],
+    [
+     "IR",
+     [],
+     "1"
+    ],
+    [
+     "OR",
+     [],
+     "0"
+    ],
+    [
+     "OL_CD",
+     [],
+     "0"
+    ],
+    [
+     "DC1ESS",
+     [],
+     "0"
+    ],
+    [
+     "DC2",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "loss_OR": {
+   "source": "scenario: name of incident, tie on OL & CD kept open",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [],
+     "0"
+    ],
+    [
+     "OL",
+     [],
+     "0"
+    ],
+    [
+     "IL",
+     [],
+     "0"
+    ],
+    [
+     "CD",
+     [],
+     "0"
+    ],
+    [
+     "IR",
+     [],
+     "0"
+    ],
+    [
+     "OR",
+     [],
+     "1"
+    ],
+    [
+     "OL_CD",
+     [],
+     "0"
+    ],
+    [
+     "DC1ESS",
+     [],
+     "0"
+    ],
+    [
+     "DC2",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "loss_RCP": {
+   "source": "scenario: name of incident, tie on OL & CD kept open",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [],
+     "0"
+    ],
+    [
+     "OL",
+     [],
+     "0"
+    ],
+    [
+     "IL",
+     [],
+     "0"
+    ],
+    [
+     "CD",
+     [],
+     "0"
+    ],
+    [
+     "IR",
+     [],
+     "0"
+    ],
+    [
+     "OR",
+     [],
+     "0"
+    ],
+    [
+     "OL_CD",
+     [],
+     "0"
+    ],
+    [
+     "DC1ESS",
+     [],
+     "0"
+    ],
+    [
+     "DC2",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "loss_ECP": {
+   "source": "scenario: name of incident, tie on OL & CD kept open",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [],
+     "0"
+    ],
+    [
+     "OL",
+     [],
+     "0"
+    ],
+    [
+     "IL",
+     [],
+     "0"
+    ],
+    [
+     "CD",
+     [],
+     "0"
+    ],
+    [
+     "IR",
+     [],
+     "0"
+    ],
+    [
+     "OR",
+     [],
+     "0"
+    ],
+    [
+     "OL_CD",
+     [],
+     "0"
+    ],
+    [
+     "DC1ESS",
+     [],
+     "0"
+    ],
+    [
+     "DC2",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "new_req1": {
+   "source": "pp168-169 \u00a77.3.2.1.1 & Fig45; one successful automatic reversion; fault indication delivered; only new request to an available receiver",
+   "inputs": [
+    "current",
+    "spare"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1"
+     ],
+     "0"
+    ]
+   ]
+  },
+  "tie1": {
+   "source": "pp168-169 \u00a77.3.2.1.1 & Fig45; one successful automatic reversion; unresolved priority for two valid requests",
+   "inputs": [
+    "ewd",
+    "left",
+    "right"
+   ],
+   "domain": [
+    "ewd",
+    "pfd"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1"
+     ],
+     "ewd"
+    ]
+   ]
+  },
+  "allow_once1": {
+   "source": "pp168-169 \u00a77.3.2.1.1 & Fig45; one successful automatic reversion; priority unspecified on ties; no reset",
+   "inputs": [
+    "ewd",
+    "left",
+    "right",
+    "priority"
+   ],
+   "domain": [
+    "none",
+    "IL_EWD",
+    "IL_PFD",
+    "IR_PFD"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "ewd"
+     ],
+     "none"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "pfd"
+     ],
+     "none"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "ewd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "pfd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "ewd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "pfd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "pfd"
+     ],
+     "IL_PFD"
+    ]
+   ]
+  },
+  "IL_assign": {
+   "source": "pp168-169 \u00a77.3.2.1.1 & Fig45; one successful automatic reversion; Fig44 start",
+   "inputs": [
+    "power",
+    "chosen"
+   ],
+   "domain": [
+    "off",
+    "ND",
+    "SD",
+    "PFD",
+    "EWD"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "none"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "IL_EWD"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "IL_PFD"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "IR_PFD"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "none"
+     ],
+     "ND"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "IL_EWD"
+     ],
+     "EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "IL_PFD"
+     ],
+     "PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "IR_PFD"
+     ],
+     "ND"
+    ]
+   ]
+  },
+  "IR_assign": {
+   "source": "pp168-169 \u00a77.3.2.1.1 & Fig45; one successful automatic reversion; Fig44 start",
+   "inputs": [
+    "power",
+    "chosen"
+   ],
+   "domain": [
+    "off",
+    "ND",
+    "SD",
+    "PFD",
+    "EWD"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "none"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "IL_EWD"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "IL_PFD"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "IR_PFD"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "none"
+     ],
+     "SD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "IL_EWD"
+     ],
+     "SD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "IL_PFD"
+     ],
+     "SD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "IR_PFD"
+     ],
+     "PFD"
+    ]
+   ]
+  },
+  "anyEWD": {
+   "source": "Fig44; Fig45; format availability only",
+   "inputs": [
+    "center",
+    "IL",
+    "IR"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "off",
+      "off"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "off",
+      "ND"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "off",
+      "SD"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "off",
+      "PFD"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "off",
+      "EWD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "ND",
+      "off"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "ND",
+      "ND"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "ND",
+      "SD"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "ND",
+      "PFD"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "ND",
+      "EWD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "SD",
+      "off"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "SD",
+      "ND"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "SD",
+      "SD"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "SD",
+      "PFD"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "SD",
+      "EWD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "PFD",
+      "off"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "PFD",
+      "ND"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "PFD",
+      "SD"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "PFD",
+      "PFD"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "PFD",
+      "EWD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "EWD",
+      "off"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "EWD",
+      "ND"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "EWD",
+      "SD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "EWD",
+      "PFD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "EWD",
+      "EWD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "off",
+      "off"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "off",
+      "ND"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "off",
+      "SD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "off",
+      "PFD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "off",
+      "EWD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "ND",
+      "off"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "ND",
+      "ND"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "ND",
+      "SD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "ND",
+      "PFD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "ND",
+      "EWD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "SD",
+      "off"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "SD",
+      "ND"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "SD",
+      "SD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "SD",
+      "PFD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "SD",
+      "EWD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "PFD",
+      "off"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "PFD",
+      "ND"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "PFD",
+      "SD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "PFD",
+      "PFD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "PFD",
+      "EWD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "EWD",
+      "off"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "EWD",
+      "ND"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "EWD",
+      "SD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "EWD",
+      "PFD"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "EWD",
+      "EWD"
+     ],
+     "1"
+    ]
+   ]
+  },
+  "persist2": {
+   "source": "no recovery between the two observations (assumption)",
+   "inputs": [
+    "pulse",
+    "held"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ]
+   ]
+  },
+  "new_req2": {
+   "source": "pp168-169 \u00a77.3.2.1.1 & Fig45; one successful automatic reversion; fault indication delivered; only new request to an available receiver",
+   "inputs": [
+    "current",
+    "spare",
+    "previous"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     "0"
+    ]
+   ]
+  },
+  "tie2": {
+   "source": "pp168-169 \u00a77.3.2.1.1 & Fig45; one successful automatic reversion; unresolved priority for two valid requests",
+   "inputs": [
+    "ewd",
+    "left",
+    "right",
+    "used"
+   ],
+   "domain": [
+    "ewd",
+    "pfd"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "none"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "IL_EWD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "IL_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "IR_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "none"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "IL_EWD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "IL_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "IR_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "none"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "IL_EWD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "IL_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "IR_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1",
+      "none"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1",
+      "IL_EWD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1",
+      "IL_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1",
+      "IR_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "none"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "IL_EWD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "IL_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "IR_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1",
+      "none"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1",
+      "IL_EWD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1",
+      "IL_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1",
+      "IR_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "IL_EWD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "IL_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "IR_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "IL_EWD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "IL_PFD"
+     ],
+     "ewd"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "IR_PFD"
+     ],
+     "ewd"
+    ]
+   ]
+  },
+  "allow_once2": {
+   "source": "pp168-169 \u00a77.3.2.1.1 & Fig45; one successful automatic reversion; priority unspecified on ties; no reset",
+   "inputs": [
+    "ewd",
+    "left",
+    "right",
+    "used",
+    "priority"
+   ],
+   "domain": [
+    "none",
+    "IL_EWD",
+    "IL_PFD",
+    "IR_PFD"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "none",
+      "ewd"
+     ],
+     "none"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "none",
+      "pfd"
+     ],
+     "none"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "IL_EWD",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "IL_EWD",
+      "pfd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "IL_PFD",
+      "ewd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "IL_PFD",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "IR_PFD",
+      "ewd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0",
+      "IR_PFD",
+      "pfd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "none",
+      "ewd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "none",
+      "pfd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "IL_EWD",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "IL_EWD",
+      "pfd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "IL_PFD",
+      "ewd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "IL_PFD",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "IR_PFD",
+      "ewd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1",
+      "IR_PFD",
+      "pfd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "none",
+      "ewd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "none",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "IL_EWD",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "IL_EWD",
+      "pfd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "IL_PFD",
+      "ewd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "IL_PFD",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "IR_PFD",
+      "ewd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0",
+      "IR_PFD",
+      "pfd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1",
+      "IL_EWD",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1",
+      "IL_EWD",
+      "pfd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1",
+      "IL_PFD",
+      "ewd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1",
+      "IL_PFD",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1",
+      "IR_PFD",
+      "ewd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1",
+      "IR_PFD",
+      "pfd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "none",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "none",
+      "pfd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "IL_EWD",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "IL_EWD",
+      "pfd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "IL_PFD",
+      "ewd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "IL_PFD",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "IR_PFD",
+      "ewd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0",
+      "IR_PFD",
+      "pfd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1",
+      "IL_EWD",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1",
+      "IL_EWD",
+      "pfd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1",
+      "IL_PFD",
+      "ewd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1",
+      "IL_PFD",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1",
+      "IR_PFD",
+      "ewd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1",
+      "IR_PFD",
+      "pfd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "none",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "none",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "IL_EWD",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "IL_EWD",
+      "pfd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "IL_PFD",
+      "ewd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "IL_PFD",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "IR_PFD",
+      "ewd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0",
+      "IR_PFD",
+      "pfd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "none",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "none",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "IL_EWD",
+      "ewd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "IL_EWD",
+      "pfd"
+     ],
+     "IL_EWD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "IL_PFD",
+      "ewd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "IL_PFD",
+      "pfd"
+     ],
+     "IL_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "IR_PFD",
+      "ewd"
+     ],
+     "IR_PFD"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1",
+      "IR_PFD",
+      "pfd"
+     ],
+     "IR_PFD"
+    ]
+   ]
+  },
+  "IL_accept": {
+   "source": "pp169-171 Figs46-47; manual action effective on live spare only; manual selection over active PFD unspecified",
+   "inputs": [
+    "prior",
+    "control"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [
+      "off",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "off",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "ND",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "ND",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "SD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "SD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "PFD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "PFD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "EWD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "EWD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "off",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "off",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "ND",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "ND",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "IL",
+     [
+      "SD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "SD",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "IL",
+     [
+      "PFD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "EWD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "EWD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "off",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "off",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "ND",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "ND",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "SD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "SD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "PFD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "PFD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "EWD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "EWD",
+      "1"
+     ],
+     "0"
+    ]
+   ]
+  },
+  "manual": {
+   "source": "pp169-171 Figs46-47; manual action effective on live spare only; selecting over active PFD unresolved",
+   "inputs": [
+    "prior",
+    "accepted"
+   ],
+   "domain": [
+    "off",
+    "ND",
+    "SD",
+    "PFD",
+    "EWD"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "off",
+      "0"
+     ],
+     "off"
+    ],
+    [
+     "*",
+     [
+      "off",
+      "1"
+     ],
+     "EWD"
+    ],
+    [
+     "*",
+     [
+      "ND",
+      "0"
+     ],
+     "ND"
+    ],
+    [
+     "*",
+     [
+      "ND",
+      "1"
+     ],
+     "EWD"
+    ],
+    [
+     "*",
+     [
+      "SD",
+      "0"
+     ],
+     "SD"
+    ],
+    [
+     "*",
+     [
+      "SD",
+      "1"
+     ],
+     "EWD"
+    ],
+    [
+     "*",
+     [
+      "PFD",
+      "0"
+     ],
+     "PFD"
+    ],
+    [
+     "*",
+     [
+      "PFD",
+      "1"
+     ],
+     "EWD"
+    ],
+    [
+     "*",
+     [
+      "EWD",
+      "0"
+     ],
+     "EWD"
+    ],
+    [
+     "*",
+     [
+      "EWD",
+      "1"
+     ],
+     "EWD"
+    ]
+   ]
+  },
+  "IR_accept": {
+   "source": "pp169-171 Figs46-47; manual action effective on live spare only; manual selection over active PFD unspecified",
+   "inputs": [
+    "prior",
+    "control"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "none",
+     [
+      "off",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "off",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "ND",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "ND",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "SD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "SD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "PFD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "PFD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "EWD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "none",
+     [
+      "EWD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "off",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "off",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "ND",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "ND",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "SD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "SD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "PFD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "PFD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "EWD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IL",
+     [
+      "EWD",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "off",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "off",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "ND",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "ND",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "IR",
+     [
+      "SD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "SD",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "IR",
+     [
+      "PFD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "EWD",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "IR",
+     [
+      "EWD",
+      "1"
+     ],
+     "0"
+    ]
+   ]
+  },
+  "page": {
+   "source": "Table39 & Fig47, page and scope unknown when SD in use",
+   "inputs": [
+    "current"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "off"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "ND"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "PFD"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "EWD"
+     ],
+     "0"
+    ]
+   ]
+  },
+  "format_union": {
+   "source": "Table39; retain current SD page ambiguity, no later reselection",
+   "inputs": [
+    "ewd",
+    "IL",
+    "IR"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1",
+      "1"
+     ],
+     "1"
+    ]
+   ]
+  },
+  "engine_input": {
+   "source": "Table39 total external bundle availability",
+   "inputs": [],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "available",
+     [],
+     "1"
+    ],
+    [
+     "absent",
+     [],
+     "0"
+    ]
+   ]
+  },
+  "carrier": {
+   "source": "Table39; conditional on exhaustive carriers, live format carries data, no stale substitution",
+   "inputs": [
+    "format",
+    "data"
+   ],
+   "domain": [
+    "0",
+    "1"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "0",
+      "1"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ]
+   ]
+  }
+ },
+ "nodes": {
+  "DC1ESS.pulse1": {
+   "type": "loss_DC1ESS",
+   "axis": "at1",
+   "in": {}
+  },
+  "DC1ESS.fail1": {
+   "type": "persist1",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "DC1ESS.fail1_pulse",
+     "DC1ESS.pulse1"
+    ]
+   }
+  },
+  "DC1ESS.live1": {
+   "type": "bus",
+   "axis": null,
+   "in": {
+    "down": [
+     "DC1ESS.live1_down",
+     "DC1ESS.fail1"
+    ]
+   }
+  },
+  "DC2.pulse1": {
+   "type": "loss_DC2",
+   "axis": "at1",
+   "in": {}
+  },
+  "DC2.fail1": {
+   "type": "persist1",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "DC2.fail1_pulse",
+     "DC2.pulse1"
+    ]
+   }
+  },
+  "DC2.live1": {
+   "type": "bus",
+   "axis": null,
+   "in": {
+    "down": [
+     "DC2.live1_down",
+     "DC2.fail1"
+    ]
+   }
+  },
+  "OL.pulse1": {
+   "type": "loss_OL",
+   "axis": "at1",
+   "in": {}
+  },
+  "OL.fail1": {
+   "type": "persist1",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "OL.fail1_pulse",
+     "OL.pulse1"
+    ]
+   }
+  },
+  "OL.live1": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "OL.live1_bus",
+     "DC1ESS.live1"
+    ],
+    "down": [
+     "OL.live1_down",
+     "OL.fail1"
+    ]
+   }
+  },
+  "IL.pulse1": {
+   "type": "loss_IL",
+   "axis": "at1",
+   "in": {}
+  },
+  "IL.fail1": {
+   "type": "persist1",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "IL.fail1_pulse",
+     "IL.pulse1"
+    ]
+   }
+  },
+  "IL.live1": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "IL.live1_bus",
+     "DC1ESS.live1"
+    ],
+    "down": [
+     "IL.live1_down",
+     "IL.fail1"
+    ]
+   }
+  },
+  "CD.pulse1": {
+   "type": "loss_CD",
+   "axis": "at1",
+   "in": {}
+  },
+  "CD.fail1": {
+   "type": "persist1",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "CD.fail1_pulse",
+     "CD.pulse1"
+    ]
+   }
+  },
+  "CD.live1": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "CD.live1_bus",
+     "DC1ESS.live1"
+    ],
+    "down": [
+     "CD.live1_down",
+     "CD.fail1"
+    ]
+   }
+  },
+  "IR.pulse1": {
+   "type": "loss_IR",
+   "axis": "at1",
+   "in": {}
+  },
+  "IR.fail1": {
+   "type": "persist1",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "IR.fail1_pulse",
+     "IR.pulse1"
+    ]
+   }
+  },
+  "IR.live1": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "IR.live1_bus",
+     "DC2.live1"
+    ],
+    "down": [
+     "IR.live1_down",
+     "IR.fail1"
+    ]
+   }
+  },
+  "OR.pulse1": {
+   "type": "loss_OR",
+   "axis": "at1",
+   "in": {}
+  },
+  "OR.fail1": {
+   "type": "persist1",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "OR.fail1_pulse",
+     "OR.pulse1"
+    ]
+   }
+  },
+  "OR.live1": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "OR.live1_bus",
+     "DC2.live1"
+    ],
+    "down": [
+     "OR.live1_down",
+     "OR.fail1"
+    ]
+   }
+  },
+  "RCP.pulse1": {
+   "type": "loss_RCP",
+   "axis": "at1",
+   "in": {}
+  },
+  "RCP.fail1": {
+   "type": "persist1",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "RCP.fail1_pulse",
+     "RCP.pulse1"
+    ]
+   }
+  },
+  "RCP.live1": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "RCP.live1_bus",
+     "DC1ESS.live1"
+    ],
+    "down": [
+     "RCP.live1_down",
+     "RCP.fail1"
+    ]
+   }
+  },
+  "ECP.pulse1": {
+   "type": "loss_ECP",
+   "axis": "at1",
+   "in": {}
+  },
+  "ECP.fail1": {
+   "type": "persist1",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "ECP.fail1_pulse",
+     "ECP.pulse1"
+    ]
+   }
+  },
+  "ECP.live1": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "ECP.live1_bus",
+     "DC2.live1"
+    ],
+    "down": [
+     "ECP.live1_down",
+     "ECP.fail1"
+    ]
+   }
+  },
+  "CD.req1": {
+   "type": "new_req1",
+   "axis": null,
+   "in": {
+    "current": [
+     "CD.req1_current",
+     "CD.live1"
+    ],
+    "spare": [
+     "CD.req1_spare",
+     "IL.live1"
+    ]
+   }
+  },
+  "OL.req1": {
+   "type": "new_req1",
+   "axis": null,
+   "in": {
+    "current": [
+     "OL.req1_current",
+     "OL.live1"
+    ],
+    "spare": [
+     "OL.req1_spare",
+     "IL.live1"
+    ]
+   }
+  },
+  "OR.req1": {
+   "type": "new_req1",
+   "axis": null,
+   "in": {
+    "current": [
+     "OR.req1_current",
+     "OR.live1"
+    ],
+    "spare": [
+     "OR.req1_spare",
+     "IR.live1"
+    ]
+   }
+  },
+  "priority1": {
+   "type": "tie1",
+   "axis": null,
+   "in": {
+    "ewd": [
+     "priority1_ewd",
+     "CD.req1"
+    ],
+    "left": [
+     "priority1_left",
+     "OL.req1"
+    ],
+    "right": [
+     "priority1_right",
+     "OR.req1"
+    ]
+   }
+  },
+  "revert1": {
+   "type": "allow_once1",
+   "axis": null,
+   "in": {
+    "ewd": [
+     "revert1_ewd",
+     "CD.req1"
+    ],
+    "left": [
+     "revert1_left",
+     "OL.req1"
+    ],
+    "right": [
+     "revert1_right",
+     "OR.req1"
+    ],
+    "priority": [
+     "revert1_priority",
+     "priority1"
+    ]
+   }
+  },
+  "IL.format1": {
+   "type": "IL_assign",
+   "axis": null,
+   "in": {
+    "power": [
+     "IL.format1_power",
+     "IL.live1"
+    ],
+    "chosen": [
+     "IL.format1_chosen",
+     "revert1"
+    ]
+   }
+  },
+  "IR.format1": {
+   "type": "IR_assign",
+   "axis": null,
+   "in": {
+    "power": [
+     "IR.format1_power",
+     "IR.live1"
+    ],
+    "chosen": [
+     "IR.format1_chosen",
+     "revert1"
+    ]
+   }
+  },
+  "EWD.auto1": {
+   "type": "anyEWD",
+   "axis": null,
+   "in": {
+    "center": [
+     "EWD.auto1_center",
+     "CD.live1"
+    ],
+    "IL": [
+     "EWD.auto1_IL",
+     "IL.format1"
+    ],
+    "IR": [
+     "EWD.auto1_IR",
+     "IR.format1"
+    ]
+   }
+  },
+  "DC1ESS.pulse2": {
+   "type": "loss_DC1ESS",
+   "axis": "at2",
+   "in": {}
+  },
+  "DC1ESS.fail2": {
+   "type": "persist2",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "DC1ESS.fail2_pulse",
+     "DC1ESS.pulse2"
+    ],
+    "held": [
+     "DC1ESS.fail2_held",
+     "DC1ESS.fail1"
+    ]
+   }
+  },
+  "DC1ESS.live2": {
+   "type": "bus",
+   "axis": null,
+   "in": {
+    "down": [
+     "DC1ESS.live2_down",
+     "DC1ESS.fail2"
+    ]
+   }
+  },
+  "DC2.pulse2": {
+   "type": "loss_DC2",
+   "axis": "at2",
+   "in": {}
+  },
+  "DC2.fail2": {
+   "type": "persist2",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "DC2.fail2_pulse",
+     "DC2.pulse2"
+    ],
+    "held": [
+     "DC2.fail2_held",
+     "DC2.fail1"
+    ]
+   }
+  },
+  "DC2.live2": {
+   "type": "bus",
+   "axis": null,
+   "in": {
+    "down": [
+     "DC2.live2_down",
+     "DC2.fail2"
+    ]
+   }
+  },
+  "OL.pulse2": {
+   "type": "loss_OL",
+   "axis": "at2",
+   "in": {}
+  },
+  "OL.fail2": {
+   "type": "persist2",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "OL.fail2_pulse",
+     "OL.pulse2"
+    ],
+    "held": [
+     "OL.fail2_held",
+     "OL.fail1"
+    ]
+   }
+  },
+  "OL.live2": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "OL.live2_bus",
+     "DC1ESS.live2"
+    ],
+    "down": [
+     "OL.live2_down",
+     "OL.fail2"
+    ]
+   }
+  },
+  "IL.pulse2": {
+   "type": "loss_IL",
+   "axis": "at2",
+   "in": {}
+  },
+  "IL.fail2": {
+   "type": "persist2",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "IL.fail2_pulse",
+     "IL.pulse2"
+    ],
+    "held": [
+     "IL.fail2_held",
+     "IL.fail1"
+    ]
+   }
+  },
+  "IL.live2": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "IL.live2_bus",
+     "DC1ESS.live2"
+    ],
+    "down": [
+     "IL.live2_down",
+     "IL.fail2"
+    ]
+   }
+  },
+  "CD.pulse2": {
+   "type": "loss_CD",
+   "axis": "at2",
+   "in": {}
+  },
+  "CD.fail2": {
+   "type": "persist2",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "CD.fail2_pulse",
+     "CD.pulse2"
+    ],
+    "held": [
+     "CD.fail2_held",
+     "CD.fail1"
+    ]
+   }
+  },
+  "CD.live2": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "CD.live2_bus",
+     "DC1ESS.live2"
+    ],
+    "down": [
+     "CD.live2_down",
+     "CD.fail2"
+    ]
+   }
+  },
+  "IR.pulse2": {
+   "type": "loss_IR",
+   "axis": "at2",
+   "in": {}
+  },
+  "IR.fail2": {
+   "type": "persist2",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "IR.fail2_pulse",
+     "IR.pulse2"
+    ],
+    "held": [
+     "IR.fail2_held",
+     "IR.fail1"
+    ]
+   }
+  },
+  "IR.live2": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "IR.live2_bus",
+     "DC2.live2"
+    ],
+    "down": [
+     "IR.live2_down",
+     "IR.fail2"
+    ]
+   }
+  },
+  "OR.pulse2": {
+   "type": "loss_OR",
+   "axis": "at2",
+   "in": {}
+  },
+  "OR.fail2": {
+   "type": "persist2",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "OR.fail2_pulse",
+     "OR.pulse2"
+    ],
+    "held": [
+     "OR.fail2_held",
+     "OR.fail1"
+    ]
+   }
+  },
+  "OR.live2": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "OR.live2_bus",
+     "DC2.live2"
+    ],
+    "down": [
+     "OR.live2_down",
+     "OR.fail2"
+    ]
+   }
+  },
+  "RCP.pulse2": {
+   "type": "loss_RCP",
+   "axis": "at2",
+   "in": {}
+  },
+  "RCP.fail2": {
+   "type": "persist2",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "RCP.fail2_pulse",
+     "RCP.pulse2"
+    ],
+    "held": [
+     "RCP.fail2_held",
+     "RCP.fail1"
+    ]
+   }
+  },
+  "RCP.live2": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "RCP.live2_bus",
+     "DC1ESS.live2"
+    ],
+    "down": [
+     "RCP.live2_down",
+     "RCP.fail2"
+    ]
+   }
+  },
+  "ECP.pulse2": {
+   "type": "loss_ECP",
+   "axis": "at2",
+   "in": {}
+  },
+  "ECP.fail2": {
+   "type": "persist2",
+   "axis": null,
+   "in": {
+    "pulse": [
+     "ECP.fail2_pulse",
+     "ECP.pulse2"
+    ],
+    "held": [
+     "ECP.fail2_held",
+     "ECP.fail1"
+    ]
+   }
+  },
+  "ECP.live2": {
+   "type": "energized",
+   "axis": null,
+   "in": {
+    "bus": [
+     "ECP.live2_bus",
+     "DC2.live2"
+    ],
+    "down": [
+     "ECP.live2_down",
+     "ECP.fail2"
+    ]
+   }
+  },
+  "CD.req2": {
+   "type": "new_req2",
+   "axis": null,
+   "in": {
+    "current": [
+     "CD.req2_current",
+     "CD.live2"
+    ],
+    "spare": [
+     "CD.req2_spare",
+     "IL.live2"
+    ],
+    "previous": [
+     "CD.req2_previous",
+     "CD.live1"
+    ]
+   }
+  },
+  "OL.req2": {
+   "type": "new_req2",
+   "axis": null,
+   "in": {
+    "current": [
+     "OL.req2_current",
+     "OL.live2"
+    ],
+    "spare": [
+     "OL.req2_spare",
+     "IL.live2"
+    ],
+    "previous": [
+     "OL.req2_previous",
+     "OL.live1"
+    ]
+   }
+  },
+  "OR.req2": {
+   "type": "new_req2",
+   "axis": null,
+   "in": {
+    "current": [
+     "OR.req2_current",
+     "OR.live2"
+    ],
+    "spare": [
+     "OR.req2_spare",
+     "IR.live2"
+    ],
+    "previous": [
+     "OR.req2_previous",
+     "OR.live1"
+    ]
+   }
+  },
+  "priority2": {
+   "type": "tie2",
+   "axis": null,
+   "in": {
+    "ewd": [
+     "priority2_ewd",
+     "CD.req2"
+    ],
+    "left": [
+     "priority2_left",
+     "OL.req2"
+    ],
+    "right": [
+     "priority2_right",
+     "OR.req2"
+    ],
+    "used": [
+     "priority2_used",
+     "revert1"
+    ]
+   }
+  },
+  "revert2": {
+   "type": "allow_once2",
+   "axis": null,
+   "in": {
+    "ewd": [
+     "revert2_ewd",
+     "CD.req2"
+    ],
+    "left": [
+     "revert2_left",
+     "OL.req2"
+    ],
+    "right": [
+     "revert2_right",
+     "OR.req2"
+    ],
+    "used": [
+     "revert2_used",
+     "revert1"
+    ],
+    "priority": [
+     "revert2_priority",
+     "priority2"
+    ]
+   }
+  },
+  "IL.format2": {
+   "type": "IL_assign",
+   "axis": null,
+   "in": {
+    "power": [
+     "IL.format2_power",
+     "IL.live2"
+    ],
+    "chosen": [
+     "IL.format2_chosen",
+     "revert2"
+    ]
+   }
+  },
+  "IR.format2": {
+   "type": "IR_assign",
+   "axis": null,
+   "in": {
+    "power": [
+     "IR.format2_power",
+     "IR.live2"
+    ],
+    "chosen": [
+     "IR.format2_chosen",
+     "revert2"
+    ]
+   }
+  },
+  "EWD.auto2": {
+   "type": "anyEWD",
+   "axis": null,
+   "in": {
+    "center": [
+     "EWD.auto2_center",
+     "CD.live2"
+    ],
+    "IL": [
+     "EWD.auto2_IL",
+     "IL.format2"
+    ],
+    "IR": [
+     "EWD.auto2_IR",
+     "IR.format2"
+    ]
+   }
+  },
+  "IL.accept": {
+   "type": "IL_accept",
+   "axis": "request",
+   "in": {
+    "prior": [
+     "IL.accept_prior",
+     "IL.format2"
+    ],
+    "control": [
+     "IL.accept_control",
+     "RCP.live2"
+    ]
+   }
+  },
+  "IL.selected": {
+   "type": "manual",
+   "axis": null,
+   "in": {
+    "prior": [
+     "IL.selected_prior",
+     "IL.format2"
+    ],
+    "accepted": [
+     "IL.selected_accepted",
+     "IL.accept"
+    ]
+   }
+  },
+  "IR.accept": {
+   "type": "IR_accept",
+   "axis": "request",
+   "in": {
+    "prior": [
+     "IR.accept_prior",
+     "IR.format2"
+    ],
+    "control": [
+     "IR.accept_control",
+     "RCP.live2"
+    ]
+   }
+  },
+  "IR.selected": {
+   "type": "manual",
+   "axis": null,
+   "in": {
+    "prior": [
+     "IR.selected_prior",
+     "IR.format2"
+    ],
+    "accepted": [
+     "IR.selected_accepted",
+     "IR.accept"
+    ]
+   }
+  },
+  "EWD.manual": {
+   "type": "anyEWD",
+   "axis": null,
+   "in": {
+    "center": [
+     "EWD.manual_center",
+     "CD.live2"
+    ],
+    "IL": [
+     "EWD.manual_IL",
+     "IL.selected"
+    ],
+    "IR": [
+     "EWD.manual_IR",
+     "IR.selected"
+    ]
+   }
+  },
+  "IL.sddata": {
+   "type": "page",
+   "axis": null,
+   "in": {
+    "current": [
+     "IL.sddata_current",
+     "IL.selected"
+    ]
+   }
+  },
+  "IR.sddata": {
+   "type": "page",
+   "axis": null,
+   "in": {
+    "current": [
+     "IR.sddata_current",
+     "IR.selected"
+    ]
+   }
+  },
+  "format.route": {
+   "type": "format_union",
+   "axis": null,
+   "in": {
+    "ewd": [
+     "format.route_ewd",
+     "EWD.manual"
+    ],
+    "IL": [
+     "format.route_IL",
+     "IL.sddata"
+    ],
+    "IR": [
+     "format.route_IR",
+     "IR.sddata"
+    ]
+   }
+  },
+  "data.present": {
+   "type": "engine_input",
+   "axis": "engine",
+   "in": {}
+  },
+  "Engine.visible": {
+   "type": "carrier",
+   "axis": null,
+   "in": {
+    "format": [
+     "Engine.visible_format",
+     "format.route"
+    ],
+    "data": [
+     "Engine.visible_data",
+     "data.present"
+    ]
+   }
+  }
+ },
+ "cutsets": false
+}

@@ -1,0 +1,53 @@
+events,change,port,original,rewired,changed,FC2_old,FC2_new,process_old,process_new
+E2 F1 P4,process_only,C1.Out,no_data,no_data,0,1,1,1,0
+E2 F1 P4,process_only,C1.Pwr_In,1,1,0,1,1,1,0
+E2 F1 P4,process_only,C2.Out,no_data,no_data,0,1,1,1,0
+E2 F1 P4,process_only,C2.Pwr_In,0,0,0,1,1,1,0
+E2 F1 P4,process_only,C3.Out,no_data,data_ok,1,1,1,1,0
+E2 F1 P4,process_only,C3.Pwr_In,0,1,1,1,1,1,0
+E2 F1 P4,process_only,C4.Out,no_data,no_data,0,1,1,1,0
+E2 F1 P4,process_only,C4.Pwr_In,0,0,0,1,1,1,0
+E2 F1 P4,process_only,E1.Out,1,1,0,1,1,1,0
+E2 F1 P4,process_only,E2.Out,0,0,0,1,1,1,0
+E2 F1 P4,process_only,E3.Out,1,1,0,1,1,1,0
+E2 F1 P4,process_only,P1.In,1,1,0,1,1,1,0
+E2 F1 P4,process_only,P1.Out,1,1,0,1,1,1,0
+E2 F1 P4,process_only,P2.In,0,0,0,1,1,1,0
+E2 F1 P4,process_only,P2.Out,0,0,0,1,1,1,0
+E2 F1 P4,process_only,P3.In,0,1,1,1,1,1,0
+E2 F1 P4,process_only,P3.Out,0,1,1,1,1,1,0
+E2 F1 P4,process_only,P4.In,1,1,0,1,1,1,0
+E2 F1 P4,process_only,P4.Out,0,0,0,1,1,1,0
+E2 F1 P4,process_only,S.In1,data_ko,data_ko,0,1,1,1,0
+E2 F1 P4,process_only,S.In2,data_ko,data_ko,0,1,1,1,0
+E2 F1 P4,process_only,S.Loss,1,1,0,1,1,1,0
+E2 F1 P4,process_only,V.In1,no_data,no_data,0,1,1,1,0
+E2 F1 P4,process_only,V.In2,no_data,no_data,0,1,1,1,0
+E2 F1 P4,process_only,V.In3,no_data,data_ok,1,1,1,1,0
+E2 F1 P4,process_only,V.Out,data_ko,data_ko,0,1,1,1,0
+E2 P4,outcome,C1.Out,data_ok,data_ok,0,1,0,1,0
+E2 P4,outcome,C1.Pwr_In,1,1,0,1,0,1,0
+E2 P4,outcome,C2.Out,no_data,no_data,0,1,0,1,0
+E2 P4,outcome,C2.Pwr_In,0,0,0,1,0,1,0
+E2 P4,outcome,C3.Out,no_data,data_ok,1,1,0,1,0
+E2 P4,outcome,C3.Pwr_In,0,1,1,1,0,1,0
+E2 P4,outcome,C4.Out,no_data,no_data,0,1,0,1,0
+E2 P4,outcome,C4.Pwr_In,0,0,0,1,0,1,0
+E2 P4,outcome,E1.Out,1,1,0,1,0,1,0
+E2 P4,outcome,E2.Out,0,0,0,1,0,1,0
+E2 P4,outcome,E3.Out,1,1,0,1,0,1,0
+E2 P4,outcome,P1.In,1,1,0,1,0,1,0
+E2 P4,outcome,P1.Out,1,1,0,1,0,1,0
+E2 P4,outcome,P2.In,0,0,0,1,0,1,0
+E2 P4,outcome,P2.Out,0,0,0,1,0,1,0
+E2 P4,outcome,P3.In,0,1,1,1,0,1,0
+E2 P4,outcome,P3.Out,0,1,1,1,0,1,0
+E2 P4,outcome,P4.In,1,1,0,1,0,1,0
+E2 P4,outcome,P4.Out,0,0,0,1,0,1,0
+E2 P4,outcome,S.In1,data_ko,data_ok,1,1,0,1,0
+E2 P4,outcome,S.In2,data_ko,data_ko,0,1,0,1,0
+E2 P4,outcome,S.Loss,1,0,1,1,0,1,0
+E2 P4,outcome,V.In1,data_ok,data_ok,0,1,0,1,0
+E2 P4,outcome,V.In2,no_data,no_data,0,1,0,1,0
+E2 P4,outcome,V.In3,no_data,data_ok,1,1,0,1,0
+E2 P4,outcome,V.Out,data_ko,data_ok,1,1,0,1,0

@@ -1,0 +1,97 @@
+{
+ "normal": {
+  "kind": "transfer",
+  "modes": [
+   "NORMAL"
+  ],
+  "requires": {
+   "phase": "demand",
+   "normal_in_use": true,
+   "hyd1_available": true
+  },
+  "basis": [
+   "Q397",
+   "Q398",
+   "Q402"
+  ]
+ },
+ "hyd2": {
+  "kind": "transfer",
+  "modes": [
+   "ALTERNATE"
+  ],
+  "requires": {
+   "phase": "demand",
+   "reserve_in_use": true,
+   "hyd2_available": true
+  },
+  "basis": [
+   "Q397",
+   "Q398"
+  ]
+ },
+ "reserve_line": {
+  "kind": "transfer",
+  "modes": [
+   "ALTERNATE",
+   "EMERGENCY"
+  ],
+  "requires": {
+   "phase": "demand",
+   "reserve_in_use": true
+  },
+  "basis": [
+   "Q395",
+   "Q397",
+   "Q398",
+   "Q402"
+  ]
+ },
+ "charge": {
+  "kind": "charge",
+  "modes": [
+   "NORMAL",
+   "ALTERNATE",
+   "EMERGENCY"
+  ],
+  "requires": {
+   "phase": "prior",
+   "storage_action": "charge",
+   "charging_supply_available": true
+  },
+  "basis": [
+   "Q397",
+   "E131"
+  ],
+  "interpretation": "Prior charging only. Need separate evidence for timing and actual charge.",
+  "qualification": "candidate"
+ },
+ "release": {
+  "kind": "discharge",
+  "modes": [
+   "EMERGENCY"
+  ],
+  "requires": {
+   "phase": "demand",
+   "storage_action": "release",
+   "reserve_in_use": true,
+   "normal_in_use": false,
+   "hyd2_available": false,
+   "deliverable_at_demand": true
+  },
+  "basis": [
+   "Q397",
+   "Q398",
+   "Q402",
+   "E131"
+  ]
+ },
+ "parking": {
+  "kind": "other_service",
+  "modes": [],
+  "requires": {},
+  "basis": [
+   "E131"
+  ]
+ }
+}

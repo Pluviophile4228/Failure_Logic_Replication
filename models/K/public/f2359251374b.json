@@ -1,0 +1,802 @@
+{
+ "goal": {
+  "function": "extend pressure",
+  "quantity": "pressure",
+  "receiver_type": "criterion"
+ },
+ "source": "ABZ Fig.4 S22，液压源为外部边界。",
+ "context": "门已开、正执行正常放下；同一分析时段内，三个收放作动筒的放下侧入口均无可用供压。原模型以有压／零压抽象表示，未标定真实动作压力。 液压与驱动稳定。",
+ "services": [
+  {
+   "id": "root",
+   "function": "extend pressure",
+   "bearer": null,
+   "implements": [
+    "service"
+   ]
+  },
+  {
+   "id": "service",
+   "function": null,
+   "bearer": [
+    "front",
+    "left",
+    "right"
+   ],
+   "implements": []
+  }
+ ],
+ "ports": {
+  "front": {
+   "owner": "front",
+   "quantity": "pressure",
+   "direction": "out"
+  },
+  "front@p0": {
+   "owner": "front",
+   "direction": "in",
+   "quantity": "p0"
+  },
+  "extend": {
+   "owner": "extend",
+   "quantity": "pressure",
+   "direction": "out"
+  },
+  "extend@p0": {
+   "owner": "extend",
+   "direction": "in",
+   "quantity": "p0"
+  },
+  "extend@drive": {
+   "owner": "extend",
+   "direction": "in",
+   "quantity": "drive"
+  },
+  "general": {
+   "owner": "general",
+   "quantity": "pressure",
+   "direction": "out"
+  },
+  "general@p0": {
+   "owner": "general",
+   "direction": "in",
+   "quantity": "p0"
+  },
+  "general@drive": {
+   "owner": "general",
+   "direction": "in",
+   "quantity": "drive"
+  },
+  "hyd": {
+   "owner": "hyd",
+   "quantity": "pressure",
+   "direction": "out"
+  },
+  "generalDrive": {
+   "owner": "generalDrive",
+   "quantity": "electric",
+   "direction": "out"
+  },
+  "extendDrive": {
+   "owner": "extendDrive",
+   "quantity": "electric",
+   "direction": "out"
+  },
+  "left": {
+   "owner": "left",
+   "quantity": "pressure",
+   "direction": "out"
+  },
+  "left@p0": {
+   "owner": "left",
+   "direction": "in",
+   "quantity": "p0"
+  },
+  "right": {
+   "owner": "right",
+   "quantity": "pressure",
+   "direction": "out"
+  },
+  "right@p0": {
+   "owner": "right",
+   "direction": "in",
+   "quantity": "p0"
+  },
+  "OUT": {
+   "owner": "OUT",
+   "quantity": "local",
+   "direction": "out"
+  },
+  "OUT@end0": {
+   "owner": "OUT",
+   "direction": "in",
+   "quantity": "pressure"
+  },
+  "OUT@end1": {
+   "owner": "OUT",
+   "direction": "in",
+   "quantity": "pressure"
+  },
+  "OUT@end2": {
+   "owner": "OUT",
+   "direction": "in",
+   "quantity": "pressure"
+  }
+ },
+ "objects": {
+  "front": "hydraulic-inlet",
+  "extend": "electro-valve",
+  "general": "electro-valve",
+  "hyd": "pressure-source",
+  "generalDrive": "input",
+  "extendDrive": "input",
+  "left": "hydraulic-inlet",
+  "right": "hydraulic-inlet",
+  "OUT": "criterion"
+ },
+ "relations": [
+  {
+   "id": "front@p0",
+   "type": "transfer",
+   "src": [
+    "extend"
+   ],
+   "dst": [
+    "front@p0"
+   ]
+  },
+  {
+   "id": "fn_front",
+   "type": "dependency",
+   "src": [
+    "front@p0"
+   ],
+   "dst": [
+    "front"
+   ]
+  },
+  {
+   "id": "extend@p0",
+   "type": "transfer",
+   "src": [
+    "general"
+   ],
+   "dst": [
+    "extend@p0"
+   ]
+  },
+  {
+   "id": "extend@drive",
+   "type": "transfer",
+   "src": [
+    "extendDrive"
+   ],
+   "dst": [
+    "extend@drive"
+   ]
+  },
+  {
+   "id": "fn_extend",
+   "type": "dependency",
+   "src": [
+    "extend@p0",
+    "extend@drive"
+   ],
+   "dst": [
+    "extend"
+   ]
+  },
+  {
+   "id": "general@p0",
+   "type": "transfer",
+   "src": [
+    "hyd"
+   ],
+   "dst": [
+    "general@p0"
+   ]
+  },
+  {
+   "id": "general@drive",
+   "type": "transfer",
+   "src": [
+    "generalDrive"
+   ],
+   "dst": [
+    "general@drive"
+   ]
+  },
+  {
+   "id": "fn_general",
+   "type": "dependency",
+   "src": [
+    "general@p0",
+    "general@drive"
+   ],
+   "dst": [
+    "general"
+   ]
+  },
+  {
+   "id": "left@p0",
+   "type": "transfer",
+   "src": [
+    "extend"
+   ],
+   "dst": [
+    "left@p0"
+   ]
+  },
+  {
+   "id": "fn_left",
+   "type": "dependency",
+   "src": [
+    "left@p0"
+   ],
+   "dst": [
+    "left"
+   ]
+  },
+  {
+   "id": "right@p0",
+   "type": "transfer",
+   "src": [
+    "extend"
+   ],
+   "dst": [
+    "right@p0"
+   ]
+  },
+  {
+   "id": "fn_right",
+   "type": "dependency",
+   "src": [
+    "right@p0"
+   ],
+   "dst": [
+    "right"
+   ]
+  },
+  {
+   "id": "OUT@end0",
+   "type": "transfer",
+   "src": [
+    "front"
+   ],
+   "dst": [
+    "OUT@end0"
+   ]
+  },
+  {
+   "id": "OUT@end1",
+   "type": "transfer",
+   "src": [
+    "left"
+   ],
+   "dst": [
+    "OUT@end1"
+   ]
+  },
+  {
+   "id": "OUT@end2",
+   "type": "transfer",
+   "src": [
+    "right"
+   ],
+   "dst": [
+    "OUT@end2"
+   ]
+  },
+  {
+   "id": "fn_OUT",
+   "type": "dependency",
+   "src": [
+    "OUT@end0",
+    "OUT@end1",
+    "OUT@end2"
+   ],
+   "dst": [
+    "OUT"
+   ]
+  }
+ ],
+ "contracts": [
+  "fn_front",
+  "fn_extend",
+  "fn_general",
+  "fn_left",
+  "fn_right",
+  "fn_OUT"
+ ],
+ "fields": {},
+ "nodes": {
+  "front": {
+   "type": "hydraulic-inlet",
+   "axis": null,
+   "links": {
+    "p0": {
+     "src": "extend",
+     "role": "p0",
+     "enabled": null
+    }
+   },
+   "features": {
+    "scope": "per-gear",
+    "role": "path"
+   },
+   "catalog": [],
+   "asset": "front",
+   "quantity": "pressure"
+  },
+  "extend": {
+   "type": "electro-valve",
+   "axis": null,
+   "links": {
+    "p0": {
+     "src": "general",
+     "role": "p0",
+     "enabled": null
+    },
+    "drive": {
+     "src": "extendDrive",
+     "role": "drive",
+     "enabled": null
+    }
+   },
+   "features": {
+    "scope": "common",
+    "role": "path"
+   },
+   "catalog": [],
+   "asset": "extend",
+   "quantity": "pressure"
+  },
+  "general": {
+   "type": "electro-valve",
+   "axis": null,
+   "links": {
+    "p0": {
+     "src": "hyd",
+     "role": "p0",
+     "enabled": null
+    },
+    "drive": {
+     "src": "generalDrive",
+     "role": "drive",
+     "enabled": null
+    }
+   },
+   "features": {
+    "scope": "common",
+    "role": "path"
+   },
+   "catalog": [],
+   "asset": "general",
+   "quantity": "pressure"
+  },
+  "hyd": {
+   "type": "pressure-source",
+   "axis": "hyd",
+   "links": {},
+   "features": {
+    "scope": "common",
+    "role": "boundary"
+   },
+   "catalog": [],
+   "asset": "hyd",
+   "quantity": "pressure"
+  },
+  "generalDrive": {
+   "type": "input",
+   "axis": "generalDrive",
+   "links": {},
+   "features": {},
+   "quantity": "electric"
+  },
+  "extendDrive": {
+   "type": "input",
+   "axis": "extendDrive",
+   "links": {},
+   "features": {},
+   "quantity": "electric"
+  },
+  "left": {
+   "type": "hydraulic-inlet",
+   "axis": null,
+   "links": {
+    "p0": {
+     "src": "extend",
+     "role": "p0",
+     "enabled": null
+    }
+   },
+   "features": {
+    "scope": "per-gear",
+    "role": "path"
+   },
+   "catalog": [],
+   "asset": "left",
+   "quantity": "pressure"
+  },
+  "right": {
+   "type": "hydraulic-inlet",
+   "axis": null,
+   "links": {
+    "p0": {
+     "src": "extend",
+     "role": "p0",
+     "enabled": null
+    }
+   },
+   "features": {
+    "scope": "per-gear",
+    "role": "path"
+   },
+   "catalog": [],
+   "asset": "right",
+   "quantity": "pressure"
+  },
+  "OUT": {
+   "type": "criterion",
+   "axis": null,
+   "links": {
+    "end0": {
+     "src": "front",
+     "role": "end0",
+     "enabled": null
+    },
+    "end1": {
+     "src": "left",
+     "role": "end1",
+     "enabled": null
+    },
+    "end2": {
+     "src": "right",
+     "role": "end2",
+     "enabled": null
+    }
+   },
+   "features": {}
+  }
+ },
+ "rules": [
+  {
+   "id": "K1",
+   "types": [
+    "pressure-source"
+   ],
+   "pins": [],
+   "rows": [
+    [
+     "ok",
+     [],
+     "1"
+    ],
+    [
+     "NO_SUPPLY",
+     [],
+     "0"
+    ]
+   ],
+   "when": {
+    "scope": [
+     "common"
+    ],
+    "role": [
+     "active"
+    ]
+   },
+   "basis": "必要输入规则；工作本第398、402页。蓄压器已有的储压作为独立来源。",
+   "events": [
+    "NO_SUPPLY"
+   ]
+  },
+  {
+   "id": "K2.K3.1",
+   "types": [
+    "shutoff-valve",
+    "metering-valve"
+   ],
+   "pins": [
+    "p0"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "NO_FLOW",
+     [
+      "*"
+     ],
+     "0"
+    ]
+   ],
+   "when": {
+    "scope": [
+     "common",
+     "per-side"
+    ],
+    "role": [
+     "path"
+    ]
+   },
+   "basis": "阶段二规则一；NSWC机械可靠性手册表6-3提供候选模式。绑定到S18具体阀口是分析假设。图Q.6-2、Q.6-3及第402页。按可供给的路径保守取并集，含正常、备用和应急；保留路径仅表示尚未排除。",
+   "events": [
+    "NO_FLOW"
+   ]
+  },
+  {
+   "id": "K2.K3.2",
+   "types": [
+    "shutoff-valve",
+    "metering-valve"
+   ],
+   "pins": [
+    "p0",
+    "p1"
+   ],
+   "rows": [
+    [
+     "ok",
+     [
+      "0",
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "ok",
+     [
+      "0",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "ok",
+     [
+      "1",
+      "1"
+     ],
+     "1"
+    ],
+    [
+     "NO_FLOW",
+     [
+      "*",
+      "*"
+     ],
+     "0"
+    ]
+   ],
+   "when": {
+    "scope": [
+     "common",
+     "per-side"
+    ],
+    "role": [
+     "path"
+    ]
+   },
+   "basis": "阶段二规则一；NSWC机械可靠性手册表6-3提供候选模式。绑定到S18具体阀口是分析假设。图Q.6-2、Q.6-3及第402页。按可供给的路径保守取并集，含正常、备用和应急；保留路径仅表示尚未排除。",
+   "events": [
+    "NO_FLOW"
+   ]
+  },
+  {
+   "id": "K3.pass",
+   "types": [
+    "selector-passage",
+    "consumer-port",
+    "hydraulic-inlet"
+   ],
+   "pins": [
+    "p0"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1"
+     ],
+     "1"
+    ]
+   ],
+   "when": {
+    "role": [
+     "path"
+    ]
+   },
+   "basis": "图Q.6-2、Q.6-3及第402页。按可供给的路径保守取并集，含正常、备用和应急；保留路径仅表示尚未排除。"
+  },
+  {
+   "id": "K3.repeated",
+   "types": [
+    "shutoff-valve",
+    "metering-valve"
+   ],
+   "pins": [
+    "p0"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "1"
+     ],
+     "1"
+    ]
+   ],
+   "when": {
+    "scope": [
+     "per-wheel"
+    ],
+    "role": [
+     "path"
+    ]
+   },
+   "basis": "图Q.6-2、Q.6-3及第402页。按可供给的路径保守取并集，含正常、备用和应急；保留路径仅表示尚未排除。 本次未展开逐轮故障。"
+  },
+  {
+   "id": "supply",
+   "types": [
+    "pressure-source"
+   ],
+   "pins": [],
+   "rows": [
+    [
+     "0",
+     [],
+     "0"
+    ],
+    [
+     "1",
+     [],
+     "1"
+    ]
+   ],
+   "when": {
+    "role": [
+     "boundary"
+    ]
+   },
+   "basis": "外部条件"
+  },
+  {
+   "id": "level",
+   "types": [
+    "input"
+   ],
+   "pins": [],
+   "rows": [
+    [
+     "0",
+     [],
+     "0"
+    ],
+    [
+     "1",
+     [],
+     "1"
+    ]
+   ],
+   "when": {},
+   "basis": "阀实际电输入，外部给定"
+  },
+  {
+   "id": "all-absent",
+   "types": [
+    "criterion"
+   ],
+   "pins": [
+    "end0",
+    "end1",
+    "end2"
+   ],
+   "rows": [
+    [
+     "*",
+     [
+      "0",
+      "0",
+      "0"
+     ],
+     "1"
+    ],
+    [
+     "*",
+     [
+      "1",
+      "*",
+      "*"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "*",
+      "1",
+      "*"
+     ],
+     "0"
+    ],
+    [
+     "*",
+     [
+      "*",
+      "*",
+      "1"
+     ],
+     "0"
+    ]
+   ],
+   "when": {},
+   "basis": "放下入口全无供压。无下锁结论。"
+  }
+ ],
+ "axes": {
+  "hyd": {
+   "values": [
+    "0",
+    "1"
+   ],
+   "source": "飞机供压",
+   "kind": "external"
+  },
+  "generalDrive": {
+   "values": [
+    "0",
+    "1"
+   ],
+   "source": "阀电输入",
+   "kind": "external"
+  },
+  "extendDrive": {
+   "values": [
+    "0",
+    "1"
+   ],
+   "source": "阀电输入",
+   "kind": "external"
+  }
+ },
+ "target": [
+  "OUT",
+  "1"
+ ]
+}

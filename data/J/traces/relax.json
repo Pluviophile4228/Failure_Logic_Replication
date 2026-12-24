@@ -1,0 +1,4702 @@
+[
+ {
+  "process": "A",
+  "term": "A1",
+  "axis": "HPS",
+  "when": {
+   "HPS": [
+    "ok"
+   ],
+   "Actuation": [
+    "Untimely_Braking"
+   ]
+  },
+  "test": "phi",
+  "feasible": 18,
+  "drop_all": {
+   "counter_count": 18,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "Loss",
+     "CTRL": "ok",
+     "Actuation": "Untimely_Braking"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 0,
+     "HPS": 0,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      0
+     ],
+     "HPS": [
+      1
+     ],
+     "Actuation": [
+      5
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss",
+    "new": 18,
+    "counter_count": 18,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "ok",
+      "Actuation": "Untimely_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       5
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "ok",
+      "Actuation": "Untimely_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       5
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "A",
+  "term": "A1",
+  "axis": "HPS",
+  "when": {
+   "HPS": [
+    "ok"
+   ],
+   "Actuation": [
+    "Untimely_Braking"
+   ]
+  },
+  "test": "A",
+  "feasible": 18,
+  "drop_all": {
+   "counter_count": 18,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "Loss",
+     "CTRL": "ok",
+     "Actuation": "Untimely_Braking"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 0,
+     "HPS": 0,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      0
+     ],
+     "HPS": [
+      1
+     ],
+     "Actuation": [
+      5
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss",
+    "new": 18,
+    "counter_count": 18,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "ok",
+      "Actuation": "Untimely_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       5
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "ok",
+      "Actuation": "Untimely_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       5
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "A",
+  "term": "A1",
+  "axis": "Actuation",
+  "when": {
+   "HPS": [
+    "ok"
+   ],
+   "Actuation": [
+    "Untimely_Braking"
+   ]
+  },
+  "test": "phi",
+  "feasible": 18,
+  "drop_all": {
+   "counter_count": 32,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "ok",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      0
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "ok",
+    "new": 18,
+    "counter_count": 14,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Loss_Braking",
+    "new": 18,
+    "counter_count": 18,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "A",
+  "term": "A1",
+  "axis": "Actuation",
+  "when": {
+   "HPS": [
+    "ok"
+   ],
+   "Actuation": [
+    "Untimely_Braking"
+   ]
+  },
+  "test": "A",
+  "feasible": 18,
+  "drop_all": {
+   "counter_count": 36,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "ok",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      0
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "ok",
+    "new": 18,
+    "counter_count": 18,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Loss_Braking",
+    "new": 18,
+    "counter_count": 18,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "C",
+  "term": "C1",
+  "axis": "EPWR",
+  "when": {
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "Untimely_Braking"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "phi",
+  "feasible": 3,
+  "drop_all": {
+   "counter_count": 3,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "Loss",
+     "HPS": "ok",
+     "CTRL": "Untimely_Braking",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 0,
+     "Pedals": 0,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      1
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      5
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss",
+    "new": 3,
+    "counter_count": 3,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "Loss",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 0,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       1
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       5
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "Loss",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 0,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       1
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       5
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "C",
+  "term": "C1",
+  "axis": "EPWR",
+  "when": {
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "Untimely_Braking"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "C",
+  "feasible": 3,
+  "drop_all": {
+   "counter_count": 3,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "Loss",
+     "HPS": "ok",
+     "CTRL": "Untimely_Braking",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 0,
+     "Pedals": 0,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      1
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      5
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss",
+    "new": 3,
+    "counter_count": 3,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "Loss",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 0,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       1
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       5
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "Loss",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 0,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       1
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       5
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "C",
+  "term": "C1",
+  "axis": "HPS",
+  "when": {
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "Untimely_Braking"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "phi",
+  "feasible": 3,
+  "drop_all": {
+   "counter_count": 3,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "Loss",
+     "CTRL": "Untimely_Braking",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 1,
+     "HPS": 0,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      4
+     ],
+     "HPS": [
+      1
+     ],
+     "Actuation": [
+      2
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss",
+    "new": 3,
+    "counter_count": 3,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       2
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       2
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "C",
+  "term": "C1",
+  "axis": "HPS",
+  "when": {
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "Untimely_Braking"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "C",
+  "feasible": 3,
+  "drop_all": {
+   "counter_count": 3,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "Loss",
+     "CTRL": "Untimely_Braking",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 1,
+     "HPS": 0,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      4
+     ],
+     "HPS": [
+      1
+     ],
+     "Actuation": [
+      2
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss",
+    "new": 3,
+    "counter_count": 3,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       2
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       2
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "C",
+  "term": "C1",
+  "axis": "CTRL",
+  "when": {
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "Untimely_Braking"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "phi",
+  "feasible": 3,
+  "drop_all": {
+   "counter_count": 5,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "ok",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      0
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "ok",
+    "new": 3,
+    "counter_count": 2,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Loss_Braking",
+    "new": 3,
+    "counter_count": 3,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Loss_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       3
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Loss_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       3
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "C",
+  "term": "C1",
+  "axis": "CTRL",
+  "when": {
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "Untimely_Braking"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "C",
+  "feasible": 3,
+  "drop_all": {
+   "counter_count": 6,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "ok",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      0
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "ok",
+    "new": 3,
+    "counter_count": 3,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Loss_Braking",
+    "new": 3,
+    "counter_count": 3,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Loss_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       3
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Loss_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       3
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "C",
+  "term": "C1",
+  "axis": "Actuation",
+  "when": {
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "Untimely_Braking"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "phi",
+  "feasible": 3,
+  "drop_all": {
+   "counter_count": 3,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "Untimely_Braking",
+     "Actuation": "Loss_Braking"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 1,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      4
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      3
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss_Braking",
+    "new": 3,
+    "counter_count": 3,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Untimely_Braking",
+    "new": 3,
+    "counter_count": 0,
+    "allowed": true,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "Untimely_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 1,
+      "Wheels": 1,
+      "OUT": 1
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       4
+      ],
+      "Wheels": [
+       1
+      ],
+      "OUT": [
+       1
+      ]
+     }
+    },
+    "opposite": null
+   }
+  ]
+ },
+ {
+  "process": "C",
+  "term": "C1",
+  "axis": "Actuation",
+  "when": {
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "Untimely_Braking"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "C",
+  "feasible": 3,
+  "drop_all": {
+   "counter_count": 6,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "Untimely_Braking",
+     "Actuation": "Loss_Braking"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 1,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      4
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      3
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss_Braking",
+    "new": 3,
+    "counter_count": 3,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Untimely_Braking",
+    "new": 3,
+    "counter_count": 3,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "Untimely_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 1,
+      "Wheels": 1,
+      "OUT": 1
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       4
+      ],
+      "Wheels": [
+       1
+      ],
+      "OUT": [
+       1
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "Untimely_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 1,
+      "Wheels": 1,
+      "OUT": 1
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       4
+      ],
+      "Wheels": [
+       1
+      ],
+      "OUT": [
+       1
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "T",
+  "term": "T1",
+  "axis": "Pedals",
+  "when": {
+   "Pedals": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "ok"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "phi",
+  "feasible": 1,
+  "drop_all": {
+   "counter_count": 2,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "ok",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      0
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "ok",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Loss_Braking",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Loss_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       2
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Loss_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       2
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "T",
+  "term": "T1",
+  "axis": "Pedals",
+  "when": {
+   "Pedals": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "ok"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "T",
+  "feasible": 1,
+  "drop_all": {
+   "counter_count": 2,
+   "opposite": {
+    "input": {
+     "Pedals": "ok",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "ok",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 0,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      0
+     ],
+     "CTRL": [
+      0
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "ok",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "ok",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       0
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Loss_Braking",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Loss_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       2
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Loss_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 0,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       2
+      ],
+      "CTRL": [
+       0
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "T",
+  "term": "T1",
+  "axis": "EPWR",
+  "when": {
+   "Pedals": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "ok"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "phi",
+  "feasible": 1,
+  "drop_all": {
+   "counter_count": 1,
+   "opposite": {
+    "input": {
+     "Pedals": "Untimely_Braking",
+     "EPWR": "Loss",
+     "HPS": "ok",
+     "CTRL": "ok",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 0,
+     "Pedals": 1,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      1
+     ],
+     "Pedals": [
+      3
+     ],
+     "CTRL": [
+      2
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "Loss",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 0,
+      "Pedals": 1,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       1
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       2
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "Loss",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 0,
+      "Pedals": 1,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       1
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       2
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "T",
+  "term": "T1",
+  "axis": "EPWR",
+  "when": {
+   "Pedals": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "ok"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "T",
+  "feasible": 1,
+  "drop_all": {
+   "counter_count": 1,
+   "opposite": {
+    "input": {
+     "Pedals": "Untimely_Braking",
+     "EPWR": "Loss",
+     "HPS": "ok",
+     "CTRL": "ok",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 0,
+     "Pedals": 1,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      1
+     ],
+     "Pedals": [
+      3
+     ],
+     "CTRL": [
+      2
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "Loss",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 0,
+      "Pedals": 1,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       1
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       2
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "Loss",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 0,
+      "Pedals": 1,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       1
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       2
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "T",
+  "term": "T1",
+  "axis": "HPS",
+  "when": {
+   "Pedals": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "ok"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "phi",
+  "feasible": 1,
+  "drop_all": {
+   "counter_count": 1,
+   "opposite": {
+    "input": {
+     "Pedals": "Untimely_Braking",
+     "EPWR": "ok",
+     "HPS": "Loss",
+     "CTRL": "ok",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 1,
+     "CTRL": 1,
+     "HPS": 0,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      3
+     ],
+     "CTRL": [
+      1
+     ],
+     "HPS": [
+      1
+     ],
+     "Actuation": [
+      2
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       2
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       2
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "T",
+  "term": "T1",
+  "axis": "HPS",
+  "when": {
+   "Pedals": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "ok"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "T",
+  "feasible": 1,
+  "drop_all": {
+   "counter_count": 1,
+   "opposite": {
+    "input": {
+     "Pedals": "Untimely_Braking",
+     "EPWR": "ok",
+     "HPS": "Loss",
+     "CTRL": "ok",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 1,
+     "CTRL": 1,
+     "HPS": 0,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      3
+     ],
+     "CTRL": [
+      1
+     ],
+     "HPS": [
+      1
+     ],
+     "Actuation": [
+      2
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       2
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "Loss",
+      "CTRL": "ok",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 0,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       1
+      ],
+      "Actuation": [
+       2
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "T",
+  "term": "T1",
+  "axis": "CTRL",
+  "when": {
+   "Pedals": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "ok"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "phi",
+  "feasible": 1,
+  "drop_all": {
+   "counter_count": 1,
+   "opposite": {
+    "input": {
+     "Pedals": "Untimely_Braking",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "Loss_Braking",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 1,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      3
+     ],
+     "CTRL": [
+      3
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss_Braking",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Loss_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       3
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Loss_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       3
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Untimely_Braking",
+    "new": 1,
+    "counter_count": 0,
+    "allowed": true,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 1,
+      "Wheels": 1,
+      "OUT": 1
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       1
+      ],
+      "Wheels": [
+       1
+      ],
+      "OUT": [
+       1
+      ]
+     }
+    },
+    "opposite": null
+   }
+  ]
+ },
+ {
+  "process": "T",
+  "term": "T1",
+  "axis": "CTRL",
+  "when": {
+   "Pedals": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "ok"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "T",
+  "feasible": 1,
+  "drop_all": {
+   "counter_count": 2,
+   "opposite": {
+    "input": {
+     "Pedals": "Untimely_Braking",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "Loss_Braking",
+     "Actuation": "ok"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 1,
+     "CTRL": 0,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      3
+     ],
+     "CTRL": [
+      3
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      0
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss_Braking",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Loss_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       3
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Loss_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 0,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       3
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       0
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Untimely_Braking",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 1,
+      "Wheels": 1,
+      "OUT": 1
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       1
+      ],
+      "Wheels": [
+       1
+      ],
+      "OUT": [
+       1
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "Untimely_Braking",
+      "Actuation": "ok"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 1,
+      "Wheels": 1,
+      "OUT": 1
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       4
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       1
+      ],
+      "Wheels": [
+       1
+      ],
+      "OUT": [
+       1
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "process": "T",
+  "term": "T1",
+  "axis": "Actuation",
+  "when": {
+   "Pedals": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "ok"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "phi",
+  "feasible": 1,
+  "drop_all": {
+   "counter_count": 1,
+   "opposite": {
+    "input": {
+     "Pedals": "Untimely_Braking",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "ok",
+     "Actuation": "Loss_Braking"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 1,
+     "CTRL": 1,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      3
+     ],
+     "CTRL": [
+      1
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      3
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss_Braking",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Untimely_Braking",
+    "new": 1,
+    "counter_count": 0,
+    "allowed": true,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Untimely_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 1,
+      "Wheels": 1,
+      "OUT": 1
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       4
+      ],
+      "Wheels": [
+       1
+      ],
+      "OUT": [
+       1
+      ]
+     }
+    },
+    "opposite": null
+   }
+  ]
+ },
+ {
+  "process": "T",
+  "term": "T1",
+  "axis": "Actuation",
+  "when": {
+   "Pedals": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ],
+   "CTRL": [
+    "ok"
+   ],
+   "Actuation": [
+    "ok"
+   ]
+  },
+  "test": "T",
+  "feasible": 1,
+  "drop_all": {
+   "counter_count": 2,
+   "opposite": {
+    "input": {
+     "Pedals": "Untimely_Braking",
+     "EPWR": "ok",
+     "HPS": "ok",
+     "CTRL": "ok",
+     "Actuation": "Loss_Braking"
+    },
+    "ports": {
+     "Pilot": 0,
+     "EPWR": 1,
+     "Pedals": 1,
+     "CTRL": 1,
+     "HPS": 1,
+     "Actuation": 0,
+     "Wheels": 0,
+     "OUT": 0
+    },
+    "active": {
+     "Pilot": [
+      0
+     ],
+     "EPWR": [
+      0
+     ],
+     "Pedals": [
+      3
+     ],
+     "CTRL": [
+      1
+     ],
+     "HPS": [
+      0
+     ],
+     "Actuation": [
+      3
+     ],
+     "Wheels": [
+      0
+     ],
+     "OUT": [
+      0
+     ]
+    }
+   }
+  },
+  "variants": [
+   {
+    "add": "Loss_Braking",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Loss_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 0,
+      "Wheels": 0,
+      "OUT": 0
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       3
+      ],
+      "Wheels": [
+       0
+      ],
+      "OUT": [
+       0
+      ]
+     }
+    }
+   },
+   {
+    "add": "Untimely_Braking",
+    "new": 1,
+    "counter_count": 1,
+    "allowed": false,
+    "added_witness": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Untimely_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 1,
+      "Wheels": 1,
+      "OUT": 1
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       4
+      ],
+      "Wheels": [
+       1
+      ],
+      "OUT": [
+       1
+      ]
+     }
+    },
+    "opposite": {
+     "input": {
+      "Pedals": "Untimely_Braking",
+      "EPWR": "ok",
+      "HPS": "ok",
+      "CTRL": "ok",
+      "Actuation": "Untimely_Braking"
+     },
+     "ports": {
+      "Pilot": 0,
+      "EPWR": 1,
+      "Pedals": 1,
+      "CTRL": 1,
+      "HPS": 1,
+      "Actuation": 1,
+      "Wheels": 1,
+      "OUT": 1
+     },
+     "active": {
+      "Pilot": [
+       0
+      ],
+      "EPWR": [
+       0
+      ],
+      "Pedals": [
+       3
+      ],
+      "CTRL": [
+       1
+      ],
+      "HPS": [
+       0
+      ],
+      "Actuation": [
+       4
+      ],
+      "Wheels": [
+       1
+      ],
+      "OUT": [
+       1
+      ]
+     }
+    }
+   }
+  ]
+ }
+]

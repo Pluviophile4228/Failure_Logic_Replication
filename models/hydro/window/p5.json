@@ -1,0 +1,89 @@
+{
+ "configuration": "S18/Q6-3/landing-manual/O",
+ "service": "apply_braking",
+ "subfunction": "supply_brake_pistons",
+ "bank_by_mode": {
+  "NORMAL": "primary",
+  "ALTERNATE": "secondary",
+  "EMERGENCY": "secondary"
+ },
+ "conditions": {
+  "landing_manual": [
+   "Assumed condition or contract",
+   "Commanded manual wheel braking on landing",
+   "Q384,Q398,Q402"
+  ],
+  "wet": [
+   "Assumed condition or contract",
+   "Wet runway",
+   "Q387;E128,E158"
+  ],
+  "same_reference": [
+   "Assumed condition or contract",
+   "Positive capacity baseline in the same conditions",
+   "Q385,Q387;record P5"
+  ],
+  "new_demand": [
+   "Assumed condition or contract",
+   "Provide effective braking during the demand",
+   "inputs/assumptions.json;record P5"
+  ],
+  "no_other_source": [
+   "Assumed condition or contract",
+   "No omitted active source",
+   "Q395,Q397,Q402;record G1"
+  ],
+  "no_bypass": [
+   "Assumed condition or contract",
+   "No unlisted bypass",
+   "Q397,Q402;record G1,G8"
+  ],
+  "wheel_contract": [
+   "Assumed condition or contract",
+   "No wheel action if both inlets dry and no residual pressure or retained clamping",
+   "Q395,Q401 Fig. Q.6-6,Q402;E131;record P5"
+  ],
+  "aggregate_contract": [
+   "Assumed condition or contract",
+   "No wheel action anywhere implies zero residual capability",
+   "Q384–385,Q395,Q401;E124,E131;record P5"
+  ],
+  "bindings_accepted": [
+   "Assumed condition or contract",
+   "The selected K1 and K2 applications have the declared blocking effect",
+   "inputs/knowledge.json, inputs/assumptions.json, record P1–P4"
+  ]
+ },
+ "admission": {
+  "target": "1.1.TL",
+  "quantity": "wheel_brake_capacity",
+  "boundary": "hydraulic_supply",
+  "directions": [
+   "supply_interrupts"
+  ]
+ },
+ "enabled": [
+  "landing_manual",
+  "wet",
+  "same_reference",
+  "new_demand",
+  "no_other_source",
+  "no_bypass",
+  "wheel_contract",
+  "aggregate_contract",
+  "bindings_accepted"
+ ],
+ "no_residual_pressure": true,
+ "no_retained_clamp": true,
+ "relation": "P5-O/1",
+ "rules": {
+  "window": "start<end;on<off;effective=occurs and on<=start and off>=end",
+  "modes": "at most one; NORMAL -> !lost; ALTERNATE -> (lost or manual) and !low; EMERGENCY -> lost and low",
+  "storage": "prior and retained -> full; full and healthy and in_rating -> outlet; effective storage event -> !outlet",
+  "cut": "accepted binding -> (path blocked iff any effective blocker)",
+  "bank": "G and nonempty candidate bank and all cut -> dry",
+  "wheel": "all banks dry and no residual and no clamp -> !force; residual or clamp -> force",
+  "capacity": "ref>0;res>=0;no force -> res=0;any force -> res>0",
+  "target": "landing_manual and wet and same_reference -> (target iff res/ref <= 1-loss/100)"
+ }
+}

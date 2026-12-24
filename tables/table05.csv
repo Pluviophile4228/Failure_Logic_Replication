@@ -1,0 +1,5 @@
+case,normal,alternate,emergency,unique_inlets,scope,combinations,explanation
+A,8,8,8,16,COMPLETE_WITHIN_SCOPE,GENERATED,
+B,8,0,8,16,INCOMPLETE,NOT_GENERATED,Missing provider allocation or operating interface binding | Required mode has no functional implementation | Reachable source has no admitted mode-to-bank assignment
+C,8,8,0,16,INCOMPLETE,NOT_GENERATED,No directed connection to required receiver | Wheel interface coverage
+without_scope_records,8,8,8,16,UNVERIFIED,NOT_GENERATED,Independent design mode inventory | Independent inventory of required receiving interfaces | Mode absent from independent scope evidence

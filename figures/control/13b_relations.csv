@@ -1,0 +1,5 @@
+parent,gate,child,workbook,use
+FC2,AND,V.Out == data_ko,N-21 p306,"post hoc, original alias"
+FC2,AND,S.In2 == data_ko,N-21 p306,"post hoc, original alias"
+S.In2 == data_ko,OR,P4.Out == 0,N-22 p306,"post hoc, original alias"
+S.In2 == data_ko,OR,F4,N-22 p306,"post hoc, original alias"

@@ -1,0 +1,90 @@
+{
+ "table.Pedals|ok|0": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Nominal 0"
+ },
+ "table.Pedals|ok|1": {
+  "value": 1,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Nominal 1"
+ },
+ "table.Pedals|Loss_Braking|*": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Loss *"
+ },
+ "table.Pedals|Untimely_Braking|*": {
+  "value": 1,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Untimely *"
+ },
+ "table.EPWR|ok|": {
+  "value": 1,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Nominal "
+ },
+ "table.EPWR|Loss|": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Loss "
+ },
+ "table.HPS|ok|": {
+  "value": 1,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Nominal "
+ },
+ "table.HPS|Loss|": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Loss "
+ },
+ "table.CTRL|ok|01": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2; p479-480 Fig Q.9-3 ST_Nominal 01"
+ },
+ "table.CTRL|ok|11": {
+  "value": 1,
+  "basis": "ARP4761A p478 Fig Q.9-2; p479-480 Fig Q.9-3 ST_Nominal 11"
+ },
+ "table.CTRL|ok|*0": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2; p479-480 Fig Q.9-3 ST_Nominal *0"
+ },
+ "table.CTRL|Loss_Braking|**": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2; p479-480 Fig Q.9-3 ST_Loss **"
+ },
+ "table.CTRL|Untimely_Braking|*1": {
+  "value": 1,
+  "basis": "ARP4761A p478 Fig Q.9-2; p479-480 Fig Q.9-3 ST_Untimely *1"
+ },
+ "table.CTRL|Untimely_Braking|*0": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2; p479-480 Fig Q.9-3 ST_Untimely *0"
+ },
+ "table.Actuation|ok|01": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Nominal 01"
+ },
+ "table.Actuation|ok|11": {
+  "value": 1,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Nominal 11"
+ },
+ "table.Actuation|ok|*0": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Nominal *0"
+ },
+ "table.Actuation|Loss_Braking|**": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Loss **"
+ },
+ "table.Actuation|Untimely_Braking|*1": {
+  "value": 1,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Untimely *1"
+ },
+ "table.Actuation|Untimely_Braking|*0": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Untimely *0"
+ },
+ "table.Wheels|*|0": {
+  "value": 0,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Nominal 0"
+ },
+ "table.Wheels|*|1": {
+  "value": 1,
+  "basis": "ARP4761A p478 Fig Q.9-2 ST_Nominal 1"
+ }
+}

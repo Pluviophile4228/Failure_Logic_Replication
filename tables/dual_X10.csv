@@ -1,0 +1,5 @@
+trial,design,permissions,state,first_inputs,chosen,rejected_monitor,rejected_alternate,C1,C2,command_available,loss_of_command,coverage
+bcdfc79e05,0,"{""U1"":0,""U2"":0}","{""C1"":""ok"",""C2"":""loss"",""S1"":""loss"",""S2"":""ok""}",01,"[""monitor""]",[],"[""permission""]",0,0,0,YES,"[""q4""]"
+aa5ece2c3d,1,"{""U1"":0,""U2"":1}","{""C1"":""ok"",""C2"":""loss"",""S1"":""loss"",""S2"":""ok""}",01,"[""monitor""]",[],"[""permission""]",0,0,0,YES,"[""q3""]"
+21fa719d97,2,"{""U1"":1,""U2"":0}","{""C1"":""ok"",""C2"":""loss"",""S1"":""loss"",""S2"":""ok""}",01,"[""alternate""]","[""permission""]",[],1,0,1,NO,[]
+10523aa575,3,"{""U1"":1,""U2"":1}","{""C1"":""ok"",""C2"":""loss"",""S1"":""loss"",""S2"":""ok""}",01,"[""alternate""]","[""permission""]",[],1,0,1,NO,[]

@@ -1,0 +1,19 @@
+bits,events,counter_mode_I,counter_route_I,residual_ratio_I,emergency_auto_D,emergency_manual_D
+1000101,h1.NO_SUPPLY|amv_L.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R021,3/5,no release_permission,no release_permission
+1000011,h1.NO_SUPPLY|amv_R.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+1100101,h1.NO_SUPPLY|h2.NO_SUPPLY|amv_L.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R021,3/5,no release_permission,no release_permission
+1100011,h1.NO_SUPPLY|h2.NO_SUPPLY|amv_R.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+1100001,h1.NO_SUPPLY|h2.NO_SUPPLY|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+1101101,h1.NO_SUPPLY|h2.NO_SUPPLY|sov.NO_FLOW|amv_L.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R021,3/5,no release_permission,no release_permission
+1101011,h1.NO_SUPPLY|h2.NO_SUPPLY|sov.NO_FLOW|amv_R.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+1101001,h1.NO_SUPPLY|h2.NO_SUPPLY|sov.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+1000001,h1.NO_SUPPLY|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+1001101,h1.NO_SUPPLY|sov.NO_FLOW|amv_L.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R021,3/5,no release_permission,no release_permission
+1001011,h1.NO_SUPPLY|sov.NO_FLOW|amv_R.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+1001001,h1.NO_SUPPLY|sov.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+0101101,h2.NO_SUPPLY|sov.NO_FLOW|amv_L.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R021,3/5,no release_permission,no release_permission
+0101011,h2.NO_SUPPLY|sov.NO_FLOW|amv_R.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+0101001,h2.NO_SUPPLY|sov.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+0001101,sov.NO_FLOW|amv_L.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R021,3/5,no release_permission,no release_permission
+0001011,sov.NO_FLOW|amv_R.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission
+0001001,sov.NO_FLOW|selector.STUCK_NORMAL,EMERGENCY,R017,3/5,no release_permission,no release_permission

@@ -1,0 +1,50 @@
+{
+ "EV|ok|00": {
+  "value": 0,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ },
+ "EV|ok|01": {
+  "value": 0,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ },
+ "EV|ok|10": {
+  "value": 1,
+  "basis": "试验假设"
+ },
+ "EV|ok|11": {
+  "value": 1,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ },
+ "EV|zero|00": {
+  "value": 0,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ },
+ "EV|zero|01": {
+  "value": 0,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ },
+ "EV|zero|10": {
+  "value": 0,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ },
+ "EV|zero|11": {
+  "value": 0,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ },
+ "EV|through|00": {
+  "value": 0,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ },
+ "EV|through|01": {
+  "value": 0,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ },
+ "EV|through|10": {
+  "value": 1,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ },
+ "EV|through|11": {
+  "value": 1,
+  "basis": "Fig.9 §3.2 及两种持久态稳态解释"
+ }
+}

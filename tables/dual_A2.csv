@@ -1,0 +1,5 @@
+trial,design,permissions,number,cutsets,removed_vs_monitor
+bcdfc79e05,0,"{""U1"":0,""U2"":0}",4,"[""C1.loss+C2.loss"",""C1.loss+S2.loss"",""C2.loss+S1.loss"",""S1.loss+S2.loss""]",[]
+aa5ece2c3d,1,"{""U1"":0,""U2"":1}",3,"[""C1.loss+C2.loss"",""C2.loss+S1.loss"",""S1.loss+S2.loss""]","[""C1.loss+S2.loss""]"
+21fa719d97,2,"{""U1"":1,""U2"":0}",3,"[""C1.loss+C2.loss"",""C1.loss+S2.loss"",""S1.loss+S2.loss""]","[""C2.loss+S1.loss""]"
+10523aa575,3,"{""U1"":1,""U2"":1}",2,"[""C1.loss+C2.loss"",""S1.loss+S2.loss""]","[""C1.loss+S2.loss"",""C2.loss+S1.loss""]"

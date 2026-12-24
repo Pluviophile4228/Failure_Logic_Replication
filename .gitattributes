@@ -1,0 +1,3 @@
+# Preserve the release bytes on Windows and other platforms.
+* -text
+*.gz binary

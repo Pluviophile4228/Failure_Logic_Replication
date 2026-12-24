@@ -1,0 +1,5 @@
+branch,condition,A,C,T,support
+q1,"{""Actuation"":[""Untimely_Braking""],""HPS"":[""ok""]}",18,0,0,18
+q2,"{""Actuation"":[""ok"",""Untimely_Braking""],""CTRL"":[""Untimely_Braking""],""EPWR"":[""ok""],""HPS"":[""ok""]}",3,3,0,6
+q3,"{""Actuation"":[""ok"",""Untimely_Braking""],""CTRL"":[""ok"",""Untimely_Braking""],""EPWR"":[""ok""],""HPS"":[""ok""],""Pedals"":[""Untimely_Braking""]}",2,1,1,4
+union,union,18,3,1,22

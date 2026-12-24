@@ -1,0 +1,1 @@
+{"seed":716,"axes":{"C1":"u0","S1":"u1","C2":"u2","S2":"u3"},"ports":{"S2.out":"v0","Obs.loss":"v1","Deliver.out":"v2","C2.out":"v3","S1.out":"v4","C1.out":"v5"},"checks":96,"first":[],"different":0,"terms":4}

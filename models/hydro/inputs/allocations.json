@@ -1,0 +1,191 @@
+{
+ "functions": {
+  "1.1": {
+   "delivery": "apply_braking",
+   "basis": [
+    "Q384",
+    "Q395",
+    "Q402"
+   ]
+  },
+  "1.2": {
+   "delivery": "command_auto",
+   "basis": [
+    "Q384",
+    "E129"
+   ]
+  }
+ },
+ "deliveries": [
+  {
+   "service": "apply_braking",
+   "subfunction": "supply_brake_pistons",
+   "system": "wheel_braking",
+   "receiver_role": "wheel_brake",
+   "medium": "pressure",
+   "basis": [
+    "Q395",
+    "Q402"
+   ]
+  },
+  {
+   "service": "command_auto",
+   "subfunction": "issue_clamp_command",
+   "system": "autobrake",
+   "receiver_role": "brake_actuator",
+   "medium": "command",
+   "basis": [
+    "E129",
+    "E141"
+   ]
+  }
+ ],
+ "availability": [
+  {
+   "system": "wheel_braking",
+   "mode": "NORMAL",
+   "demand": [
+    "manual",
+    "automatic"
+   ],
+   "trigger": "Initial normal supply",
+   "basis": [
+    "Q396",
+    "Q398"
+   ]
+  },
+  {
+   "system": "wheel_braking",
+   "mode": "ALTERNATE",
+   "demand": [
+    "manual"
+   ],
+   "trigger": "Normal unavailable or manual selection. Low normal-side pressure initiates changeover.",
+   "basis": [
+    "Q396",
+    "Q398"
+   ]
+  },
+  {
+   "system": "wheel_braking",
+   "mode": "EMERGENCY",
+   "demand": [
+    "manual"
+   ],
+   "trigger": "Normal and second supply unavailable. Usable stored energy required.",
+   "basis": [
+    "Q396",
+    "Q398"
+   ]
+  },
+  {
+   "system": "autobrake",
+   "mode": "NORMAL",
+   "demand": [
+    "automatic"
+   ],
+   "trigger": "Autobrake armed and landing criteria satisfied. Timing unresolved.",
+   "basis": [
+    "Q396",
+    "Q398"
+   ]
+  }
+ ],
+ "providers": [
+  {
+   "mode": "NORMAL",
+   "subfunction": "supply_brake_pistons",
+   "resource": "h1",
+   "basis": [
+    "Q398"
+   ]
+  },
+  {
+   "mode": "ALTERNATE",
+   "subfunction": "supply_brake_pistons",
+   "resource": "h2",
+   "basis": [
+    "Q398"
+   ]
+  },
+  {
+   "mode": "EMERGENCY",
+   "subfunction": "supply_brake_pistons",
+   "resource": "acc",
+   "basis": [
+    "Q398"
+   ]
+  },
+  {
+   "mode": "NORMAL",
+   "subfunction": "issue_clamp_command",
+   "resource": "bscu",
+   "basis": [
+    "E129",
+    "E141"
+   ]
+  }
+ ],
+ "operating_equipment": [
+  {
+   "mode": "NORMAL",
+   "station": "normal_brake",
+   "basis": [
+    "Q398",
+    "Q402"
+   ]
+  },
+  {
+   "mode": "ALTERNATE",
+   "station": "reserve_brake",
+   "basis": [
+    "Q398",
+    "Q402"
+   ]
+  },
+  {
+   "mode": "EMERGENCY",
+   "station": "reserve_brake",
+   "basis": [
+    "Q398",
+    "Q402"
+   ]
+  },
+  {
+   "mode": "NORMAL",
+   "station": "command_receiver",
+   "basis": [
+    "E141",
+    "Q396"
+   ]
+  }
+ ],
+ "station_interfaces": [
+  {
+   "station": "normal_brake",
+   "medium": "pressure",
+   "bank": "primary",
+   "basis": [
+    "Q395",
+    "Q402"
+   ]
+  },
+  {
+   "station": "reserve_brake",
+   "medium": "pressure",
+   "bank": "secondary",
+   "basis": [
+    "Q395",
+    "Q402"
+   ]
+  },
+  {
+   "station": "command_receiver",
+   "medium": "command",
+   "bank": "force",
+   "basis": [
+    "E141"
+   ]
+  }
+ ]
+}

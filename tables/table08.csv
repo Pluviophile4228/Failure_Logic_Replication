@@ -1,0 +1,3 @@
+model,records,target,relations,feasible,sufficient,insufficient,unresolved,infeasible
+q9_full_TL,108,85,5,108,72,36,0,148
+q9_full_MF1,108,22,3,108,0,108,0,148

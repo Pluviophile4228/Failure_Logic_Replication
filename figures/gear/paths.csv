@@ -1,0 +1,9 @@
+trial,states,x_id,design,facts,x,pressure,general_drive,general_output,extend_drive,extend_output,front,left,right,phi,chi
+31257e5f22,32,18,0,"{""EV|ok|10"":0}","{""extend"":""zero"",""extendDrive"":""0"",""general"":""ok"",""generalDrive"":""0"",""hyd"":""1""}",1,0,0,0,0,0,0,0,1,0
+31257e5f22,32,18,1,"{""EV|ok|10"":1}","{""extend"":""zero"",""extendDrive"":""0"",""general"":""ok"",""generalDrive"":""0"",""hyd"":""1""}",1,0,1,0,0,0,0,0,1,1
+31257e5f22,32,22,0,"{""EV|ok|10"":0}","{""extend"":""zero"",""extendDrive"":""1"",""general"":""ok"",""generalDrive"":""0"",""hyd"":""1""}",1,0,0,1,0,0,0,0,1,0
+31257e5f22,32,22,1,"{""EV|ok|10"":1}","{""extend"":""zero"",""extendDrive"":""1"",""general"":""ok"",""generalDrive"":""0"",""hyd"":""1""}",1,0,1,1,0,0,0,0,1,1
+e8499e8a8e,72,39,0,"{""EV|ok|10"":0}","{""extend"":""zero"",""extendDrive"":""0"",""general"":""ok"",""generalDrive"":""0"",""hyd"":""1""}",1,0,0,0,0,0,0,0,1,0
+e8499e8a8e,72,39,1,"{""EV|ok|10"":1}","{""extend"":""zero"",""extendDrive"":""0"",""general"":""ok"",""generalDrive"":""0"",""hyd"":""1""}",1,0,1,0,0,0,0,0,1,1
+e8499e8a8e,72,48,0,"{""EV|ok|10"":0}","{""extend"":""zero"",""extendDrive"":""1"",""general"":""ok"",""generalDrive"":""0"",""hyd"":""1""}",1,0,0,1,0,0,0,0,1,0
+e8499e8a8e,72,48,1,"{""EV|ok|10"":1}","{""extend"":""zero"",""extendDrive"":""1"",""general"":""ok"",""generalDrive"":""0"",""hyd"":""1""}",1,0,1,1,0,0,0,0,1,1

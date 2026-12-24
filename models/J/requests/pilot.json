@@ -1,0 +1,51 @@
+{
+ "criterion": "assigned",
+ "readout": {
+  "p": [
+   "input",
+   "Actuation",
+   "CMD_Input",
+   1
+  ]
+ },
+ "process": {
+  "chi": [
+   [
+    "state",
+    "Actuation",
+    "Untimely_Braking"
+   ],
+   [
+    "input",
+    "Actuation",
+    "Hydraulic_Input",
+    1
+   ],
+   [
+    "signal",
+    "Actuation",
+    1
+   ],
+   [
+    "input",
+    "Actuation",
+    "CMD_Input",
+    0
+   ]
+  ]
+ },
+ "views": [
+  [
+   "phi"
+  ],
+  [
+   "phi",
+   "chi"
+  ],
+  [
+   "phi",
+   "p"
+  ]
+ ],
+ "basis": "task §5/6.1"
+}

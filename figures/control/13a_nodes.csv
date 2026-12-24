@@ -1,0 +1,14 @@
+id,type,event_map,operating_rule,source_pages
+E1,Engine,"{""Failure"": ""E1""}",N-16,300-302
+E2,Engine,"{""Failure"": ""E2""}",N-16,300-302
+E3,Engine,"{""Failure"": ""E3""}",N-16,300-302
+P1,PowerSupply,"{""Failure"": ""P1""}",N-17,300-302
+P2,PowerSupply,"{""Failure"": ""P2""}",N-17,300-302
+P3,PowerSupply,"{""Failure"": ""P3""}",N-17,300-302
+P4,PowerSupply,"{""Failure"": ""P4""}",N-17,300-302
+C1,Computer,"{""Erroneous"": ""W1"", ""Failure"": ""F1""}",N-18,300-302
+C2,Computer,"{""Erroneous"": ""W2"", ""Failure"": ""F2""}",N-18,300-302
+C3,Computer,"{""Erroneous"": ""W3"", ""Failure"": ""F3""}",N-18,300-302
+C4,Computer,"{""Erroneous"": ""W4"", ""Failure"": ""F4""}",N-18,300-302
+V,Voter,{},N-19,300-302
+S,Switching,{},N-20,300-302

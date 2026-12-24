@@ -1,0 +1,107 @@
+{
+ "old_projection": [
+  {
+   "actual": [
+    1,
+    1
+   ],
+   "mutant": [
+    1
+   ],
+   "original": [
+    "YES",
+    [
+     "table.CTRL|ok|*0"
+    ]
+   ],
+   "reply": 0,
+   "x": {
+    "Actuation": "Untimely_Braking",
+    "CTRL": "ok",
+    "EPWR": "Loss",
+    "HPS": "ok",
+    "Pedals": "ok"
+   }
+  },
+  {
+   "actual": [
+    1,
+    0
+   ],
+   "mutant": [
+    1
+   ],
+   "original": [
+    "YES",
+    [
+     "table.CTRL|ok|*0"
+    ]
+   ],
+   "reply": 1,
+   "x": {
+    "Actuation": "Untimely_Braking",
+    "CTRL": "ok",
+    "EPWR": "Loss",
+    "HPS": "ok",
+    "Pedals": "ok"
+   }
+  }
+ ],
+ "remove_normal": {
+  "mutated": {
+   "CTRL": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ]
+  },
+  "original": {
+   "Actuation": [
+    "ok"
+   ],
+   "CTRL": [
+    "Untimely_Braking"
+   ],
+   "EPWR": [
+    "ok"
+   ],
+   "HPS": [
+    "ok"
+   ]
+  },
+  "same_system": 3,
+  "total": 6,
+  "witness": {
+   "d": {},
+   "obs": {
+    "A": 1,
+    "C": 0,
+    "T": 0,
+    "chi": 0,
+    "p": 1,
+    "phi": 1
+   },
+   "ports": {
+    "Actuation": 1,
+    "CTRL": 1,
+    "EPWR": 1,
+    "HPS": 1,
+    "OUT": 1,
+    "Pedals": 0,
+    "Pilot": 0,
+    "Wheels": 1
+   },
+   "x": {
+    "Actuation": "Untimely_Braking",
+    "CTRL": "Untimely_Braking",
+    "EPWR": "ok",
+    "HPS": "ok",
+    "Pedals": "ok"
+   }
+  }
+ }
+}

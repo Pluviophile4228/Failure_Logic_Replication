@@ -1,0 +1,808 @@
+{
+  "goal": "1.1.TL pressure prerequisite",
+  "context": "Q.6-3 O 着陆人工新需求 W 内故障持续；K1/K2 适用按历史假设。1 为所有相关供压通路受阻，0 只表示尚未排除。无额外供方或旁路。",
+  "source": "S18 target inputs. Q395/Q397/Q398/Q402. 轮位仅作分析代号",
+  "target": [
+    "pair7.blocked",
+    "1"
+  ],
+  "allocation": "{\"key\": \"1.1.TL\", \"delivery\": \"apply_braking\", \"providers\": [\"h1\", \"h2\", \"acc\"], \"receivers\": {\"brakeN\": \"primary\", \"brakeA\": \"secondary\"}, \"medium\": \"pressure\", \"coverage\": {\"modes\": [\"NORMAL\", \"ALTERNATE\", \"EMERGENCY\"], \"mode_basis\": \"Q398\", \"terminal_banks\": [\"primary\", \"secondary\"], \"bank_basis\": \"Q395\", \"braked_wheels\": 8, \"population_basis\": \"Q393\", \"scope\": \"着陆人工制动；主轮两套活塞的液压供给；隔离阀下游至轮刹。\", \"basis\": [\"Q393\", \"Q395\", \"Q398\", \"Q402\"], \"inventory_explanation\": \"第398页为模式名单；第402页另以构型描述交叉支持两套活塞、正常源、备用源及应急储能。第395页图例独立于逐条接线。各资料出自同一工作本。\"}, \"modes\": [\"ALTERNATE\", \"EMERGENCY\", \"NORMAL\"], \"banks\": [\"primary\", \"secondary\"], \"goal\": {\"function\": \"1.1\", \"description\": \"按指令使机轮减速的能力损失至少80%\", \"quantity\": \"wheel_brake_capacity\", \"threshold\": 80, \"unit\": \"percent_loss\", \"phase\": \"landing\", \"deadline_ms\": null, \"basis\": [\"Q384\", \"Q385\", \"Q402\"]}}",
+  "axes": {
+    "h1": {
+      "values": [
+        "ok",
+        "NO_SUPPLY"
+      ],
+      "kind": "fault",
+      "source": "K1 必要输入规则；工作本第398、402页。蓄压器已有的储压作为独立来源。 Q397"
+    },
+    "sov": {
+      "values": [
+        "ok",
+        "NO_FLOW"
+      ],
+      "kind": "fault",
+      "source": "K2 阶段二规则一；NSWC机械可靠性手册表6-3提供候选模式。绑定到S18具体阀口是分析假设。 Q397"
+    },
+    "acc": {
+      "values": [
+        "ok",
+        "NO_SUPPLY"
+      ],
+      "kind": "fault",
+      "source": "K1 必要输入规则；工作本第398、402页。蓄压器已有的储压作为独立来源。 Q397"
+    },
+    "h2": {
+      "values": [
+        "ok",
+        "NO_SUPPLY"
+      ],
+      "kind": "fault",
+      "source": "K1 必要输入规则；工作本第398、402页。蓄压器已有的储压作为独立来源。 Q397"
+    },
+    "amv_L": {
+      "values": [
+        "ok",
+        "NO_FLOW"
+      ],
+      "kind": "fault",
+      "source": "K2 阶段二规则一；NSWC机械可靠性手册表6-3提供候选模式。绑定到S18具体阀口是分析假设。 Q397"
+    },
+    "amv_R": {
+      "values": [
+        "ok",
+        "NO_FLOW"
+      ],
+      "kind": "fault",
+      "source": "K2 阶段二规则一；NSWC机械可靠性手册表6-3提供候选模式。绑定到S18具体阀口是分析假设。 Q397"
+    }
+  },
+  "types": {
+    "K1_0": {
+      "inputs": [],
+      "rows": [
+        [
+          "NO_SUPPLY",
+          [],
+          "1"
+        ],
+        [
+          "ok",
+          [],
+          "0"
+        ]
+      ],
+      "source": "K1 必要输入规则；工作本第398、402页。蓄压器已有的储压作为独立来源。 Q397 K3 并联输入按未排除取并"
+    },
+    "K2_1": {
+      "inputs": [
+        "in0"
+      ],
+      "rows": [
+        [
+          "NO_FLOW",
+          [
+            "*"
+          ],
+          "1"
+        ],
+        [
+          "ok",
+          [
+            "1"
+          ],
+          "1"
+        ],
+        [
+          "ok",
+          [
+            "0"
+          ],
+          "0"
+        ]
+      ],
+      "source": "K2 阶段二规则一；NSWC机械可靠性手册表6-3提供候选模式。绑定到S18具体阀口是分析假设。 Q397 K3 并联输入按未排除取并"
+    },
+    "pass": {
+      "inputs": [
+        "in0"
+      ],
+      "rows": [
+        [
+          "*",
+          [
+            "0"
+          ],
+          "0"
+        ],
+        [
+          "*",
+          [
+            "1"
+          ],
+          "1"
+        ]
+      ],
+      "source": "K3 Q397 仅传递通路阻断标志"
+    },
+    "K2_2": {
+      "inputs": [
+        "in0",
+        "in1"
+      ],
+      "rows": [
+        [
+          "NO_FLOW",
+          [
+            "*",
+            "*"
+          ],
+          "1"
+        ],
+        [
+          "ok",
+          [
+            "1",
+            "1"
+          ],
+          "1"
+        ],
+        [
+          "ok",
+          [
+            "0",
+            "*"
+          ],
+          "0"
+        ],
+        [
+          "ok",
+          [
+            "1",
+            "0"
+          ],
+          "0"
+        ]
+      ],
+      "source": "K2 阶段二规则一；NSWC机械可靠性手册表6-3提供候选模式。绑定到S18具体阀口是分析假设。 Q397 K3 并联输入按未排除取并"
+    },
+    "allBlocked": {
+      "inputs": [
+        "left",
+        "right"
+      ],
+      "rows": [
+        [
+          "*",
+          [
+            "0",
+            "*"
+          ],
+          "0"
+        ],
+        [
+          "*",
+          [
+            "1",
+            "0"
+          ],
+          "0"
+        ],
+        [
+          "*",
+          [
+            "1",
+            "1"
+          ],
+          "1"
+        ]
+      ],
+      "source": "K3 Q395 Q398 Q402 覆盖域内两输入均阻断"
+    }
+  },
+  "nodes": {
+    "h1.blocked": {
+      "type": "K1_0",
+      "axis": "h1",
+      "in": {}
+    },
+    "sov.blocked": {
+      "type": "K2_1",
+      "axis": "sov",
+      "in": {
+        "in0": [
+          "h1.out>sov.in",
+          "h1.blocked"
+        ]
+      }
+    },
+    "selN.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "sov.out>selN.in",
+          "sov.blocked"
+        ]
+      }
+    },
+    "nmv_L1.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "selN.out>nmv.in_L1",
+          "selN.blocked"
+        ]
+      }
+    },
+    "brakeN_L1.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "nmv.out>brakeN.in_L1",
+          "nmv_L1.blocked"
+        ]
+      }
+    },
+    "acc.blocked": {
+      "type": "K1_0",
+      "axis": "acc",
+      "in": {}
+    },
+    "h2.blocked": {
+      "type": "K1_0",
+      "axis": "h2",
+      "in": {}
+    },
+    "selA.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "h2.out>selA.in",
+          "h2.blocked"
+        ]
+      }
+    },
+    "amv_L.blocked": {
+      "type": "K2_2",
+      "axis": "amv_L",
+      "in": {
+        "in0": [
+          "acc.out>amv.in_L",
+          "acc.blocked"
+        ],
+        "in1": [
+          "selA.out>amv.in_L",
+          "selA.blocked"
+        ]
+      }
+    },
+    "asv_L1.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "amv.out>asv.in_L1",
+          "amv_L.blocked"
+        ]
+      }
+    },
+    "brakeA_L1.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "asv.out>brakeA.in_L1",
+          "asv_L1.blocked"
+        ]
+      }
+    },
+    "L1.both": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_L1.both",
+          "brakeN_L1.blocked"
+        ],
+        "right": [
+          "obsR_L1.both",
+          "brakeA_L1.blocked"
+        ]
+      }
+    },
+    "nmv_L2.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "selN.out>nmv.in_L2",
+          "selN.blocked"
+        ]
+      }
+    },
+    "brakeN_L2.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "nmv.out>brakeN.in_L2",
+          "nmv_L2.blocked"
+        ]
+      }
+    },
+    "asv_L2.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "amv.out>asv.in_L2",
+          "amv_L.blocked"
+        ]
+      }
+    },
+    "brakeA_L2.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "asv.out>brakeA.in_L2",
+          "asv_L2.blocked"
+        ]
+      }
+    },
+    "L2.both": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_L2.both",
+          "brakeN_L2.blocked"
+        ],
+        "right": [
+          "obsR_L2.both",
+          "brakeA_L2.blocked"
+        ]
+      }
+    },
+    "nmv_L3.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "selN.out>nmv.in_L3",
+          "selN.blocked"
+        ]
+      }
+    },
+    "brakeN_L3.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "nmv.out>brakeN.in_L3",
+          "nmv_L3.blocked"
+        ]
+      }
+    },
+    "asv_L3.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "amv.out>asv.in_L3",
+          "amv_L.blocked"
+        ]
+      }
+    },
+    "brakeA_L3.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "asv.out>brakeA.in_L3",
+          "asv_L3.blocked"
+        ]
+      }
+    },
+    "L3.both": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_L3.both",
+          "brakeN_L3.blocked"
+        ],
+        "right": [
+          "obsR_L3.both",
+          "brakeA_L3.blocked"
+        ]
+      }
+    },
+    "nmv_L4.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "selN.out>nmv.in_L4",
+          "selN.blocked"
+        ]
+      }
+    },
+    "brakeN_L4.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "nmv.out>brakeN.in_L4",
+          "nmv_L4.blocked"
+        ]
+      }
+    },
+    "asv_L4.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "amv.out>asv.in_L4",
+          "amv_L.blocked"
+        ]
+      }
+    },
+    "brakeA_L4.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "asv.out>brakeA.in_L4",
+          "asv_L4.blocked"
+        ]
+      }
+    },
+    "L4.both": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_L4.both",
+          "brakeN_L4.blocked"
+        ],
+        "right": [
+          "obsR_L4.both",
+          "brakeA_L4.blocked"
+        ]
+      }
+    },
+    "nmv_R1.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "selN.out>nmv.in_R1",
+          "selN.blocked"
+        ]
+      }
+    },
+    "brakeN_R1.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "nmv.out>brakeN.in_R1",
+          "nmv_R1.blocked"
+        ]
+      }
+    },
+    "amv_R.blocked": {
+      "type": "K2_2",
+      "axis": "amv_R",
+      "in": {
+        "in0": [
+          "acc.out>amv.in_R",
+          "acc.blocked"
+        ],
+        "in1": [
+          "selA.out>amv.in_R",
+          "selA.blocked"
+        ]
+      }
+    },
+    "asv_R1.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "amv.out>asv.in_R1",
+          "amv_R.blocked"
+        ]
+      }
+    },
+    "brakeA_R1.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "asv.out>brakeA.in_R1",
+          "asv_R1.blocked"
+        ]
+      }
+    },
+    "R1.both": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_R1.both",
+          "brakeN_R1.blocked"
+        ],
+        "right": [
+          "obsR_R1.both",
+          "brakeA_R1.blocked"
+        ]
+      }
+    },
+    "nmv_R2.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "selN.out>nmv.in_R2",
+          "selN.blocked"
+        ]
+      }
+    },
+    "brakeN_R2.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "nmv.out>brakeN.in_R2",
+          "nmv_R2.blocked"
+        ]
+      }
+    },
+    "asv_R2.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "amv.out>asv.in_R2",
+          "amv_R.blocked"
+        ]
+      }
+    },
+    "brakeA_R2.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "asv.out>brakeA.in_R2",
+          "asv_R2.blocked"
+        ]
+      }
+    },
+    "R2.both": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_R2.both",
+          "brakeN_R2.blocked"
+        ],
+        "right": [
+          "obsR_R2.both",
+          "brakeA_R2.blocked"
+        ]
+      }
+    },
+    "nmv_R3.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "selN.out>nmv.in_R3",
+          "selN.blocked"
+        ]
+      }
+    },
+    "brakeN_R3.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "nmv.out>brakeN.in_R3",
+          "nmv_R3.blocked"
+        ]
+      }
+    },
+    "asv_R3.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "amv.out>asv.in_R3",
+          "amv_R.blocked"
+        ]
+      }
+    },
+    "brakeA_R3.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "asv.out>brakeA.in_R3",
+          "asv_R3.blocked"
+        ]
+      }
+    },
+    "R3.both": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_R3.both",
+          "brakeN_R3.blocked"
+        ],
+        "right": [
+          "obsR_R3.both",
+          "brakeA_R3.blocked"
+        ]
+      }
+    },
+    "nmv_R4.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "selN.out>nmv.in_R4",
+          "selN.blocked"
+        ]
+      }
+    },
+    "brakeN_R4.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "nmv.out>brakeN.in_R4",
+          "nmv_R4.blocked"
+        ]
+      }
+    },
+    "asv_R4.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "amv.out>asv.in_R4",
+          "amv_R.blocked"
+        ]
+      }
+    },
+    "brakeA_R4.blocked": {
+      "type": "pass",
+      "axis": null,
+      "in": {
+        "in0": [
+          "asv.out>brakeA.in_R4",
+          "asv_R4.blocked"
+        ]
+      }
+    },
+    "R4.both": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_R4.both",
+          "brakeN_R4.blocked"
+        ],
+        "right": [
+          "obsR_R4.both",
+          "brakeA_R4.blocked"
+        ]
+      }
+    },
+    "pair1.blocked": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_pair1.blocked",
+          "L1.both"
+        ],
+        "right": [
+          "obsR_pair1.blocked",
+          "L2.both"
+        ]
+      }
+    },
+    "pair2.blocked": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_pair2.blocked",
+          "L3.both"
+        ],
+        "right": [
+          "obsR_pair2.blocked",
+          "L4.both"
+        ]
+      }
+    },
+    "pair3.blocked": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_pair3.blocked",
+          "R1.both"
+        ],
+        "right": [
+          "obsR_pair3.blocked",
+          "R2.both"
+        ]
+      }
+    },
+    "pair4.blocked": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_pair4.blocked",
+          "R3.both"
+        ],
+        "right": [
+          "obsR_pair4.blocked",
+          "R4.both"
+        ]
+      }
+    },
+    "pair5.blocked": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_pair5.blocked",
+          "pair1.blocked"
+        ],
+        "right": [
+          "obsR_pair5.blocked",
+          "pair2.blocked"
+        ]
+      }
+    },
+    "pair6.blocked": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_pair6.blocked",
+          "pair3.blocked"
+        ],
+        "right": [
+          "obsR_pair6.blocked",
+          "pair4.blocked"
+        ]
+      }
+    },
+    "pair7.blocked": {
+      "type": "allBlocked",
+      "axis": null,
+      "in": {
+        "left": [
+          "obsL_pair7.blocked",
+          "pair5.blocked"
+        ],
+        "right": [
+          "obsR_pair7.blocked",
+          "pair6.blocked"
+        ]
+      }
+    }
+  }
+}

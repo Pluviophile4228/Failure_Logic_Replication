@@ -1,0 +1,43 @@
+{
+ "boundary": "Source outlets plus common and per-side valves. Per-wheel devices and selector passages retained for routing.",
+ "rules": [
+  {
+   "id": "K1",
+   "types": [
+    "pressure-source"
+   ],
+   "scopes": [
+    "common"
+   ],
+   "event": "NO_SUPPLY",
+   "label": "No usable pressure supply",
+   "effect": "unavailable",
+   "source": "Outlet loss under demand. Q398 Q402. Stored charge is an independent possible supply."
+  },
+  {
+   "id": "K2",
+   "types": [
+    "shutoff-valve",
+    "metering-valve"
+   ],
+   "scopes": [
+    "common",
+    "per-side"
+   ],
+   "event": "NO_FLOW",
+   "label": "Sustained obstruction of required flow",
+   "effect": "unavailable",
+   "source": "Naval Surface Warfare Center mechanical reliability handbook, Table 6-3, motivates the mode. Binding is assumed."
+  },
+  {
+   "id": "K3",
+   "operator": "any-intact-supply-path",
+   "source": "Figures Q.6-2 and Q.6-3 with Q402. Surviving paths remain possible."
+  },
+  {
+   "id": "K4",
+   "operator": "all-braked-wheels-isolated",
+   "source": "Table Q.5-2 and Q385. Total isolation is a sufficient premise under the declared assumptions. Partial loss requires performance evidence."
+  }
+ ]
+}

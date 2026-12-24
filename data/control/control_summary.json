@@ -1,0 +1,287 @@
+{
+  "FC2_cutsets": {
+    "added": 21,
+    "common": 81,
+    "original": 102,
+    "removed": 21,
+    "rewired": 102
+  },
+  "N_reference": "archived keyed comparison",
+  "candidate_keys_checked": 393216,
+  "differences": 0,
+  "interfaces": [
+    "alias",
+    "open"
+  ],
+  "model_counts": [
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 0,
+      "goal": "FC1",
+      "hit": 842,
+      "id": "n_original_alias_FC1",
+      "infeasible": 22400,
+      "interface": "alias",
+      "minimal_sets": 0,
+      "miss": 9526,
+      "relations": 17,
+      "states": 10368,
+      "sufficient": 0,
+      "unresolved": 0
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 0,
+      "goal": "FC1",
+      "hit": 842,
+      "id": "n_rewired_alias_FC1",
+      "infeasible": 22400,
+      "interface": "alias",
+      "minimal_sets": 0,
+      "miss": 9526,
+      "relations": 17,
+      "states": 10368,
+      "sufficient": 0,
+      "unresolved": 0
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 0,
+      "goal": "FC1",
+      "hit": 842,
+      "id": "n_restored_alias_FC1",
+      "infeasible": 22400,
+      "interface": "alias",
+      "minimal_sets": 0,
+      "miss": 9526,
+      "relations": 17,
+      "states": 10368,
+      "sufficient": 0,
+      "unresolved": 0
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 0,
+      "goal": "FC2",
+      "hit": 8420,
+      "id": "n_original_alias_FC2",
+      "infeasible": 22400,
+      "interface": "alias",
+      "minimal_sets": 102,
+      "miss": 1948,
+      "relations": 51,
+      "states": 10368,
+      "sufficient": 8420,
+      "unresolved": 0
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 0,
+      "goal": "FC2",
+      "hit": 8420,
+      "id": "n_rewired_alias_FC2",
+      "infeasible": 22400,
+      "interface": "alias",
+      "minimal_sets": 102,
+      "miss": 1948,
+      "relations": 51,
+      "states": 10368,
+      "sufficient": 8420,
+      "unresolved": 0
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 0,
+      "goal": "FC2",
+      "hit": 8420,
+      "id": "n_restored_alias_FC2",
+      "infeasible": 22400,
+      "interface": "alias",
+      "minimal_sets": 102,
+      "miss": 1948,
+      "relations": 51,
+      "states": 10368,
+      "sufficient": 8420,
+      "unresolved": 0
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 9262,
+      "goal": "FC1",
+      "hit": 842,
+      "id": "n_original_open_FC1",
+      "infeasible": 22400,
+      "interface": "open",
+      "minimal_sets": 0,
+      "miss": 1106,
+      "relations": 17,
+      "states": 10368,
+      "sufficient": 0,
+      "unresolved": 8420
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 9262,
+      "goal": "FC1",
+      "hit": 842,
+      "id": "n_rewired_open_FC1",
+      "infeasible": 22400,
+      "interface": "open",
+      "minimal_sets": 0,
+      "miss": 1106,
+      "relations": 17,
+      "states": 10368,
+      "sufficient": 0,
+      "unresolved": 8420
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 9262,
+      "goal": "FC1",
+      "hit": 842,
+      "id": "n_restored_open_FC1",
+      "infeasible": 22400,
+      "interface": "open",
+      "minimal_sets": 0,
+      "miss": 1106,
+      "relations": 17,
+      "states": 10368,
+      "sufficient": 0,
+      "unresolved": 8420
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 8420,
+      "goal": "FC2",
+      "hit": 0,
+      "id": "n_original_open_FC2",
+      "infeasible": 22400,
+      "interface": "open",
+      "minimal_sets": 0,
+      "miss": 1948,
+      "relations": 0,
+      "states": 10368,
+      "sufficient": 0,
+      "unresolved": 8420
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 8420,
+      "goal": "FC2",
+      "hit": 0,
+      "id": "n_rewired_open_FC2",
+      "infeasible": 22400,
+      "interface": "open",
+      "minimal_sets": 0,
+      "miss": 1948,
+      "relations": 0,
+      "states": 10368,
+      "sufficient": 0,
+      "unresolved": 8420
+    },
+    {
+      "candidate_keys": 32768,
+      "candidate_unresolved": 8420,
+      "goal": "FC2",
+      "hit": 0,
+      "id": "n_restored_open_FC2",
+      "infeasible": 22400,
+      "interface": "open",
+      "minimal_sets": 0,
+      "miss": 1948,
+      "relations": 0,
+      "states": 10368,
+      "sufficient": 0,
+      "unresolved": 8420
+    }
+  ],
+  "open_FC1_add_P4": 842,
+  "original_alias": {
+    "FC1": {
+      "exact_orders": {
+        "2": 1,
+        "3": 33
+      },
+      "visible_members": 9
+    },
+    "FC2": {
+      "N21_N22_pairs": 10368,
+      "exact_orders": {
+        "2": 3,
+        "3": 99
+      },
+      "visible_members": 7
+    }
+  },
+  "restored": [
+    {
+      "candidates": 32768,
+      "cutsets": 0,
+      "goal": "FC1",
+      "mode": "alias",
+      "states": 10368
+    },
+    {
+      "candidates": 32768,
+      "cutsets": 102,
+      "goal": "FC2",
+      "mode": "alias",
+      "states": 10368
+    },
+    {
+      "candidates": 32768,
+      "cutsets": 0,
+      "goal": "FC1",
+      "mode": "open",
+      "states": 10368
+    },
+    {
+      "candidates": 32768,
+      "cutsets": 0,
+      "goal": "FC2",
+      "mode": "open",
+      "states": 10368
+    }
+  ],
+  "sample_check": {
+    "n_original_alias_FC1": {
+      "different": 11,
+      "same": 6
+    },
+    "n_original_alias_FC2": {
+      "different": 11,
+      "same": 6
+    },
+    "n_original_open_FC1": {
+      "different": 12,
+      "same": 4,
+      "unresolved": 2
+    },
+    "n_original_open_FC2": {
+      "different": 12,
+      "same": 4,
+      "unresolved": 2
+    }
+  },
+  "state_keys_checked": 124416,
+  "wiring_changes": {
+    "FC1": {
+      "joint": 72,
+      "outcome": 12,
+      "outcome_01": 6,
+      "outcome_10": 6,
+      "process_only": 60,
+      "process_only_01": 30,
+      "process_only_10": 30
+    },
+    "FC2": {
+      "joint": 720,
+      "outcome": 120,
+      "outcome_01": 60,
+      "outcome_10": 60,
+      "process_only": 600,
+      "process_only_01": 300,
+      "process_only_10": 300
+    }
+  }
+}

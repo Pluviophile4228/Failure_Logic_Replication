@@ -1,0 +1,7 @@
+goal,scope,downstream,both_unknown,either_one_known,both_known,fields
+TL,phi,18,6,3,0,"[""table.CTRL|Untimely_Braking|*0"",""table.CTRL|ok|*0""]"
+TL,phi+chi,36,12,6,0,"[""table.CTRL|Untimely_Braking|*0"",""table.CTRL|ok|*0""]"
+TL,phi+p,108,36,18,0,"[""table.CTRL|Untimely_Braking|*0"",""table.CTRL|ok|*0""]"
+MF1,phi,18,6,3,0,"[""table.CTRL|Untimely_Braking|*0"",""table.CTRL|ok|*0""]"
+MF1,phi+chi,36,12,6,0,"[""table.CTRL|Untimely_Braking|*0"",""table.CTRL|ok|*0""]"
+MF1,phi+p,108,36,18,0,"[""table.CTRL|Untimely_Braking|*0"",""table.CTRL|ok|*0""]"

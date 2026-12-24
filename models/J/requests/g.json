@@ -1,0 +1,38 @@
+{
+ "criterion": "assigned",
+ "readout": {
+  "p": [
+   "signal",
+   "general",
+   1
+  ]
+ },
+ "process": {
+  "chi": [
+   [
+    "signal",
+    "general",
+    1
+   ],
+   [
+    "state",
+    "extend",
+    "zero"
+   ]
+  ]
+ },
+ "views": [
+  [
+   "phi"
+  ],
+  [
+   "phi",
+   "chi"
+  ],
+  [
+   "phi",
+   "p"
+  ]
+ ],
+ "basis": "task §7"
+}

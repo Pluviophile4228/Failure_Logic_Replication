@@ -1,0 +1,6140 @@
+{
+ "A": {
+  "goal": "1.1.TL",
+  "function": "1.1",
+  "service": "apply_braking",
+  "coverage": "COMPLETE_WITHIN_SCOPE",
+  "paths": [
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L1",
+     "wheel_brake_L1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-1",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1"
+    ],
+    "side": "L",
+    "wheel": "L1"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L2",
+     "wheel_brake_L2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-2",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L2"
+    ],
+    "side": "L",
+    "wheel": "L2"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L3",
+     "wheel_brake_L3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-3",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L3"
+    ],
+    "side": "L",
+    "wheel": "L3"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L4",
+     "wheel_brake_L4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-4",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L4"
+    ],
+    "side": "L",
+    "wheel": "L4"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R1",
+     "wheel_brake_R1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-5",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R1"
+    ],
+    "side": "R",
+    "wheel": "R1"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R2",
+     "wheel_brake_R2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-6",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R2"
+    ],
+    "side": "R",
+    "wheel": "R2"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R3",
+     "wheel_brake_R3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-7",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R3"
+    ],
+    "side": "R",
+    "wheel": "R3"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R4",
+     "wheel_brake_R4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-8",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R4"
+    ],
+    "side": "R",
+    "wheel": "R4"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L1",
+     "wheel_brake_L1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-9",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1"
+    ],
+    "side": "L",
+    "wheel": "L1"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L2",
+     "wheel_brake_L2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-10",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L2"
+    ],
+    "side": "L",
+    "wheel": "L2"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L3",
+     "wheel_brake_L3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-11",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L3"
+    ],
+    "side": "L",
+    "wheel": "L3"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L4",
+     "wheel_brake_L4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-12",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L4"
+    ],
+    "side": "L",
+    "wheel": "L4"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R1",
+     "wheel_brake_R1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-13",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R1"
+    ],
+    "side": "R",
+    "wheel": "R1"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R2",
+     "wheel_brake_R2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-14",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R2"
+    ],
+    "side": "R",
+    "wheel": "R2"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R3",
+     "wheel_brake_R3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-15",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R3"
+    ],
+    "side": "R",
+    "wheel": "R3"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R4",
+     "wheel_brake_R4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-16",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R4"
+    ],
+    "side": "R",
+    "wheel": "R4"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L1",
+     "wheel_brake_L1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-17",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1"
+    ],
+    "side": "L",
+    "wheel": "L1"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L2",
+     "wheel_brake_L2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-18",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L2"
+    ],
+    "side": "L",
+    "wheel": "L2"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L3",
+     "wheel_brake_L3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-19",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L3"
+    ],
+    "side": "L",
+    "wheel": "L3"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L4",
+     "wheel_brake_L4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-20",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L4"
+    ],
+    "side": "L",
+    "wheel": "L4"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R1",
+     "wheel_brake_R1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-21",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R1"
+    ],
+    "side": "R",
+    "wheel": "R1"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R2",
+     "wheel_brake_R2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-22",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R2"
+    ],
+    "side": "R",
+    "wheel": "R2"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R3",
+     "wheel_brake_R3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-23",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R3"
+    ],
+    "side": "R",
+    "wheel": "R3"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R4",
+     "wheel_brake_R4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-24",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R4"
+    ],
+    "side": "R",
+    "wheel": "R4"
+   }
+  ],
+  "receivers": [
+   "brakeA",
+   "brakeN"
+  ],
+  "missing": [],
+  "unverified": [],
+  "coverage_checks": {
+   "allocated_modes": [
+    "ALTERNATE",
+    "EMERGENCY",
+    "NORMAL"
+   ],
+   "reachable_banks": [
+    "primary",
+    "secondary"
+   ],
+   "required_banks": [
+    "primary",
+    "secondary"
+   ],
+   "required_modes": [
+    "ALTERNATE",
+    "EMERGENCY",
+    "NORMAL"
+   ],
+   "wheel_projection": [
+    {
+     "basis": "Q393",
+     "expected": 8,
+     "mode": "NORMAL",
+     "represented": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ]
+    },
+    {
+     "basis": "Q393",
+     "expected": 8,
+     "mode": "ALTERNATE",
+     "represented": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ]
+    },
+    {
+     "basis": "Q393",
+     "expected": 8,
+     "mode": "EMERGENCY",
+     "represented": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ]
+    }
+   ]
+  },
+  "unresolved_candidates": [],
+  "shared_path_assets": {
+   "acc": [
+    "path-17",
+    "path-18",
+    "path-19",
+    "path-20",
+    "path-21",
+    "path-22",
+    "path-23",
+    "path-24"
+   ],
+   "amv_L": [
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12",
+    "path-17",
+    "path-18",
+    "path-19",
+    "path-20"
+   ],
+   "amv_R": [
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16",
+    "path-21",
+    "path-22",
+    "path-23",
+    "path-24"
+   ],
+   "asv_L1": [
+    "path-9",
+    "path-17"
+   ],
+   "asv_L2": [
+    "path-10",
+    "path-18"
+   ],
+   "asv_L3": [
+    "path-11",
+    "path-19"
+   ],
+   "asv_L4": [
+    "path-12",
+    "path-20"
+   ],
+   "asv_R1": [
+    "path-13",
+    "path-21"
+   ],
+   "asv_R2": [
+    "path-14",
+    "path-22"
+   ],
+   "asv_R3": [
+    "path-15",
+    "path-23"
+   ],
+   "asv_R4": [
+    "path-16",
+    "path-24"
+   ],
+   "h1": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8"
+   ],
+   "h2": [
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12",
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16"
+   ],
+   "selector": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8",
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12",
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16"
+   ],
+   "sov": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8"
+   ],
+   "wheel_brake_L1": [
+    "path-1",
+    "path-9",
+    "path-17"
+   ],
+   "wheel_brake_L2": [
+    "path-2",
+    "path-10",
+    "path-18"
+   ],
+   "wheel_brake_L3": [
+    "path-3",
+    "path-11",
+    "path-19"
+   ],
+   "wheel_brake_L4": [
+    "path-4",
+    "path-12",
+    "path-20"
+   ],
+   "wheel_brake_R1": [
+    "path-5",
+    "path-13",
+    "path-21"
+   ],
+   "wheel_brake_R2": [
+    "path-6",
+    "path-14",
+    "path-22"
+   ],
+   "wheel_brake_R3": [
+    "path-7",
+    "path-15",
+    "path-23"
+   ],
+   "wheel_brake_R4": [
+    "path-8",
+    "path-16",
+    "path-24"
+   ]
+  },
+  "event_bindings": {
+   "acc.NO_SUPPLY": {
+    "id": "acc.NO_SUPPLY",
+    "asset": "acc",
+    "rule": "K1"
+   },
+   "amv_L.NO_FLOW": {
+    "id": "amv_L.NO_FLOW",
+    "asset": "amv_L",
+    "rule": "K2"
+   },
+   "amv_R.NO_FLOW": {
+    "id": "amv_R.NO_FLOW",
+    "asset": "amv_R",
+    "rule": "K2"
+   },
+   "h1.NO_SUPPLY": {
+    "id": "h1.NO_SUPPLY",
+    "asset": "h1",
+    "rule": "K1"
+   },
+   "h2.NO_SUPPLY": {
+    "id": "h2.NO_SUPPLY",
+    "asset": "h2",
+    "rule": "K1"
+   },
+   "sov.NO_FLOW": {
+    "id": "sov.NO_FLOW",
+    "asset": "sov",
+    "rule": "K2"
+   }
+  },
+  "subsets": [
+   {
+    "faults": [],
+    "open": 24
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY"
+    ],
+    "open": 16
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW"
+    ],
+    "open": 16
+   },
+   {
+    "faults": [
+     "amv_R.NO_FLOW"
+    ],
+    "open": 16
+   },
+   {
+    "faults": [
+     "h1.NO_SUPPLY"
+    ],
+    "open": 16
+   },
+   {
+    "faults": [
+     "h2.NO_SUPPLY"
+    ],
+    "open": 16
+   },
+   {
+    "faults": [
+     "sov.NO_FLOW"
+    ],
+    "open": 16
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "open": 12
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "open": 12
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "h1.NO_SUPPLY"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "h2.NO_SUPPLY"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "h1.NO_SUPPLY"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "h2.NO_SUPPLY"
+    ],
+    "open": 12
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "sov.NO_FLOW"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "amv_R.NO_FLOW",
+     "h2.NO_SUPPLY"
+    ],
+    "open": 12
+   },
+   {
+    "faults": [
+     "amv_R.NO_FLOW",
+     "sov.NO_FLOW"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 16
+   },
+   {
+    "faults": [
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "h1.NO_SUPPLY"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "h2.NO_SUPPLY"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "sov.NO_FLOW"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW",
+     "h2.NO_SUPPLY"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW",
+     "sov.NO_FLOW"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h2.NO_SUPPLY"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "amv_R.NO_FLOW",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h2.NO_SUPPLY"
+    ],
+    "open": 8
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "open": 4
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   },
+   {
+    "faults": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW",
+     "amv_R.NO_FLOW",
+     "h1.NO_SUPPLY",
+     "h2.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "loss": 100,
+    "threshold": 80
+   }
+  ],
+  "minima": [
+   [
+    "acc.NO_SUPPLY",
+    "h1.NO_SUPPLY",
+    "h2.NO_SUPPLY"
+   ],
+   [
+    "acc.NO_SUPPLY",
+    "h2.NO_SUPPLY",
+    "sov.NO_FLOW"
+   ],
+   [
+    "amv_L.NO_FLOW",
+    "amv_R.NO_FLOW",
+    "h1.NO_SUPPLY"
+   ],
+   [
+    "amv_L.NO_FLOW",
+    "amv_R.NO_FLOW",
+    "sov.NO_FLOW"
+   ]
+  ]
+ },
+ "B": {
+  "goal": "1.1.TL",
+  "function": "1.1",
+  "service": "apply_braking",
+  "coverage": "INCOMPLETE",
+  "paths": [
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L1",
+     "wheel_brake_L1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-1",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1"
+    ],
+    "side": "L",
+    "wheel": "L1"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L2",
+     "wheel_brake_L2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-2",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L2"
+    ],
+    "side": "L",
+    "wheel": "L2"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L3",
+     "wheel_brake_L3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-3",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L3"
+    ],
+    "side": "L",
+    "wheel": "L3"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L4",
+     "wheel_brake_L4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-4",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L4"
+    ],
+    "side": "L",
+    "wheel": "L4"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R1",
+     "wheel_brake_R1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-5",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R1"
+    ],
+    "side": "R",
+    "wheel": "R1"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R2",
+     "wheel_brake_R2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-6",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R2"
+    ],
+    "side": "R",
+    "wheel": "R2"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R3",
+     "wheel_brake_R3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-7",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R3"
+    ],
+    "side": "R",
+    "wheel": "R3"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R4",
+     "wheel_brake_R4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-8",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R4"
+    ],
+    "side": "R",
+    "wheel": "R4"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L1",
+     "wheel_brake_L1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-9",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1"
+    ],
+    "side": "L",
+    "wheel": "L1"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L2",
+     "wheel_brake_L2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-10",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L2"
+    ],
+    "side": "L",
+    "wheel": "L2"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L3",
+     "wheel_brake_L3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-11",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L3"
+    ],
+    "side": "L",
+    "wheel": "L3"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L4",
+     "wheel_brake_L4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-12",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L4"
+    ],
+    "side": "L",
+    "wheel": "L4"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R1",
+     "wheel_brake_R1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-13",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R1"
+    ],
+    "side": "R",
+    "wheel": "R1"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R2",
+     "wheel_brake_R2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-14",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R2"
+    ],
+    "side": "R",
+    "wheel": "R2"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R3",
+     "wheel_brake_R3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-15",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R3"
+    ],
+    "side": "R",
+    "wheel": "R3"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R4",
+     "wheel_brake_R4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-16",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R4"
+    ],
+    "side": "R",
+    "wheel": "R4"
+   }
+  ],
+  "receivers": [
+   "brakeA",
+   "brakeN"
+  ],
+  "missing": [
+   {
+    "basis": [
+     "Q396",
+     "Q398"
+    ],
+    "mode": "ALTERNATE",
+    "need": "Missing provider allocation or operating interface binding",
+    "subfunction": "supply_brake_pistons"
+   },
+   {
+    "basis": "Q398",
+    "mode": "ALTERNATE",
+    "need": "Required mode has no functional implementation"
+   }
+  ],
+  "unverified": [
+   {
+    "need": "Reachable source has no admitted mode-to-bank assignment",
+    "receiver": "brakeA",
+    "source": "h2"
+   }
+  ],
+  "coverage_checks": {
+   "allocated_modes": [
+    "EMERGENCY",
+    "NORMAL"
+   ],
+   "reachable_banks": [
+    "primary",
+    "secondary"
+   ],
+   "required_banks": [
+    "primary",
+    "secondary"
+   ],
+   "required_modes": [
+    "ALTERNATE",
+    "EMERGENCY",
+    "NORMAL"
+   ],
+   "wheel_projection": [
+    {
+     "basis": "Q393",
+     "expected": 8,
+     "mode": "NORMAL",
+     "represented": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ]
+    },
+    {
+     "basis": "Q393",
+     "expected": 8,
+     "mode": "EMERGENCY",
+     "represented": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ]
+    }
+   ]
+  },
+  "unresolved_candidates": [
+   "h2",
+   "selA"
+  ],
+  "shared_path_assets": {
+   "acc": [
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12",
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16"
+   ],
+   "amv_L": [
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12"
+   ],
+   "amv_R": [
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16"
+   ],
+   "h1": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8"
+   ],
+   "selector": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8"
+   ],
+   "sov": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8"
+   ],
+   "wheel_brake_L1": [
+    "path-1",
+    "path-9"
+   ],
+   "wheel_brake_L2": [
+    "path-2",
+    "path-10"
+   ],
+   "wheel_brake_L3": [
+    "path-3",
+    "path-11"
+   ],
+   "wheel_brake_L4": [
+    "path-4",
+    "path-12"
+   ],
+   "wheel_brake_R1": [
+    "path-5",
+    "path-13"
+   ],
+   "wheel_brake_R2": [
+    "path-6",
+    "path-14"
+   ],
+   "wheel_brake_R3": [
+    "path-7",
+    "path-15"
+   ],
+   "wheel_brake_R4": [
+    "path-8",
+    "path-16"
+   ]
+  },
+  "event_bindings": {
+   "acc.NO_SUPPLY": {
+    "id": "acc.NO_SUPPLY",
+    "asset": "acc",
+    "rule": "K1"
+   },
+   "amv_L.NO_FLOW": {
+    "id": "amv_L.NO_FLOW",
+    "asset": "amv_L",
+    "rule": "K2"
+   },
+   "amv_R.NO_FLOW": {
+    "id": "amv_R.NO_FLOW",
+    "asset": "amv_R",
+    "rule": "K2"
+   },
+   "h1.NO_SUPPLY": {
+    "id": "h1.NO_SUPPLY",
+    "asset": "h1",
+    "rule": "K1"
+   },
+   "sov.NO_FLOW": {
+    "id": "sov.NO_FLOW",
+    "asset": "sov",
+    "rule": "K2"
+   }
+  },
+  "subsets": null,
+  "minima": null
+ },
+ "C": {
+  "goal": "1.1.TL",
+  "function": "1.1",
+  "service": "apply_braking",
+  "coverage": "INCOMPLETE",
+  "paths": [
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L1",
+     "wheel_brake_L1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-1",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1"
+    ],
+    "side": "L",
+    "wheel": "L1"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L2",
+     "wheel_brake_L2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-2",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L2"
+    ],
+    "side": "L",
+    "wheel": "L2"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L3",
+     "wheel_brake_L3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-3",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L3"
+    ],
+    "side": "L",
+    "wheel": "L3"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L4",
+     "wheel_brake_L4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-4",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L4"
+    ],
+    "side": "L",
+    "wheel": "L4"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R1",
+     "wheel_brake_R1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-5",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R1"
+    ],
+    "side": "R",
+    "wheel": "R1"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R2",
+     "wheel_brake_R2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-6",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R2"
+    ],
+    "side": "R",
+    "wheel": "R2"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R3",
+     "wheel_brake_R3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-7",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R3"
+    ],
+    "side": "R",
+    "wheel": "R3"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R4",
+     "wheel_brake_R4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-8",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R4"
+    ],
+    "side": "R",
+    "wheel": "R4"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L1",
+     "wheel_brake_L1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-9",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1"
+    ],
+    "side": "L",
+    "wheel": "L1"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L2",
+     "wheel_brake_L2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-10",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L2"
+    ],
+    "side": "L",
+    "wheel": "L2"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L3",
+     "wheel_brake_L3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-11",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L3"
+    ],
+    "side": "L",
+    "wheel": "L3"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L4",
+     "wheel_brake_L4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-12",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L4"
+    ],
+    "side": "L",
+    "wheel": "L4"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R1",
+     "wheel_brake_R1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-13",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R1"
+    ],
+    "side": "R",
+    "wheel": "R1"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R2",
+     "wheel_brake_R2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-14",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R2"
+    ],
+    "side": "R",
+    "wheel": "R2"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R3",
+     "wheel_brake_R3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-15",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R3"
+    ],
+    "side": "R",
+    "wheel": "R3"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R4",
+     "wheel_brake_R4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-16",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R4"
+    ],
+    "side": "R",
+    "wheel": "R4"
+   }
+  ],
+  "receivers": [
+   "brakeA",
+   "brakeN"
+  ],
+  "missing": [
+   {
+    "basis": [
+     "Q395",
+     "Q396",
+     "Q398",
+     "Q402"
+    ],
+    "connected_regions": {
+     "from_source": [
+      "acc",
+      "parking"
+     ],
+     "to_receiver": [
+      "amv",
+      "asv",
+      "brakeA",
+      "h2",
+      "selA"
+     ]
+    },
+    "mode": "EMERGENCY",
+    "need": "No directed connection to required receiver",
+    "receiver": "brakeA",
+    "source": "acc"
+   },
+   {
+    "found": 0,
+    "mode": "EMERGENCY",
+    "need": "Wheel interface coverage",
+    "required": 8
+   }
+  ],
+  "unverified": [],
+  "coverage_checks": {
+   "allocated_modes": [
+    "ALTERNATE",
+    "EMERGENCY",
+    "NORMAL"
+   ],
+   "reachable_banks": [
+    "primary",
+    "secondary"
+   ],
+   "required_banks": [
+    "primary",
+    "secondary"
+   ],
+   "required_modes": [
+    "ALTERNATE",
+    "EMERGENCY",
+    "NORMAL"
+   ],
+   "wheel_projection": [
+    {
+     "basis": "Q393",
+     "expected": 8,
+     "mode": "NORMAL",
+     "represented": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ]
+    },
+    {
+     "basis": "Q393",
+     "expected": 8,
+     "mode": "ALTERNATE",
+     "represented": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ]
+    },
+    {
+     "basis": "Q393",
+     "expected": 8,
+     "mode": "EMERGENCY",
+     "represented": []
+    }
+   ]
+  },
+  "unresolved_candidates": [
+   "acc"
+  ],
+  "shared_path_assets": {
+   "amv_L": [
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12"
+   ],
+   "amv_R": [
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16"
+   ],
+   "h1": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8"
+   ],
+   "h2": [
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12",
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16"
+   ],
+   "selector": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8",
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12",
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16"
+   ],
+   "sov": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8"
+   ],
+   "wheel_brake_L1": [
+    "path-1",
+    "path-9"
+   ],
+   "wheel_brake_L2": [
+    "path-2",
+    "path-10"
+   ],
+   "wheel_brake_L3": [
+    "path-3",
+    "path-11"
+   ],
+   "wheel_brake_L4": [
+    "path-4",
+    "path-12"
+   ],
+   "wheel_brake_R1": [
+    "path-5",
+    "path-13"
+   ],
+   "wheel_brake_R2": [
+    "path-6",
+    "path-14"
+   ],
+   "wheel_brake_R3": [
+    "path-7",
+    "path-15"
+   ],
+   "wheel_brake_R4": [
+    "path-8",
+    "path-16"
+   ]
+  },
+  "event_bindings": {
+   "amv_L.NO_FLOW": {
+    "id": "amv_L.NO_FLOW",
+    "asset": "amv_L",
+    "rule": "K2"
+   },
+   "amv_R.NO_FLOW": {
+    "id": "amv_R.NO_FLOW",
+    "asset": "amv_R",
+    "rule": "K2"
+   },
+   "h1.NO_SUPPLY": {
+    "id": "h1.NO_SUPPLY",
+    "asset": "h1",
+    "rule": "K1"
+   },
+   "h2.NO_SUPPLY": {
+    "id": "h2.NO_SUPPLY",
+    "asset": "h2",
+    "rule": "K1"
+   },
+   "sov.NO_FLOW": {
+    "id": "sov.NO_FLOW",
+    "asset": "sov",
+    "rule": "K2"
+   }
+  },
+  "subsets": null,
+  "minima": null
+ },
+ "E": {
+  "goal": "1.2.TL",
+  "function": "1.2",
+  "service": "command_auto",
+  "coverage": "UNVERIFIED",
+  "paths": [
+   {
+    "assets": [
+     "bscu",
+     "actuator"
+    ],
+    "basis": [
+     "E129",
+     "E140",
+     "E141",
+     "Q396",
+     "Q397",
+     "Q398"
+    ],
+    "connections": [
+     "bscu.force_command>actuator.requested_force"
+    ],
+    "events": [],
+    "interfaces": [
+     "autoselect.position>bscu.auto_select",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "bscu",
+     "actuator"
+    ],
+    "path_id": "path-1",
+    "receiver": "actuator",
+    "resources": [
+     "autoselect",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1",
+     "speed_L2",
+     "speed_L3",
+     "speed_L4",
+     "speed_R1",
+     "speed_R2",
+     "speed_R3",
+     "speed_R4"
+    ],
+    "side": "system",
+    "wheel": "system"
+   }
+  ],
+  "receivers": [
+   "actuator"
+  ],
+  "missing": [],
+  "unverified": [
+   {
+    "need": "Independent inventory of required receiving interfaces"
+   }
+  ],
+  "coverage_checks": {
+   "allocated_modes": [
+    "NORMAL"
+   ],
+   "reachable_banks": [
+    "force"
+   ],
+   "required_banks": [],
+   "required_modes": [
+    "NORMAL"
+   ],
+   "wheel_projection": []
+  },
+  "unresolved_candidates": [],
+  "shared_path_assets": {},
+  "event_bindings": {},
+  "subsets": null,
+  "minima": null
+ },
+ "without_scope_records": {
+  "goal": "1.1.TL",
+  "function": "1.1",
+  "service": "apply_braking",
+  "coverage": "UNVERIFIED",
+  "paths": [
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L1",
+     "wheel_brake_L1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-1",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1"
+    ],
+    "side": "L",
+    "wheel": "L1"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L2",
+     "wheel_brake_L2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-2",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L2"
+    ],
+    "side": "L",
+    "wheel": "L2"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L3",
+     "wheel_brake_L3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-3",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L3"
+    ],
+    "side": "L",
+    "wheel": "L3"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_L4",
+     "wheel_brake_L4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-4",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L4"
+    ],
+    "side": "L",
+    "wheel": "L4"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R1",
+     "wheel_brake_R1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-5",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R1"
+    ],
+    "side": "R",
+    "wheel": "R1"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R2",
+     "wheel_brake_R2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-6",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R2"
+    ],
+    "side": "R",
+    "wheel": "R2"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R3",
+     "wheel_brake_R3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-7",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R3"
+    ],
+    "side": "R",
+    "wheel": "R3"
+   },
+   {
+    "assets": [
+     "h1",
+     "sov",
+     "selector",
+     "nmv_R4",
+     "wheel_brake_R4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h1.out>sov.in",
+     "sov.out>selN.in",
+     "selN.out>nmv.in",
+     "nmv.out>brakeN.in"
+    ],
+    "events": [
+     "h1.NO_SUPPLY",
+     "sov.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.nmv_cmd>nmv.cmd",
+     "bscu.sov_cmd>sov.cmd",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "NORMAL",
+    "nodes": [
+     "h1",
+     "sov",
+     "selN",
+     "nmv",
+     "brakeN"
+    ],
+    "path_id": "path-8",
+    "receiver": "brakeN",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R4"
+    ],
+    "side": "R",
+    "wheel": "R4"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L1",
+     "wheel_brake_L1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-9",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1"
+    ],
+    "side": "L",
+    "wheel": "L1"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L2",
+     "wheel_brake_L2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-10",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L2"
+    ],
+    "side": "L",
+    "wheel": "L2"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L3",
+     "wheel_brake_L3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-11",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L3"
+    ],
+    "side": "L",
+    "wheel": "L3"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_L",
+     "asv_L4",
+     "wheel_brake_L4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-12",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L4"
+    ],
+    "side": "L",
+    "wheel": "L4"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R1",
+     "wheel_brake_R1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-13",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R1"
+    ],
+    "side": "R",
+    "wheel": "R1"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R2",
+     "wheel_brake_R2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-14",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R2"
+    ],
+    "side": "R",
+    "wheel": "R2"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R3",
+     "wheel_brake_R3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-15",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R3"
+    ],
+    "side": "R",
+    "wheel": "R3"
+   },
+   {
+    "assets": [
+     "h2",
+     "selector",
+     "amv_R",
+     "asv_R4",
+     "wheel_brake_R4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "h2.out>selA.in",
+     "selA.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "h2.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "ALTERNATE",
+    "nodes": [
+     "h2",
+     "selA",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-16",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R4"
+    ],
+    "side": "R",
+    "wheel": "R4"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L1",
+     "wheel_brake_L1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-17",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L1"
+    ],
+    "side": "L",
+    "wheel": "L1"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L2",
+     "wheel_brake_L2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-18",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L2"
+    ],
+    "side": "L",
+    "wheel": "L2"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L3",
+     "wheel_brake_L3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-19",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L3"
+    ],
+    "side": "L",
+    "wheel": "L3"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_L",
+     "asv_L4",
+     "wheel_brake_L4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_L.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-20",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_L4"
+    ],
+    "side": "L",
+    "wheel": "L4"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R1",
+     "wheel_brake_R1"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-21",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R1"
+    ],
+    "side": "R",
+    "wheel": "R1"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R2",
+     "wheel_brake_R2"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-22",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R2"
+    ],
+    "side": "R",
+    "wheel": "R2"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R3",
+     "wheel_brake_R3"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-23",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R3"
+    ],
+    "side": "R",
+    "wheel": "R3"
+   },
+   {
+    "assets": [
+     "acc",
+     "amv_R",
+     "asv_R4",
+     "wheel_brake_R4"
+    ],
+    "basis": [
+     "E131",
+     "E141",
+     "Q395",
+     "Q396",
+     "Q397",
+     "Q398",
+     "Q402"
+    ],
+    "connections": [
+     "acc.out>amv.in",
+     "amv.out>asv.in",
+     "asv.out>brakeA.in"
+    ],
+    "events": [
+     "acc.NO_SUPPLY",
+     "amv_R.NO_FLOW"
+    ],
+    "interfaces": [
+     "bscu.asv_cmd>asv.cmd",
+     "ebu.alt>amv.demand",
+     "ebu.pos1>bscu.pedal1",
+     "ebu.pos2>bscu.pedal2",
+     "feedback.actual_force>bscu.actual_force",
+     "pwr1.out>bscu.power1",
+     "pwr2.out>bscu.power2",
+     "speed.measured>bscu.wheel_speed"
+    ],
+    "mode": "EMERGENCY",
+    "nodes": [
+     "acc",
+     "amv",
+     "asv",
+     "brakeA"
+    ],
+    "path_id": "path-24",
+    "receiver": "brakeA",
+    "resources": [
+     "bscu",
+     "ebu",
+     "feedback",
+     "pwr1",
+     "pwr2",
+     "speed_R4"
+    ],
+    "side": "R",
+    "wheel": "R4"
+   }
+  ],
+  "receivers": [
+   "brakeA",
+   "brakeN"
+  ],
+  "missing": [],
+  "unverified": [
+   {
+    "need": "Independent design mode inventory"
+   },
+   {
+    "need": "Independent inventory of required receiving interfaces"
+   },
+   {
+    "modes": [
+     "ALTERNATE",
+     "EMERGENCY",
+     "NORMAL"
+    ],
+    "need": "Mode absent from independent scope evidence"
+   }
+  ],
+  "coverage_checks": {
+   "allocated_modes": [
+    "ALTERNATE",
+    "EMERGENCY",
+    "NORMAL"
+   ],
+   "reachable_banks": [
+    "primary",
+    "secondary"
+   ],
+   "required_banks": [],
+   "required_modes": [],
+   "wheel_projection": []
+  },
+  "unresolved_candidates": [],
+  "shared_path_assets": {
+   "acc": [
+    "path-17",
+    "path-18",
+    "path-19",
+    "path-20",
+    "path-21",
+    "path-22",
+    "path-23",
+    "path-24"
+   ],
+   "amv_L": [
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12",
+    "path-17",
+    "path-18",
+    "path-19",
+    "path-20"
+   ],
+   "amv_R": [
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16",
+    "path-21",
+    "path-22",
+    "path-23",
+    "path-24"
+   ],
+   "asv_L1": [
+    "path-9",
+    "path-17"
+   ],
+   "asv_L2": [
+    "path-10",
+    "path-18"
+   ],
+   "asv_L3": [
+    "path-11",
+    "path-19"
+   ],
+   "asv_L4": [
+    "path-12",
+    "path-20"
+   ],
+   "asv_R1": [
+    "path-13",
+    "path-21"
+   ],
+   "asv_R2": [
+    "path-14",
+    "path-22"
+   ],
+   "asv_R3": [
+    "path-15",
+    "path-23"
+   ],
+   "asv_R4": [
+    "path-16",
+    "path-24"
+   ],
+   "h1": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8"
+   ],
+   "h2": [
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12",
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16"
+   ],
+   "selector": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8",
+    "path-9",
+    "path-10",
+    "path-11",
+    "path-12",
+    "path-13",
+    "path-14",
+    "path-15",
+    "path-16"
+   ],
+   "sov": [
+    "path-1",
+    "path-2",
+    "path-3",
+    "path-4",
+    "path-5",
+    "path-6",
+    "path-7",
+    "path-8"
+   ],
+   "wheel_brake_L1": [
+    "path-1",
+    "path-9",
+    "path-17"
+   ],
+   "wheel_brake_L2": [
+    "path-2",
+    "path-10",
+    "path-18"
+   ],
+   "wheel_brake_L3": [
+    "path-3",
+    "path-11",
+    "path-19"
+   ],
+   "wheel_brake_L4": [
+    "path-4",
+    "path-12",
+    "path-20"
+   ],
+   "wheel_brake_R1": [
+    "path-5",
+    "path-13",
+    "path-21"
+   ],
+   "wheel_brake_R2": [
+    "path-6",
+    "path-14",
+    "path-22"
+   ],
+   "wheel_brake_R3": [
+    "path-7",
+    "path-15",
+    "path-23"
+   ],
+   "wheel_brake_R4": [
+    "path-8",
+    "path-16",
+    "path-24"
+   ]
+  },
+  "event_bindings": {
+   "acc.NO_SUPPLY": {
+    "id": "acc.NO_SUPPLY",
+    "asset": "acc",
+    "rule": "K1"
+   },
+   "amv_L.NO_FLOW": {
+    "id": "amv_L.NO_FLOW",
+    "asset": "amv_L",
+    "rule": "K2"
+   },
+   "amv_R.NO_FLOW": {
+    "id": "amv_R.NO_FLOW",
+    "asset": "amv_R",
+    "rule": "K2"
+   },
+   "h1.NO_SUPPLY": {
+    "id": "h1.NO_SUPPLY",
+    "asset": "h1",
+    "rule": "K1"
+   },
+   "h2.NO_SUPPLY": {
+    "id": "h2.NO_SUPPLY",
+    "asset": "h2",
+    "rule": "K1"
+   },
+   "sov.NO_FLOW": {
+    "id": "sov.NO_FLOW",
+    "asset": "sov",
+    "rule": "K2"
+   }
+  },
+  "subsets": null,
+  "minima": null
+ }
+}

@@ -1,0 +1,10 @@
+session,view,requests,before,after,reason,output
+bb2896e1b9d2.0,"[""phi""]",[],56ba4ad94166e1f3,56ba4ad94166e1f3,determined,"{""bits"":[1],""joint"":[""1""]}"
+bb2896e1b9d2.1,"[""phi"",""chi""]","[[""table.CTRL|ok|*0"",0]]",8742d852435dc9bd,9be2b04ac69bb023,determined,"{""bits"":[1,1],""joint"":[""11""]}"
+bb2896e1b9d2.2,"[""phi"",""p""]",[],e25dc7fac3c9dd29,e25dc7fac3c9dd29,determined,"{""bits"":[1,0],""joint"":[""10""]}"
+35d478f284ba.0,"[""phi""]",[],56ba4ad94166e1f3,56ba4ad94166e1f3,determined,"{""bits"":[1],""joint"":[""1""]}"
+35d478f284ba.1,"[""phi"",""chi""]","[[""table.CTRL|ok|*0"",1]]",8742d852435dc9bd,ab3f149f24ca9582,determined,"{""bits"":[1,0],""joint"":[""10""]}"
+35d478f284ba.2,"[""phi"",""p""]",[],4b50f46c6619e018,4b50f46c6619e018,determined,"{""bits"":[1,1],""joint"":[""11""]}"
+12045d1ccfb9.0,"[""phi""]",[],56ba4ad94166e1f3,56ba4ad94166e1f3,determined,"{""bits"":[1],""joint"":[""1""]}"
+12045d1ccfb9.1,"[""phi"",""chi""]","[[""table.CTRL|ok|*0"",null]]",8742d852435dc9bd,8742d852435dc9bd,no_source,"{""bits"":[1,null],""joint"":[""10"",""11""]}"
+12045d1ccfb9.2,"[""phi"",""p""]",[],6fd951f1e36356c2,6fd951f1e36356c2,no_source,"{""bits"":[1,null],""joint"":[""10"",""11""]}"

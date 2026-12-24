@@ -1,0 +1,730 @@
+[
+ {
+  "id": "R001",
+  "mode": "NORMAL",
+  "source": "h1",
+  "wheel": "L1",
+  "receiver": "brakeN",
+  "nodes": [
+   "h1",
+   "sov",
+   "selN",
+   "nmv",
+   "brakeN"
+  ],
+  "assets": [
+   "h1",
+   "sov",
+   "selector",
+   "nmv_L1",
+   "wheel_brake_L1"
+  ],
+  "edges": [
+   "h1.out>sov.in",
+   "sov.out>selN.in",
+   "selN.out>nmv.in",
+   "nmv.out>brakeN.in"
+  ],
+  "events": [
+   "h1.NO_SUPPLY",
+   "sov.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R002",
+  "mode": "NORMAL",
+  "source": "h1",
+  "wheel": "L2",
+  "receiver": "brakeN",
+  "nodes": [
+   "h1",
+   "sov",
+   "selN",
+   "nmv",
+   "brakeN"
+  ],
+  "assets": [
+   "h1",
+   "sov",
+   "selector",
+   "nmv_L2",
+   "wheel_brake_L2"
+  ],
+  "edges": [
+   "h1.out>sov.in",
+   "sov.out>selN.in",
+   "selN.out>nmv.in",
+   "nmv.out>brakeN.in"
+  ],
+  "events": [
+   "h1.NO_SUPPLY",
+   "sov.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R003",
+  "mode": "NORMAL",
+  "source": "h1",
+  "wheel": "L3",
+  "receiver": "brakeN",
+  "nodes": [
+   "h1",
+   "sov",
+   "selN",
+   "nmv",
+   "brakeN"
+  ],
+  "assets": [
+   "h1",
+   "sov",
+   "selector",
+   "nmv_L3",
+   "wheel_brake_L3"
+  ],
+  "edges": [
+   "h1.out>sov.in",
+   "sov.out>selN.in",
+   "selN.out>nmv.in",
+   "nmv.out>brakeN.in"
+  ],
+  "events": [
+   "h1.NO_SUPPLY",
+   "sov.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R004",
+  "mode": "NORMAL",
+  "source": "h1",
+  "wheel": "L4",
+  "receiver": "brakeN",
+  "nodes": [
+   "h1",
+   "sov",
+   "selN",
+   "nmv",
+   "brakeN"
+  ],
+  "assets": [
+   "h1",
+   "sov",
+   "selector",
+   "nmv_L4",
+   "wheel_brake_L4"
+  ],
+  "edges": [
+   "h1.out>sov.in",
+   "sov.out>selN.in",
+   "selN.out>nmv.in",
+   "nmv.out>brakeN.in"
+  ],
+  "events": [
+   "h1.NO_SUPPLY",
+   "sov.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R005",
+  "mode": "NORMAL",
+  "source": "h1",
+  "wheel": "R1",
+  "receiver": "brakeN",
+  "nodes": [
+   "h1",
+   "sov",
+   "selN",
+   "nmv",
+   "brakeN"
+  ],
+  "assets": [
+   "h1",
+   "sov",
+   "selector",
+   "nmv_R1",
+   "wheel_brake_R1"
+  ],
+  "edges": [
+   "h1.out>sov.in",
+   "sov.out>selN.in",
+   "selN.out>nmv.in",
+   "nmv.out>brakeN.in"
+  ],
+  "events": [
+   "h1.NO_SUPPLY",
+   "sov.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R006",
+  "mode": "NORMAL",
+  "source": "h1",
+  "wheel": "R2",
+  "receiver": "brakeN",
+  "nodes": [
+   "h1",
+   "sov",
+   "selN",
+   "nmv",
+   "brakeN"
+  ],
+  "assets": [
+   "h1",
+   "sov",
+   "selector",
+   "nmv_R2",
+   "wheel_brake_R2"
+  ],
+  "edges": [
+   "h1.out>sov.in",
+   "sov.out>selN.in",
+   "selN.out>nmv.in",
+   "nmv.out>brakeN.in"
+  ],
+  "events": [
+   "h1.NO_SUPPLY",
+   "sov.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R007",
+  "mode": "NORMAL",
+  "source": "h1",
+  "wheel": "R3",
+  "receiver": "brakeN",
+  "nodes": [
+   "h1",
+   "sov",
+   "selN",
+   "nmv",
+   "brakeN"
+  ],
+  "assets": [
+   "h1",
+   "sov",
+   "selector",
+   "nmv_R3",
+   "wheel_brake_R3"
+  ],
+  "edges": [
+   "h1.out>sov.in",
+   "sov.out>selN.in",
+   "selN.out>nmv.in",
+   "nmv.out>brakeN.in"
+  ],
+  "events": [
+   "h1.NO_SUPPLY",
+   "sov.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R008",
+  "mode": "NORMAL",
+  "source": "h1",
+  "wheel": "R4",
+  "receiver": "brakeN",
+  "nodes": [
+   "h1",
+   "sov",
+   "selN",
+   "nmv",
+   "brakeN"
+  ],
+  "assets": [
+   "h1",
+   "sov",
+   "selector",
+   "nmv_R4",
+   "wheel_brake_R4"
+  ],
+  "edges": [
+   "h1.out>sov.in",
+   "sov.out>selN.in",
+   "selN.out>nmv.in",
+   "nmv.out>brakeN.in"
+  ],
+  "events": [
+   "h1.NO_SUPPLY",
+   "sov.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R009",
+  "mode": "ALTERNATE",
+  "source": "h2",
+  "wheel": "L1",
+  "receiver": "brakeA",
+  "nodes": [
+   "h2",
+   "selA",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "h2",
+   "selector",
+   "amv_L",
+   "asv_L1",
+   "wheel_brake_L1"
+  ],
+  "edges": [
+   "h2.out>selA.in",
+   "selA.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "h2.NO_SUPPLY",
+   "amv_L.NO_FLOW",
+   "selector.STUCK_NORMAL"
+  ]
+ },
+ {
+  "id": "R010",
+  "mode": "ALTERNATE",
+  "source": "h2",
+  "wheel": "L2",
+  "receiver": "brakeA",
+  "nodes": [
+   "h2",
+   "selA",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "h2",
+   "selector",
+   "amv_L",
+   "asv_L2",
+   "wheel_brake_L2"
+  ],
+  "edges": [
+   "h2.out>selA.in",
+   "selA.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "h2.NO_SUPPLY",
+   "amv_L.NO_FLOW",
+   "selector.STUCK_NORMAL"
+  ]
+ },
+ {
+  "id": "R011",
+  "mode": "ALTERNATE",
+  "source": "h2",
+  "wheel": "L3",
+  "receiver": "brakeA",
+  "nodes": [
+   "h2",
+   "selA",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "h2",
+   "selector",
+   "amv_L",
+   "asv_L3",
+   "wheel_brake_L3"
+  ],
+  "edges": [
+   "h2.out>selA.in",
+   "selA.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "h2.NO_SUPPLY",
+   "amv_L.NO_FLOW",
+   "selector.STUCK_NORMAL"
+  ]
+ },
+ {
+  "id": "R012",
+  "mode": "ALTERNATE",
+  "source": "h2",
+  "wheel": "L4",
+  "receiver": "brakeA",
+  "nodes": [
+   "h2",
+   "selA",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "h2",
+   "selector",
+   "amv_L",
+   "asv_L4",
+   "wheel_brake_L4"
+  ],
+  "edges": [
+   "h2.out>selA.in",
+   "selA.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "h2.NO_SUPPLY",
+   "amv_L.NO_FLOW",
+   "selector.STUCK_NORMAL"
+  ]
+ },
+ {
+  "id": "R013",
+  "mode": "ALTERNATE",
+  "source": "h2",
+  "wheel": "R1",
+  "receiver": "brakeA",
+  "nodes": [
+   "h2",
+   "selA",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "h2",
+   "selector",
+   "amv_R",
+   "asv_R1",
+   "wheel_brake_R1"
+  ],
+  "edges": [
+   "h2.out>selA.in",
+   "selA.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "h2.NO_SUPPLY",
+   "amv_R.NO_FLOW",
+   "selector.STUCK_NORMAL"
+  ]
+ },
+ {
+  "id": "R014",
+  "mode": "ALTERNATE",
+  "source": "h2",
+  "wheel": "R2",
+  "receiver": "brakeA",
+  "nodes": [
+   "h2",
+   "selA",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "h2",
+   "selector",
+   "amv_R",
+   "asv_R2",
+   "wheel_brake_R2"
+  ],
+  "edges": [
+   "h2.out>selA.in",
+   "selA.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "h2.NO_SUPPLY",
+   "amv_R.NO_FLOW",
+   "selector.STUCK_NORMAL"
+  ]
+ },
+ {
+  "id": "R015",
+  "mode": "ALTERNATE",
+  "source": "h2",
+  "wheel": "R3",
+  "receiver": "brakeA",
+  "nodes": [
+   "h2",
+   "selA",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "h2",
+   "selector",
+   "amv_R",
+   "asv_R3",
+   "wheel_brake_R3"
+  ],
+  "edges": [
+   "h2.out>selA.in",
+   "selA.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "h2.NO_SUPPLY",
+   "amv_R.NO_FLOW",
+   "selector.STUCK_NORMAL"
+  ]
+ },
+ {
+  "id": "R016",
+  "mode": "ALTERNATE",
+  "source": "h2",
+  "wheel": "R4",
+  "receiver": "brakeA",
+  "nodes": [
+   "h2",
+   "selA",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "h2",
+   "selector",
+   "amv_R",
+   "asv_R4",
+   "wheel_brake_R4"
+  ],
+  "edges": [
+   "h2.out>selA.in",
+   "selA.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "h2.NO_SUPPLY",
+   "amv_R.NO_FLOW",
+   "selector.STUCK_NORMAL"
+  ]
+ },
+ {
+  "id": "R017",
+  "mode": "EMERGENCY",
+  "source": "acc",
+  "wheel": "L1",
+  "receiver": "brakeA",
+  "nodes": [
+   "acc",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "acc",
+   "amv_L",
+   "asv_L1",
+   "wheel_brake_L1"
+  ],
+  "edges": [
+   "acc.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "acc.NO_SUPPLY",
+   "amv_L.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R018",
+  "mode": "EMERGENCY",
+  "source": "acc",
+  "wheel": "L2",
+  "receiver": "brakeA",
+  "nodes": [
+   "acc",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "acc",
+   "amv_L",
+   "asv_L2",
+   "wheel_brake_L2"
+  ],
+  "edges": [
+   "acc.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "acc.NO_SUPPLY",
+   "amv_L.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R019",
+  "mode": "EMERGENCY",
+  "source": "acc",
+  "wheel": "L3",
+  "receiver": "brakeA",
+  "nodes": [
+   "acc",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "acc",
+   "amv_L",
+   "asv_L3",
+   "wheel_brake_L3"
+  ],
+  "edges": [
+   "acc.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "acc.NO_SUPPLY",
+   "amv_L.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R020",
+  "mode": "EMERGENCY",
+  "source": "acc",
+  "wheel": "L4",
+  "receiver": "brakeA",
+  "nodes": [
+   "acc",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "acc",
+   "amv_L",
+   "asv_L4",
+   "wheel_brake_L4"
+  ],
+  "edges": [
+   "acc.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "acc.NO_SUPPLY",
+   "amv_L.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R021",
+  "mode": "EMERGENCY",
+  "source": "acc",
+  "wheel": "R1",
+  "receiver": "brakeA",
+  "nodes": [
+   "acc",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "acc",
+   "amv_R",
+   "asv_R1",
+   "wheel_brake_R1"
+  ],
+  "edges": [
+   "acc.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "acc.NO_SUPPLY",
+   "amv_R.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R022",
+  "mode": "EMERGENCY",
+  "source": "acc",
+  "wheel": "R2",
+  "receiver": "brakeA",
+  "nodes": [
+   "acc",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "acc",
+   "amv_R",
+   "asv_R2",
+   "wheel_brake_R2"
+  ],
+  "edges": [
+   "acc.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "acc.NO_SUPPLY",
+   "amv_R.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R023",
+  "mode": "EMERGENCY",
+  "source": "acc",
+  "wheel": "R3",
+  "receiver": "brakeA",
+  "nodes": [
+   "acc",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "acc",
+   "amv_R",
+   "asv_R3",
+   "wheel_brake_R3"
+  ],
+  "edges": [
+   "acc.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "acc.NO_SUPPLY",
+   "amv_R.NO_FLOW"
+  ]
+ },
+ {
+  "id": "R024",
+  "mode": "EMERGENCY",
+  "source": "acc",
+  "wheel": "R4",
+  "receiver": "brakeA",
+  "nodes": [
+   "acc",
+   "amv",
+   "asv",
+   "brakeA"
+  ],
+  "assets": [
+   "acc",
+   "amv_R",
+   "asv_R4",
+   "wheel_brake_R4"
+  ],
+  "edges": [
+   "acc.out>amv.in",
+   "amv.out>asv.in",
+   "asv.out>brakeA.in"
+  ],
+  "events": [
+   "acc.NO_SUPPLY",
+   "amv_R.NO_FLOW"
+  ]
+ }
+]

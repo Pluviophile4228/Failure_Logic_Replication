@@ -1,0 +1,497 @@
+{
+ "nodes": {
+  "h1": {
+   "name": "HYD 1 outlet",
+   "type": "pressure-source",
+   "scope": "common",
+   "asset": "h1",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "h2": {
+   "name": "HYD 2 outlet",
+   "type": "pressure-source",
+   "scope": "common",
+   "asset": "h2",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "acc": {
+   "name": "Accumulator outlet",
+   "type": "pressure-source",
+   "scope": "common",
+   "asset": "acc",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "sov": {
+   "name": "Normal shutoff valve",
+   "type": "shutoff-valve",
+   "scope": "common",
+   "asset": "sov",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "selN": {
+   "name": "Normal selector passage",
+   "type": "selector-passage",
+   "scope": "common",
+   "asset": "selector",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "selA": {
+   "name": "Alternate selector passage",
+   "type": "selector-passage",
+   "scope": "common",
+   "asset": "selector",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "nmv": {
+   "name": "Normal metering valve",
+   "type": "metering-valve",
+   "scope": "per-wheel",
+   "asset": "nmv",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "amv": {
+   "name": "Alternate and emergency metering valve",
+   "type": "metering-valve",
+   "scope": "per-side",
+   "asset": "amv",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "asv": {
+   "name": "Shutoff and anti-skid valve",
+   "type": "shutoff-valve",
+   "scope": "per-wheel",
+   "asset": "asv",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "brakeN": {
+   "name": "Normal brake inlet",
+   "type": "consumer-port",
+   "scope": "per-wheel",
+   "asset": "wheel_brake",
+   "basis": [
+    "Q395",
+    "Q397",
+    "Q402"
+   ],
+   "role": "wheel_brake",
+   "medium": "pressure",
+   "bank": "primary",
+   "identity_note": "Shared wheel assembly. Distinct bank and node per inlet family."
+  },
+  "brakeA": {
+   "name": "Alternate and emergency inlet",
+   "type": "consumer-port",
+   "scope": "per-wheel",
+   "asset": "wheel_brake",
+   "basis": [
+    "Q395",
+    "Q397",
+    "Q402"
+   ],
+   "role": "wheel_brake",
+   "medium": "pressure",
+   "bank": "secondary",
+   "identity_note": "Shared wheel assembly. Distinct bank and node per inlet family."
+  },
+  "speed": {
+   "name": "Wheel speed",
+   "type": "signal",
+   "scope": "per-wheel",
+   "asset": "speed",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "bscu": {
+   "name": "bscu",
+   "type": "controller",
+   "scope": "common",
+   "asset": "bscu",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "ebu": {
+   "name": "ebu",
+   "type": "pedal_unit",
+   "scope": "common",
+   "asset": "ebu",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "pwr1": {
+   "name": "pwr1",
+   "type": "electric_source",
+   "scope": "common",
+   "asset": "pwr1",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "pwr2": {
+   "name": "pwr2",
+   "type": "electric_source",
+   "scope": "common",
+   "asset": "pwr2",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "status": {
+   "name": "status",
+   "type": "status_interface",
+   "scope": "common",
+   "asset": "status",
+   "basis": [
+    "Q397"
+   ]
+  },
+  "parking": {
+   "name": "parking",
+   "type": "parking_function",
+   "scope": "common",
+   "asset": "parking",
+   "basis": [
+    "Q402"
+   ]
+  },
+  "autoselect": {
+   "name": "autoselect",
+   "type": "pilot_control",
+   "scope": "common",
+   "asset": "autoselect",
+   "basis": [
+    "E140"
+   ]
+  },
+  "actuator": {
+   "name": "actuator",
+   "type": "command_interface",
+   "scope": "common",
+   "asset": "actuator",
+   "basis": [
+    "E141"
+   ],
+   "role": "brake_actuator",
+   "medium": "command",
+   "bank": "force"
+  },
+  "feedback": {
+   "name": "feedback",
+   "type": "force_observation",
+   "scope": "common",
+   "asset": "feedback",
+   "basis": [
+    "E141"
+   ]
+  }
+ },
+ "connections": [
+  {
+   "id": "h1.out>sov.in",
+   "src": "h1",
+   "dst": "sov",
+   "medium": "pressure",
+   "outlet": "out",
+   "inlet": "in",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "sov.out>selN.in",
+   "src": "sov",
+   "dst": "selN",
+   "medium": "pressure",
+   "outlet": "out",
+   "inlet": "in",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "selN.out>nmv.in",
+   "src": "selN",
+   "dst": "nmv",
+   "medium": "pressure",
+   "outlet": "out",
+   "inlet": "in",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "nmv.out>brakeN.in",
+   "src": "nmv",
+   "dst": "brakeN",
+   "medium": "pressure",
+   "outlet": "out",
+   "inlet": "in",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "h2.out>selA.in",
+   "src": "h2",
+   "dst": "selA",
+   "medium": "pressure",
+   "outlet": "out",
+   "inlet": "in",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "selA.out>amv.in",
+   "src": "selA",
+   "dst": "amv",
+   "medium": "pressure",
+   "outlet": "out",
+   "inlet": "in",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "acc.out>amv.in",
+   "src": "acc",
+   "dst": "amv",
+   "medium": "pressure",
+   "outlet": "out",
+   "inlet": "in",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "amv.out>asv.in",
+   "src": "amv",
+   "dst": "asv",
+   "medium": "pressure",
+   "outlet": "out",
+   "inlet": "in",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "asv.out>brakeA.in",
+   "src": "asv",
+   "dst": "brakeA",
+   "medium": "pressure",
+   "outlet": "out",
+   "inlet": "in",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "ebu.pos1>bscu.pedal1",
+   "src": "ebu",
+   "dst": "bscu",
+   "medium": "signal",
+   "outlet": "pos1",
+   "inlet": "pedal1",
+   "basis": [
+    "Q397"
+   ],
+   "demand_context": [
+    "manual"
+   ]
+  },
+  {
+   "id": "ebu.pos2>bscu.pedal2",
+   "src": "ebu",
+   "dst": "bscu",
+   "medium": "signal",
+   "outlet": "pos2",
+   "inlet": "pedal2",
+   "basis": [
+    "Q397"
+   ],
+   "demand_context": [
+    "manual"
+   ]
+  },
+  {
+   "id": "ebu.alt>amv.demand",
+   "src": "ebu",
+   "dst": "amv",
+   "medium": "control",
+   "outlet": "alt",
+   "inlet": "demand",
+   "basis": [
+    "E131"
+   ],
+   "demand_context": [
+    "manual"
+   ]
+  },
+  {
+   "id": "bscu.nmv_cmd>nmv.cmd",
+   "src": "bscu",
+   "dst": "nmv",
+   "medium": "control",
+   "outlet": "nmv_cmd",
+   "inlet": "cmd",
+   "basis": [
+    "E131"
+   ]
+  },
+  {
+   "id": "bscu.sov_cmd>sov.cmd",
+   "src": "bscu",
+   "dst": "sov",
+   "medium": "control",
+   "outlet": "sov_cmd",
+   "inlet": "cmd",
+   "basis": [
+    "E131"
+   ]
+  },
+  {
+   "id": "bscu.asv_cmd>asv.cmd",
+   "src": "bscu",
+   "dst": "asv",
+   "medium": "control",
+   "outlet": "asv_cmd",
+   "inlet": "cmd",
+   "basis": [
+    "E131"
+   ]
+  },
+  {
+   "id": "pwr1.out>bscu.power1",
+   "src": "pwr1",
+   "dst": "bscu",
+   "medium": "electric",
+   "outlet": "out",
+   "inlet": "power1",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "pwr2.out>bscu.power2",
+   "src": "pwr2",
+   "dst": "bscu",
+   "medium": "electric",
+   "outlet": "out",
+   "inlet": "power2",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "speed.measured>bscu.wheel_speed",
+   "src": "speed",
+   "dst": "bscu",
+   "medium": "feedback",
+   "outlet": "measured",
+   "inlet": "wheel_speed",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "bscu.status>status.in",
+   "src": "bscu",
+   "dst": "status",
+   "medium": "signal",
+   "outlet": "status",
+   "inlet": "in",
+   "basis": [
+    "Q397"
+   ]
+  },
+  {
+   "id": "acc.reserve>parking.supply",
+   "src": "acc",
+   "dst": "parking",
+   "medium": "pressure",
+   "outlet": "reserve",
+   "inlet": "supply",
+   "basis": [
+    "E131"
+   ]
+  },
+  {
+   "id": "autoselect.position>bscu.auto_select",
+   "src": "autoselect",
+   "dst": "bscu",
+   "medium": "signal",
+   "outlet": "position",
+   "inlet": "auto_select",
+   "basis": [
+    "E140"
+   ],
+   "demand_context": [
+    "automatic"
+   ]
+  },
+  {
+   "id": "bscu.force_command>actuator.requested_force",
+   "src": "bscu",
+   "dst": "actuator",
+   "medium": "command",
+   "outlet": "force_command",
+   "inlet": "requested_force",
+   "basis": [
+    "E141"
+   ]
+  },
+  {
+   "id": "feedback.actual_force>bscu.actual_force",
+   "src": "feedback",
+   "dst": "bscu",
+   "medium": "feedback",
+   "outlet": "actual_force",
+   "inlet": "actual_force",
+   "basis": [
+    "E141"
+   ]
+  }
+ ],
+ "population": {
+  "groups": {
+   "L": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "R": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+   ]
+  },
+  "meaning": "Logical wheel indices only. Figure Q.6-3 uses repeated symbols. The paired-wheel wording on p. 402 is not used for physical valve identification.",
+  "basis": [
+   "Q395",
+   "Q397",
+   "Q402"
+  ]
+ }
+}

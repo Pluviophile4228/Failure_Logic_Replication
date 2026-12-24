@@ -1,0 +1,61 @@
+{
+ "id": "H-U",
+ "status": "SYNTHETIC_REVOCABLE",
+ "select": {
+  "mode": "EMERGENCY",
+  "side": "$side"
+ },
+ "when": "nonempty_survivors_subset",
+ "constraint": "residual_ratio_at_most",
+ "parameter": "u",
+ "scope": "one fixed design across all terms",
+ "sides": [
+  "L",
+  "R"
+ ],
+ "conditions": [
+  {
+   "id": "base",
+   "interval": null
+  },
+  {
+   "id": "u19",
+   "interval": [
+    "0.19",
+    "0.19"
+   ]
+  },
+  {
+   "id": "u20",
+   "interval": [
+    "0.20",
+    "0.20"
+   ]
+  },
+  {
+   "id": "u21",
+   "interval": [
+    "0.21",
+    "0.21"
+   ]
+  },
+  {
+   "id": "wide",
+   "interval": [
+    "0.19",
+    "0.21"
+   ]
+  },
+  {
+   "id": "closed",
+   "interval": [
+    "0.19",
+    "0.20"
+   ]
+  },
+  {
+   "id": "withdraw",
+   "interval": null
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "scope": {
+  "design": "S18/Q6-3/landing-manual/O",
+  "demand": "d",
+  "phase": "landing",
+  "window": "W",
+  "order": "charge < hold < demand <= sense <= request <= response <= effective_arrival <= start(W) < end(W)",
+  "duration": "persist throughout W; challenged mechanism from demand until end(W)",
+  "time_basis": "qualitative scenario, no numeric deadline",
+  "alignment": "demand_start=demand; response=actuation/arming; response_end=end(W); W uniform positive interval for performance"
+ },
+ "selector": {
+  "type": "selector-passage",
+  "scope": "common",
+  "initial": "NORMAL",
+  "affected": "ALTERNATE",
+  "ports": [
+   "in",
+   "out"
+  ],
+  "window": "W",
+  "quantity": "through_supply",
+  "event": "STUCK_NORMAL",
+  "effect": "deny_passage",
+  "basis": [
+   "Q395",
+   "Q397",
+   "Q398",
+   "Q402"
+  ],
+  "permission": "SYNTHETIC_ONLY",
+  "forbids": [
+   "moves",
+   "open"
+  ],
+  "meaning": "Synthetic only. Stuck in normal prevents alternate passage. No positive inference about normal delivery."
+ },
+ "responses": [
+  [
+   "R-auto",
+   [
+    "manual_landing_demand",
+    "normal_low_at_selector"
+   ],
+   "auto",
+   "Q395 Q398 Q402. Trigger when conditions hold."
+  ],
+  [
+   "R-man",
+   [
+    "manual_landing_demand",
+    "manual_changeover"
+   ],
+   "manual",
+   "Q398 manual request."
+  ],
+  [
+   "R-reqA",
+   [
+    "auto"
+   ],
+   "request",
+   "Request."
+  ],
+  [
+   "R-reqM",
+   [
+    "manual"
+   ],
+   "request",
+   "Request."
+  ],
+  [
+   "R-move",
+   [
+    "request",
+    "selector_follows_design"
+   ],
+   "moves",
+   "Q395 Q402 mechanical and delivery premises. Manual control requires actual privilege and command arrival."
+  ],
+  [
+   "R-port",
+   [
+    "moves"
+   ],
+   "open",
+   "Q395 Q397 Q402 alternate passage."
+  ],
+  [
+   "R-ready",
+   [
+    "open",
+    "opening_in_time"
+   ],
+   "ready",
+   "Additional timing premise."
+  ],
+  [
+   "R-alt",
+   [
+    "ready",
+    "source_adequate",
+    "pressure2_high"
+   ],
+   "alt_role",
+   "Q398 admissible alternate supplier."
+  ],
+  [
+   "R-inv",
+   [
+    "prior_full_charge_completed",
+    "retention_to_demand"
+   ],
+   "current_full",
+   "Q397 E131 prior charge and retention."
+  ],
+  [
+   "R-out",
+   [
+    "current_full",
+    "healthy",
+    "demand_within_design"
+   ],
+   "deliverable_at_demand",
+   "E131 and P5 rated demand."
+  ],
+  [
+   "R-arm",
+   [
+    "request",
+    "normal_lost",
+    "hyd2_unavailable_now",
+    "hyd2_low",
+    "deliverable_at_demand",
+    "emergency_timely"
+   ],
+   "reserve_ready",
+   "Q398 Q402. Independent sensing condition."
+  ],
+  [
+   "I",
+   [
+    "reserve_ready"
+   ],
+   "release_permission",
+   "Synthetic independent release. Metering checked separately."
+  ],
+  [
+   "D",
+   [
+    "reserve_ready",
+    "ready"
+   ],
+   "release_permission",
+   "Synthetic dependence on timely opening."
+  ],
+  [
+   "R-main",
+   [
+    "normal_in_use",
+    "hyd1_available"
+   ],
+   "main_role",
+   "Q398 design supply role."
+  ],
+  [
+   "R-feed",
+   [
+    "drive",
+    "command",
+    "transfer",
+    "stable_by_W"
+   ],
+   "delivered",
+   "Requires a compatible path. Represents possible delivery only."
+  ]
+ ],
+ "modes": {
+  "NORMAL": "main_role",
+  "ALTERNATE": "alt_role",
+  "EMERGENCY": "release_permission"
+ },
+ "exclusions": [
+  [
+   "stuck",
+   "selector_follows_design"
+  ],
+  [
+   "hyd2_low",
+   "pressure2_high"
+  ],
+  [
+   "normal_in_use",
+   "open"
+  ],
+  [
+   "source_adequate",
+   "hyd2_lost"
+  ],
+  [
+   "deliverable_at_demand",
+   "storage_lost"
+  ],
+  [
+   "hyd1_available",
+   "hyd1_lost"
+  ],
+  [
+   "hyd2_unavailable_now",
+   "source_adequate"
+  ],
+  [
+   "hyd2_unavailable_now",
+   "pressure2_high"
+  ]
+ ],
+ "scenarios": {
+  "W": "window",
+  "I": "I",
+  "D": "D"
+ },
+ "assumption": {},
+ "guard": "I_strict",
+ "roles": {
+  "NORMAL": "normal_lost",
+  "ALTERNATE": "hyd2_lost",
+  "EMERGENCY": "storage_lost"
+ },
+ "admission": "Conditional window comparison under P5. No equipment-level validation.",
+ "window_policy": "D",
+ "completion": {
+  "normal_low_at_selector": "optional measured threshold condition at actuator, not inferred from event alone",
+  "hyd2_low": "separately at the sensing surface",
+  "hyd2_unavailable_now": "cannot meet demand at changeover, may be short of required level without H2",
+  "command": "timely valid command for active route; reserve modes require EBU and no inhibition",
+  "transfer": "meter, downstream shutoff and anti-skid permit selected route",
+  "stable_by_W": "effective before or at start, sustained over W",
+  "unselected": "no positive feed credited on other ports"
+ }
+}

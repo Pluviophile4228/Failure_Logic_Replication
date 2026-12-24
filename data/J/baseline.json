@@ -1,0 +1,78 @@
+{
+ "sha256": "229536f5536cecda0346c54d8a321807c7e6bd948c3d4114cb4d33fc26d920a2",
+ "x": {
+  "Pedals": "ok",
+  "EPWR": "Loss",
+  "HPS": "ok",
+  "CTRL": "ok",
+  "Actuation": "Untimely_Braking"
+ },
+ "results": [
+  {
+   "components": 1,
+   "reply": 0,
+   "asked": [],
+   "actual": [
+    "YES",
+    []
+   ]
+  },
+  {
+   "components": 2,
+   "reply": 0,
+   "asked": [
+    "table.CTRL|ok|*0"
+   ],
+   "actual": [
+    "YES",
+    [
+     "table.CTRL|ok|*0"
+    ]
+   ]
+  },
+  {
+   "components": 1,
+   "reply": 1,
+   "asked": [],
+   "actual": [
+    "YES",
+    []
+   ]
+  },
+  {
+   "components": 2,
+   "reply": 1,
+   "asked": [
+    "table.CTRL|ok|*0"
+   ],
+   "actual": [
+    "YES",
+    [
+     "table.CTRL|ok|*0"
+    ]
+   ]
+  },
+  {
+   "components": 1,
+   "reply": null,
+   "asked": [],
+   "actual": [
+    "YES",
+    []
+   ]
+  },
+  {
+   "components": 2,
+   "reply": null,
+   "asked": [
+    "table.CTRL|ok|*0"
+   ],
+   "actual": [
+    "OPEN",
+    [
+     "table.CTRL|ok|*0"
+    ]
+   ]
+  }
+ ]
+}
