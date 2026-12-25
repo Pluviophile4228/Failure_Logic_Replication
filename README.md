@@ -39,15 +39,6 @@ python -X utf8 -B run.py reproduce --out output_full
 
 Read `run.json` for command status. A successful run returns zero and leaves only the header in `differences.csv`. The full commands write `models.csv` and `claims.csv` under their respective output folders. The latter distinguishes measured results from source checks. Missing evidence remains marked even on a successful run. For Table 13 open `records/table13.csv` under the same output folder. Expect 128,233 model records and 328 branches. Of the 77,307 determinate records, 31,511 meet the model-specific target. Keep 50,926 unresolved records separate.
 
-## Figures 13–16
-
-| Figure | Manuscript content | Replication files |
-|---|---|---|
-| 13 | Control system power and data connections | [Components](figures/control/figure13_nodes.csv) and [connections](figures/control/figure13_edges.csv) |
-| 14 | Partial fault tree for loss of system output (FC2) | [Gate relations](figures/control/figure14_relations.csv) and [state-by-state checks](data/control/reference_gates.csv.gz) |
-| 15 | Effects of rewiring power supply 3 | [Counts by target](figures/control/figure15.csv) and [state differences](figures/control/state_differences.csv.gz) |
-| 16 | Effect of display failure order on the engine and warning display | [All 20 sequences](figures/figure16.csv), including the two shown in the figure |
-
 ## Evidence and reuse
 
 - [Supplementary methods](Supplementary_Methods.md) defines the claim boundaries and the observation predicates.
