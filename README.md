@@ -14,7 +14,7 @@ Open `output_control/port_examples.csv`. Compare the rows for `C3.Out`. With `E2
 
 | Output under `output_control/` | Expected result |
 |---|---|
-| `figure14.csv` | FC2 changes in 120 states. In another 600 states only the specified process changes while FC2 remains true. |
+| [`figure15.csv`](figures/control/figure15.csv) | FC2 changes in 120 states. In another 600 states only the specified process changes while FC2 remains true. |
 | `state_differences.csv.gz` | Paired state keys and port values for both targets |
 | `cutsets_common.csv` | 81 minimal cut sets present in each design |
 | `cutsets_removed.csv` | 21 members of the original set only |
@@ -39,10 +39,19 @@ python -X utf8 -B run.py reproduce --out output_full
 
 Read `run.json` for command status. A successful run returns zero and leaves only the header in `differences.csv`. The full commands write `models.csv` and `claims.csv` under their respective output folders. The latter distinguishes measured results from source checks. Missing evidence remains marked even on a successful run. For Table 13 open `records/table13.csv` under the same output folder. Expect 128,233 model records and 328 branches. Of the 77,307 determinate records, 31,511 meet the model-specific target. Keep 50,926 unresolved records separate.
 
+## Figures 13–16
+
+| Figure | Manuscript content | Replication files |
+|---|---|---|
+| 13 | Control system power and data connections | [Components](figures/control/figure13_nodes.csv) and [connections](figures/control/figure13_edges.csv) |
+| 14 | Partial fault tree for loss of system output (FC2) | [Gate relations](figures/control/figure14_relations.csv) and [state-by-state checks](data/control/reference_gates.csv.gz) |
+| 15 | Effects of rewiring power supply 3 | [Counts by target](figures/control/figure15.csv) and [state differences](figures/control/state_differences.csv.gz) |
+| 16 | Effect of display failure order on the engine and warning display | [All 20 sequences](figures/figure16.csv), including the two shown in the figure |
+
 ## Evidence and reuse
 
 - [Supplementary methods](Supplementary_Methods.md) defines the claim boundaries and the observation predicates.
-- [Evidence index](coverage.csv) maps the manuscript to the computation. Use `submission_label` for the figures and tables in manuscript 7. Figure 13 shows the control system, Figure 14 compares the two wirings and Figure 15 compares display loss sequences. The `draft_label` column retains the earlier numbering. Page numbers refer to the Chinese manuscript.
+- [Evidence index](coverage.csv) maps the manuscript to the computation. Use `submission_label` for the current manuscript. `draft_label` and the page numbers in `manuscript_location` refer to the earlier Chinese draft.
 - [Model index](models/index.csv) identifies every Table 13 input. [Data dictionary](docs/dictionary.md) includes a worked brake branch and a program map.
 - [Supply study](docs/hydro.md) explains coverage checks. [Knowledge study](docs/knowledge.md) documents applicability and the shared design parameters.
 - [Source notes](docs/sources.md) identify the external material needed to audit the transcriptions. Publications and scanned figures are excluded.

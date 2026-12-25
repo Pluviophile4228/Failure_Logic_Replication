@@ -68,5 +68,5 @@ for a,b in itertools.permutations(('OL','IL','CD','IR','OR'),2):
  key=ident(dict(at1=a,at2=b,request='none',engine='available'))
  x,y=[t[key]['ports']for t in d]
  plot.append([a,b,x['revert1'],x['IL.format1'],x['IR.format1'],x['EWD.auto1'],y['revert2'],y['IL.format2'],y['IR.format2'],y['EWD.auto2'],int(y['EWD.auto2']=='0')])
-emit(out/'figure15.csv','first second routing1 IL1 IR1 visible1 routing2 IL2 IR2 visible2 lost',plot)
+emit(out/'figure16.csv','first second routing1 IL1 IR1 visible1 routing2 IL2 IR2 visible2 lost',plot)
 print(compact(dict(states=len(plot),loss=sum(i[-1]for i in plot),x20=len(pilot),joint_rows=len(joint),scopes=[a[3]for a in q10])))

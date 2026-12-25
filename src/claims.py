@@ -65,7 +65,7 @@ def result():
  got['N.gates']=[c['original_alias']['FC2']['N21_N22_pairs']]
  for goal,v in c['original_alias'].items():got['N.orders.'+goal]=ints(v['exact_orders'],'2 3')+[v['visible_members']]
  got['N.keys']=ints(c,'state_keys_checked candidate_keys_checked')
- b=rows(use('slices/figure15.csv','figures/figure15.csv'))
+ b=rows(use('slices/figure16.csv','figures/figure16.csv'))
  got['X.ordered']=[len(b),sum(int(v['lost'])for v in b)]
  got['X.swap']=[next(int(v['lost'])for v in b if v['first']==x and v['second']==y)for x,y in [('OL','CD'),('CD','OL')]]
  boundaries=data(D/'J/traces/boundaries.json' if mode=='reproduce'else P/'data/J/traces/boundaries.json')

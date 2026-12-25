@@ -211,11 +211,11 @@ def differences(old,new,goal,wires,ds,examples):
     return dict(freq)
 
 def main(result,out):
-    nodes=list(rows(FIG/'13a_nodes.csv'))
+    nodes=list(rows(FIG/'figure13_nodes.csv'))
     lookup=index(((a['id'],json.loads(a['event_map'])) for a in nodes),'node')
     lookup={k:v for k,v in lookup.items() if v}
     links={w:index(((a['receiver'],a['source' if w=='original' else w+'_source'])
-             for a in rows(FIG/'13a_edges.csv')),w+' receiver') for w in WIRING}
+             for a in rows(FIG/'figure13_edges.csv')),w+' receiver') for w in WIRING}
     require(len(nodes)==len(links['original'])==13 and links['original']==links['restored'],'node/edge domain')
     require({k for k,v in links['original'].items()if links['rewired'][k]!=v}=={'P3.In'},'wire edit')
     modes=['alias']
@@ -270,7 +270,7 @@ def main(result,out):
           'chi_old','chi_new','ports_old','ports_new'],changes)
     header=list(t12[0])
     table(out/'table12.csv',header,[[t[k]for k in header]for t in sorted(t12,key=lambda row:(row['interface']=='alias',row['goal']))])
-    table(out/'figure14.csv',['goal','outcome_01','outcome_10','process_only_01','process_only_10',
+    table(out/'figure15.csv',['goal','outcome_01','outcome_10','process_only_01','process_only_10',
           'outcome','process_only','joint'],[[goal]+[v[k]for k in ['outcome_01','outcome_10','process_only_01','process_only_10','outcome','process_only','joint']]
           for goal,v in report['wiring_changes'].items()])
     report['state_keys_checked']=sum(a['states'] for a in report['model_counts'])

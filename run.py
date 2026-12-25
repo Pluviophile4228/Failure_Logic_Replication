@@ -88,7 +88,7 @@ def main():
   tmp.rmdir()
  cc=get(ctrl/'control_summary.json')
  log['control']={k:cc[k]for k in ('wiring_changes','state_keys_checked','candidate_keys_checked','FC2_cutsets')}
- for name in ('cutsets_common.csv','cutsets_added.csv','cutsets_removed.csv','port_examples.csv','state_differences.csv.gz','figure14.csv'):
+ for name in ('cutsets_common.csv','cutsets_added.csv','cutsets_removed.csv','port_examples.csv','state_differences.csv.gz','figure15.csv'):
   equal(ctrl/name,P/'figures/control'/name)
  for name in ('reference_gates.csv.gz','FC1_exact_minima.csv','FC2_exact_minima.csv'):
   equal(ctrl/name,P/'data/control'/name)
